@@ -13,6 +13,7 @@
 
 extern const Can_MbConfigType Can_MbConfigTable[];
 
-#define MB_CONFIG_NUM (sizeof(Can_MbConfigTable) / sizeof(Can_MbConfigType))
+extern const uint8_t MB_CONFIG_NUM;
+
 
 #endif /* INCLUDE_CAN_MB_H_ */

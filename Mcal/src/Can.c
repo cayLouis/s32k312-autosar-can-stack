@@ -96,7 +96,7 @@ void CAN_MainFunction_Read(void) {
 
 
 
-void FlexCAN0_CallBack(uint8 instance, Flexcan_Ip_EventType eventType,
+void CAN0_Rx_Callback(uint8 instance, Flexcan_Ip_EventType eventType,
                        uint32 buffIdx, const Flexcan_Ip_StateType *driverState) {
     (void)instance;
     (void)driverState;
@@ -119,6 +119,9 @@ void FlexCAN0_CallBack(uint8 instance, Flexcan_Ip_EventType eventType,
     		}
     		break;
     	}
+    	case FLEXCAN_EVENT_TX_WARNING:
+    	default:
+    		break;
 	}
     
 }

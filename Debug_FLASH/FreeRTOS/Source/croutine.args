@@ -7,6 +7,11 @@
 -DCPU_S32K312
 -DCPU_CORTEX_M7
 -I../RTD/include
+-I"C:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/HAL/Com/include"
+-I"C:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/APP/Light"
+-I"C:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/Common"
+-I"C:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/HAL/CanIf/include"
+-I"C:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/Mcal/include"
 -I../FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1
 -I../FreeRTOS/Source/include
 -IC:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/generate/include

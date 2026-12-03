@@ -48,5 +48,7 @@ extern const Com_SignalConfigType Com_SignalConfigTable[];
 extern const Com_PduSignalMapType Com_PduMapTable[];
 extern const uint8_t Com_PduMapCount;
 
+uint32_t Com_ExtractRawValue(const uint8_t* DataPtr, const Com_SignalConfigType* SigCfg);
+void Com_UpdateSignal(const Com_SignalConfigType* sigCfg, uint32_t rawValue);
 
 #endif /* COM_INCLUDE_COM_PRIV_H_ */

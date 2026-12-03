@@ -1,0 +1,1 @@
+arm-none-eabi-objdump -d -S -x "HAL\\Com\\src\\Com.o" 

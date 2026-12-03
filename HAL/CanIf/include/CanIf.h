@@ -19,7 +19,7 @@ typedef struct {
 	CanIf_RxCallback RxCallback; // 回调函数指针
 } CanIf_PduConfigType;
 
-extern const CanIf_PduConfigType CanIf_PduConfigTable[];
+extern CanIf_PduConfigType CanIf_PduConfigTable[];
 extern const uint8_t CanIf_PduConfigNum;
 
 

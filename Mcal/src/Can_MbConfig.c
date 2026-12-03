@@ -14,6 +14,8 @@ const Can_MbConfigType Can_MbConfigTable[] = {
 			.MbType = CAN_MB_RX_FIFO,
 			.CanId = 0x2E3U,
 			.IdMask = 0x7FFU,
-			.isExtended = FALSE,
+			.IsExtended = FALSE,
 		}
 };
+
+const uint8_t MB_CONFIG_NUM =  sizeof(Can_MbConfigTable) / sizeof(Can_MbConfigType);

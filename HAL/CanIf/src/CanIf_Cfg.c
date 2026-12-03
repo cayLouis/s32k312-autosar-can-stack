@@ -8,7 +8,7 @@
 #include "CanIf.h"
 
 
-const CanIf_PduConfigType CanIf_PduConfigTable[] = {
+CanIf_PduConfigType CanIf_PduConfigTable[] = {
 /*  {PduId, CanId, HwChannel, DefaultDlc, RxCallback} */
 	{ 0, 0x2E3U, 0, 8, NULL},
 	{ 1, 0x51U,  0, 8, NULL},

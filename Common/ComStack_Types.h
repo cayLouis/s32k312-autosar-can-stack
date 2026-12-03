@@ -9,6 +9,9 @@
 #ifndef COMSTACK_TYPES_H_
 #define COMSTACK_TYPES_H_
 
+#include "Platform_Types.h"
+#include "Std_Types.h"
+
 
 typedef struct {
 	uint32_t CanId; // CAN ID

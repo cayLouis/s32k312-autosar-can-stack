@@ -1,6 +1,8 @@
 #ifndef CAN_RINGBUFFER_H
 #define CAN_RINGBUFFER_H
 #include "Flexcan_Ip_Types.h"
+#include <string.h>
+
 
 #define CAN_RINGBUFFER_SIZE 64U
 
@@ -16,7 +18,7 @@ bool Can_RingBuffer_IsFull(const Can_RingBuffer_t *ringBuffer);
 bool Can_RingBuffer_IsEmpty(const Can_RingBuffer_t *ringBuffer);
 
 Std_ReturnType Can_RingBuffer_Push(Can_RingBuffer_t* rb, const Flexcan_Ip_MsgBuffType* frame);
-Std_ReturnType Can_RingBuffer_Pop(Can_RingBuffer_t* rb, const Flexcan_Ip_MsgBuffType* frame);
+Std_ReturnType Can_RingBuffer_Pop(Can_RingBuffer_t* rb, Flexcan_Ip_MsgBuffType* frame);
 
 
 #endif /* CAN_RINGBUFFER_H */

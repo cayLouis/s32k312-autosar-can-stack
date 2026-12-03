@@ -8,6 +8,153 @@
 
 #include "Com_Priv.h"
 
-Std_ReturnType Com_RxIndication(uint16_t PduId, const PduInfoType* pduInfo) {
+// 信号缓冲区
+static uint8_t s_SigCacheUint8[SIGNAL_MAX_COUNT];
+static uint16_t s_SigCacheUint16[SIGNAL_MAX_COUNT];
+static uint32_t s_SigCacheUint32[SIGNAL_MAX_COUNT];
+static int8_t s_SigCacheInt8[SIGNAL_MAX_COUNT];
+static int16_t s_SigCacheInt16[SIGNAL_MAX_COUNT];
+static int32_t s_SigCacheInt32[SIGNAL_MAX_COUNT];
+static float s_SigCacheFloat[SIGNAL_MAX_COUNT];
 
+static void Com_UpdateSignalCache(uint16_t signalId, Com_SignalType signalType, float phy);
+
+void Com_Init(void){
+
+}
+
+void Com_MainFunction(void) {
+	// TODO 信号发送
+}
+
+void Com_RxIndication(uint16_t PduId, const PduInfoType* pduInfo) {
+	Com_SignalConfigType* signalList;
+	Com_PduSignalMapType* pduMap;
+	// 根据PDU ID查询信号列表
+	for (uint8_t i = 0U; i < Com_PduMapCount; i++)
+	{
+		if (Com_PduMapTable[i].PduId == PduId) {
+			pduMap = &Com_PduMapTable[i];
+		}
+	}
+
+	if (pduMap == NULL) return;
+
+	// 遍历信号列表，获取原始信号
+	signalList = pduMap->SignalList;
+	for (uint8_t i = 0U; i < pduMap->SignalCount; i++)
+	{
+		const Com_SignalConfigType* signalCfg = &signalList[i];
+		uint32_t rawValue = Com_ExtractRawValue(pduInfo->DataPtr, &signalList[i]); // 获取原始信号
+		float phy = rawValue * signalCfg->signalType + signalCfg->Offset;
+		Com_UpdateSignalCache(signalCfg->SignalId, signalCfg->signalType, phy); // 更新缓存
+		// TODO 事件型报文需要通知
+	}
+}
+
+uint32_t Com_ExtractRawValue(const uint8_t* DataPtr, const Com_SignalConfigType* SigCfg)
+{
+	uint32_t rawValue = 0U;
+	uint8_t StartBit = SigCfg->StartBit; // 起始位
+	uint8_t BitLength =SigCfg->BitLength; // 信号长度
+
+	// 参数校验
+	if (DataPtr == NULL || BitLength == 0U || BitLength > 32U)
+	{
+		return 0U;
+	}
+
+	if (SigCfg->ByteOrder == COM_BYTE_ORDER_INTEL) // 如果是小端，低位放在低字节的低位
+	{
+		for (uint8_t i = 0; i < BitLength; i++)
+		{
+			uint8_t absBit = StartBit+i;
+			uint8_t byteIdx = absBit / 8U;
+			uint8_t bitInByte = absBit % 8U; // 在字节内的第几位
+
+			if ( (DataPtr[byteIdx] >> bitInByte) & 0x01u) // 取出对应位放在结果第i位
+			{
+				rawValue |= (1uL << i);
+			}
+		}
+	}
+	else
+	{
+		// 大端，高位放在低字节的高位
+		for (uint8_t i = 0; i < BitLength; i++)
+		{
+			uint8_t absBit = StartBit+ +i;
+			uint8_t byteIdx = absBit / 8U;
+			uint8_t bitInByte = 7 - (absBit % 8U);
+
+			if ( (DataPtr[byteIdx] >> bitInByte) & 0x01u)
+			{
+				rawValue |= (1uL << (BitLength - i - 1));
+			}
+		}
+
+	}
+
+	return rawValue;
+}
+
+
+static void Com_UpdateSignalCache(uint16_t signalId, Com_SignalType signalType, float phy)
+{
+	switch (signalType)
+	{
+		case COM_SIG_TYPE_UINT8:
+			s_SigCacheUint8[signalId] = (uint8_t)phy;
+			break;
+		case COM_SIG_TYPE_UINT16:
+			s_SigCacheUint16[signalId] = (uint16_t)phy;
+			break;
+		case COM_SIG_TYPE_UINT32:
+			s_SigCacheUint32[signalId] = (uint32_t)phy;
+			break;
+		case COM_SIG_TYPE_INT8:
+			s_SigCacheInt8[signalId] = (int8_t) phy;
+			break;
+		case COM_SIG_TYPE_INT16:
+			s_SigCacheInt16[signalId] = (int16_t) phy;
+			break;
+		case COM_SIG_TYPE_INT32:
+			s_SigCacheInt32[signalId] = (int32_t) phy;
+			break;
+		default:
+			break;
+	}
+}
+
+// 获取类型为uint8_t的数据
+Std_ReturnType Com_GetSignalUint8(uint16_t SignalId, uint8_t* ValuePtr){
+	if (SignalId >= SIGNAL_MAX_COUNT || ValuePtr == NULL)
+	{
+		return E_NOT_OK;
+	}
+
+	*ValuePtr = s_SigCacheUint8[signalId];
+	return E_OK;
+}
+
+// 获取类型为uint16_t的数据
+Std_ReturnType Com_GetSignalUint16(uint16_t SignalId, uint16_t* ValuePtr){
+	if (SignalId >= SIGNAL_MAX_COUNT || ValuePtr == NULL)
+	{
+		return E_NOT_OK;
+	}
+
+	*ValuePtr = s_SigCacheUint16[signalId];
+	return E_OK;
+}
+
+// 获取类型为uint32_t的数据
+Std_ReturnType Com_GetSignalUint32(uint16_t SignalId, uint32_t* ValuePtr){
+	if (SignalId >= SIGNAL_MAX_COUNT || ValuePtr == NULL)
+		{
+			return E_NOT_OK;
+		}
+
+	*ValuePtr = s_SigCacheUint32[signalId];
+	return E_OK;
 }

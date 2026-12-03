@@ -20,7 +20,7 @@ void CanIf_RxIndication(uint8_t HwChannel, const PduInfoType* pduInfo) {
 		// 回调
 		if (pduInfo->CanId == CanIf_PduConfigTable[i].CanId){
 			if (CanIf_PduConfigTable[i].RxCallback != NULL) {
-				CanIf_PduConfigTable[i].RxCallback(CanIf_PduConfigTable[i].PduId, pduInfo->DataPtr, pudInfo->Dlc);
+				CanIf_PduConfigTable[i].RxCallback(CanIf_PduConfigTable[i].PduId, pduInfo->DataPtr, pduInfo->Dlc);
 			}
 		}
 	}

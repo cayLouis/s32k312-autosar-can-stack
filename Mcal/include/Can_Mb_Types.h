@@ -8,6 +8,9 @@
 #ifndef INCLUDE_CAN_MB_TYPES_H_
 #define INCLUDE_CAN_MB_TYPES_H_
 
+#include "Platform_Types.h"
+#include "Std_Types.h"
+
 typedef enum {
 	CAN_MB_RX_INDIVIDUAL = 0U, // 独立接收MB
 	CAN_MB_TX_STATIC, // 静态发送MB
@@ -22,6 +25,6 @@ typedef struct {
 	uint32_t dataLength; // 报文长度
 	bool IsExtended; // 是否为扩展帧
 	bool fdEnable; // 是否为CanFD报文
-} Cam_MbConfigType;
+} Can_MbConfigType;
 
 #endif /* INCLUDE_CAN_MB_TYPES_H_ */

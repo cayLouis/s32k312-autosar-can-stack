@@ -1,7 +1,6 @@
 #include "Can_RingBuffer.h"
 
 
-
 // 初始化
 void Can_RingBuffer_Init(Can_RingBuffer_t *ringBuffer) {
     ringBuffer->head = 0U;
@@ -20,7 +19,7 @@ bool Can_RingBuffer_IsEmpty(const Can_RingBuffer_t *ringBuffer) {
 
 //写入
 Std_ReturnType Can_RingBuffer_Push(Can_RingBuffer_t* rb, const Flexcan_Ip_MsgBuffType* frame) {
-	if (Can_RinfBuffer_IsFull(rb)) {
+	if (Can_RingBuffer_IsFull(rb)) {
 		rb->overflowcnt++; // 记录丢帧
 		return E_NOT_OK;
 	}
@@ -33,7 +32,7 @@ Std_ReturnType Can_RingBuffer_Push(Can_RingBuffer_t* rb, const Flexcan_Ip_MsgBuf
 }
 
 // 读取
-Std_ReturnType Can_RingBuffer_Pop(Can_RingBuffer_t* rb, const Flexcan_Ip_MsgBuffType* frame){
+Std_ReturnType Can_RingBuffer_Pop(Can_RingBuffer_t* rb, Flexcan_Ip_MsgBuffType* frame){
 	if (Can_RingBuffer_IsEmpty(rb)) {
 		return E_NOT_OK;
 	}

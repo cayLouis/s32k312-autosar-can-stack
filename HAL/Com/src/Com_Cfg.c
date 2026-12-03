@@ -7,7 +7,7 @@
 #include "Com_Priv.h"
 
 // 信号定义表，必须与信号ID类型枚举值定义顺序严格保持一致
-const SignalConfigType Com_SignalConfigTable[] = {
+const Com_SignalConfigType Com_SignalConfigTable[] = {
 	{
 		.SignalId = Frequency_Point_1_S,
 		.StartBit = 0u,

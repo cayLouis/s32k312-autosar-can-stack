@@ -13,9 +13,13 @@ RM := rm -rf
 -include board/subdir.mk
 -include RTD/src/subdir.mk
 -include Project_Settings/Startup_Code/subdir.mk
+-include Mcal/src/subdir.mk
+-include HAL/Com/src/subdir.mk
+-include HAL/CanIf/src/subdir.mk
 -include FreeRTOS/Source/portable/MemMang/subdir.mk
 -include FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/subdir.mk
 -include FreeRTOS/Source/subdir.mk
+-include APP/Light/subdir.mk
 -include subdir.mk
 -include objects.mk
 

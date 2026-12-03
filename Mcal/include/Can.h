@@ -14,9 +14,6 @@
 #include "CanIf.h"
 
 
-
-
-
 void Can_Init(void);
 
 void Can_MainFunction_Read(void);
