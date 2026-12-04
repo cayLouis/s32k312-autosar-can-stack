@@ -23,4 +23,6 @@ Std_ReturnType Com_GetSignalUint16(uint16_t SignalId, uint16_t* ValuePtr);
 
 Std_ReturnType Com_GetSignalUint32(uint16_t SignalId, uint32_t* ValuePtr);
 
+Std_ReturnType Com_TriggerTransmit(uint16_t PduId);
+
 #endif /* COM_INCLUDE_COM_H_ */

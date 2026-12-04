@@ -18,6 +18,8 @@ static float s_SigCacheFloat[SIGNAL_MAX_COUNT];
 static uint16_t s_PduTimer[Com_PduMapCount]; // 接收/发送计时器
 
 static void Com_UpdateSignalCache(uint16_t signalId, Com_SignalType signalType, float phy);
+static void Com_PackRawValue(uint8_t* DataPtr, const Com_SignalConfigType* sigCfg, uint32_t rawValue);
+static uint32_t Com_GetRawValueFromCache(const Com_SignalConfigType* sigCfg); // 从缓冲区获取信号值
 
 void Com_Init(void){
 	// 初始化计数器
@@ -40,15 +42,22 @@ void Com_MainFunction(void) {
 		const Com_PduSignalMapType* pduMap = &Com_PduMapTable[i];
 		if (pduMap->Direction == COM_PDU_DIR_RX) continue;
 		if (s_PduTimer[i] == 0) {
-			// PDU发送时间已清零
+			// 如果已到PDU发送时间
 			s_PduTimer[i] = pduMap->TxPeriodMs;
-			// 触发发送，拆出发送逻辑，
-
+			// 触发发送
+			// TODO
 		}
 		s_PduTimer[i]--;
 	}
 
 	// 2. 根据信号列表打包PDU，并调用CanIf层发送
+}
+
+Std_ReturnType Com_TriggerTransmit(uint16_t PduId) {
+
+	// TODO
+
+	return E_OK;
 }
 
 void Com_RxIndication(uint16_t PduId, const PduInfoType* pduInfo) {
@@ -123,6 +132,56 @@ uint32_t Com_ExtractRawValue(const uint8_t* DataPtr, const Com_SignalConfigType*
 	return rawValue;
 }
 
+static uint32_t Com_GetRawValueFromCache(const Com_SignalConfigType* sigCfg){
+	float phyFloat = 0.0f;
+	int32_t phySigned = 0;
+
+	uint32_t maxRaw;
+	uint32_t rawValue;
+
+	switch (sigCfg->signalType)
+	{
+		case COM_SIG_TYPE_UINT8:
+			phyFloat = (float) s_SigCacheUint8[sigCfg->signalId];
+			break;
+		case COM_SIG_TYPE_UINT16:
+			phyFloat = (float) s_SigCacheUint16[sigCfg->signalId];
+			break;
+		case COM_SIG_TYPE_UINT32:
+			phyFloat = (float) s_SigCacheUint32[sigCfg->signalId];
+			break;
+		case COM_SIG_TYPE_INT8:
+			phySigned = s_SigCacheInt8[sigCfg->signalId];
+			phyFloat = (float)phySigned;
+			break;
+		case COM_SIG_TYPE_INT16:
+			phySigned = s_SigCacheInt16[sigCfg->signalId];
+			phyFloat = (float)phySigned;
+			break;
+		case COM_SIG_TYPE_INT32:
+			phySigned = s_SigCacheInt32[sigCfg->signalId];
+			phyFloat = (float)phySigned;
+			break;
+		default:
+			return 0U;
+	}
+
+	// 反向运算为原始值
+	phyFloat = (phyFloat - sigCfg->Offset) / sigCfg->Factor;
+	// 边界保护 + 转换成无符号原始值
+	maxRaw = (sigCfg->BitLength == 32u)? 0xFFFFFFFFU: ((1uL << sigCfg->BitLength) - 1u);
+
+	if (phyFloat < 0.0f) {
+		// 截断到位长内，并转成无符号格式（符号保留在bit中）
+		rawValue = (uint32_t)(int32_t)phyFloat & maxRaw;
+	} else if (phyFloat > (float)maxRaw) {
+		rawValue = maxRaw;
+	} else {
+		rawValue = (uint32_t) phyFloat;
+	}
+	return rawValue;
+}
+
 
 static void Com_UpdateSignalCache(uint16_t signalId, Com_SignalType signalType, float phy)
 {
@@ -149,6 +208,11 @@ static void Com_UpdateSignalCache(uint16_t signalId, Com_SignalType signalType, 
 		default:
 			break;
 	}
+}
+
+static void Com_PackRawValue(uint8_t* DataPtr, const Com_SignalConfigType* sigCfg, uint32_t rawValue)
+{
+	uint8_t startBit = sigCfg->StartBit; //  信号起始位
 }
 
 // 获取类型为uint8_t的数据
