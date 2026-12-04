@@ -157,8 +157,19 @@ const Com_SignalConfigType Com_SignalConfigTable[] = {
 const Com_PduSignalMapType Com_PduMapTable[] = {
 	{
 		.PduId = 0U,
+		.Direction = COM_PDU_DIR_RX,
 		.SignalList = Com_SignalConfigTable,
 		.SignalCount = 16U,
+		.TxPeriodMs = 0,
+		.RxTimeoutMs = 200u
+	},
+	{
+			.PduId = 0U,
+			.Direction = COM_PDU_DIR_TX,
+			.SignalList = Com_SignalConfigTable,
+			.SignalCount = 16U,
+			.TxPeriodMs = 200u,
+			.RxTimeoutMs = 0
 	}
 };
 

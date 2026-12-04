@@ -9,6 +9,7 @@
 #define COM_INCLUDE_COM_PRIV_H_
 
 #include "Com.h"
+#include "CanIf.h"
 
 // 信号类型枚举定义
 typedef enum {
@@ -26,6 +27,12 @@ typedef enum {
 	COM_BYTE_ORDER_MOTORALA // 大端
 } Com_ByteOrderType;
 
+// PDU方向枚举值定义
+typedef enum {
+	COM_PDU_DIR_RX = 0u,
+	COM_PDU_DIR_TX
+} Com_PduDirectionType;
+
 // 信号配置结构体
 typedef struct {
 	uint16_t SignalId; // 信号唯一标识ID
@@ -40,8 +47,11 @@ typedef struct {
 // PDU-信号映射结构体
 typedef struct {
 	uint16_t PduId; // 逻辑PDU ID (与CanIf层对应)
+	Com_PduDirectionType Direction; // PDU方向
 	const Com_SignalConfigType* SignalList;
 	uint8_t SignalCount; // 信号数量
+	uint16_t TxPeriodMs; // 发送周期，仅发送PDU有效，接收设为0
+	uint16_t RxTimeoutMs; // 接收超时，仅接收PDU有效，发送设为0
 } Com_PduSignalMapType;
 
 extern const Com_SignalConfigType Com_SignalConfigTable[];

@@ -26,6 +26,7 @@ extern const uint8_t CanIf_PduConfigNum;
 void CanIf_Init(void);
 void CanIf_RxIndication(uint8_t HwChannel, const PduInfoType* pduInfo);
 void CanIf_RegisterRxCallback(uint16_t PduId, CanIf_RxCallback callback); // 回调注册
+void CanIf_Transmit(uint16_t PduId, const PduInfoType* pduInfo); //  COM层调用发送
 
 
 #endif /* CANIF_INCLUDE_CANIF_H_ */

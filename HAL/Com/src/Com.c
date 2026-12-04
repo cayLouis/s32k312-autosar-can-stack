@@ -4,8 +4,6 @@
  *  Created on: 2026年11月30日
  *      Author: 罗灿
  */
-
-
 #include "Com_Priv.h"
 
 // 信号缓冲区
@@ -17,14 +15,40 @@ static int16_t s_SigCacheInt16[SIGNAL_MAX_COUNT];
 static int32_t s_SigCacheInt32[SIGNAL_MAX_COUNT];
 static float s_SigCacheFloat[SIGNAL_MAX_COUNT];
 
+static uint16_t s_PduTimer[Com_PduMapCount]; // 接收/发送计时器
+
 static void Com_UpdateSignalCache(uint16_t signalId, Com_SignalType signalType, float phy);
 
 void Com_Init(void){
-
+	// 初始化计数器
+	for (uint8_t i = 0; i < Com_PduMapCount; i++)
+	{
+		if (Com_PduMapTable[i].Direction == COM_PDU_DIR_TX) // 如果是发送的PDU
+		{
+			s_PduTimer[i] = Com_PduMapTable[i].RxTimeoutMs;
+		} else
+		{
+			s_PduTimer[i] = Com_PduMapTable[i].TxPeriodMs;
+		}
+	}
 }
 
+// COM层主函数，主要负责周期发送
 void Com_MainFunction(void) {
-	// TODO 信号发送
+	// 1.遍历配置表，查询发送PDU，并判断发送是否超时
+	for (uint8_t i = 0; i < Com_PduMapCount; i++) {
+		const Com_PduSignalMapType* pduMap = &Com_PduMapTable[i];
+		if (pduMap->Direction == COM_PDU_DIR_RX) continue;
+		if (s_PduTimer[i] == 0) {
+			// PDU发送时间已清零
+			s_PduTimer[i] = pduMap->TxPeriodMs;
+			// 触发发送，拆出发送逻辑，
+
+		}
+		s_PduTimer[i]--;
+	}
+
+	// 2. 根据信号列表打包PDU，并调用CanIf层发送
 }
 
 void Com_RxIndication(uint16_t PduId, const PduInfoType* pduInfo) {
@@ -33,13 +57,14 @@ void Com_RxIndication(uint16_t PduId, const PduInfoType* pduInfo) {
 	// 根据PDU ID查询信号列表
 	for (uint8_t i = 0U; i < Com_PduMapCount; i++)
 	{
-		if (Com_PduMapTable[i].PduId == PduId) {
+		// 判断ID以及PDU方向是否满足条件
+		if ( Com_PduMapTable[i].Direction == COM_PDU_DIR_RX  && Com_PduMapTable[i].PduId == PduId) {
 			pduMap = &Com_PduMapTable[i];
+			break;
 		}
 	}
 
 	if (pduMap == NULL) return;
-
 	// 遍历信号列表，获取原始信号
 	signalList = pduMap->SignalList;
 	for (uint8_t i = 0U; i < pduMap->SignalCount; i++)

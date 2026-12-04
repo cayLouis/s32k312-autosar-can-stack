@@ -7,6 +7,7 @@
 
 #ifndef LIGHT_LIGHT_H_
 #define LIGHT_LIGHT_H_
+#include "Com.h"
 
 
 void LightMusicRhythm(void);
