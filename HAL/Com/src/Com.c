@@ -42,15 +42,23 @@ void Com_MainFunction(void) {
 		const Com_PduSignalMapType* pduMap = &Com_PduMapTable[i];
 		if (pduMap->Direction == COM_PDU_DIR_RX) continue;
 		if (s_PduTimer[i] == 0) {
-			// 如果已到PDU发送时间
+			// 如果已到PDU发送时间，更新计数
 			s_PduTimer[i] = pduMap->TxPeriodMs;
+			Com_SignalConfigType* signalList = pduMap->SignalList;
 			// 触发发送
-			// TODO
+			uint8_t txData[8] = {0}; // 假定是CAN报文
+			for (uint8_t j = 0; j < pduMap->SignalCount; j++)
+			{
+				// 获取缓存的信号值
+				uint32_t sigCache = Com_GetRawValueFromCache(&signalList[j]);
+				// 把信号打包到PDU缓冲区
+				Com_PackRawValue(txData, &signalList[j], sigCache);
+			}
+			// 调用CanIfTransmit发送报文
+			CanIf_Transmit(pduMap->PduId, txData, 8); // DLC硬编码为8
 		}
 		s_PduTimer[i]--;
 	}
-
-	// 2. 根据信号列表打包PDU，并调用CanIf层发送
 }
 
 Std_ReturnType Com_TriggerTransmit(uint16_t PduId) {
@@ -213,6 +221,45 @@ static void Com_UpdateSignalCache(uint16_t signalId, Com_SignalType signalType, 
 static void Com_PackRawValue(uint8_t* DataPtr, const Com_SignalConfigType* sigCfg, uint32_t rawValue)
 {
 	uint8_t startBit = sigCfg->StartBit; //  信号起始位
+	uint8_t bitLength = sigCfg->BitLength; // 信号长度
+
+	uint32_t mask = (bitLength == 32u) ? 0xFFFFFFFFu: ((1uL << bitLen) - 1u);
+	rawValue &= mask;
+
+	if (sigCfg->ByteOrder == COM_BYTE_ORDER_INTEL)
+	{
+		// 需要知道当前位存在缓冲区的哪个字节哪个位
+		for (uint8_t i = 0u; i < bitLength; i++)
+		{
+			// 获取绝对的bit位序
+			uint8_t absBit = startBit + i;
+			uint8_t byteIdx = absBit / 8u;
+			uint8_t bitInByte = absBit % 8u;
+			if ((rawValue >> i) & 0x01u)
+			{
+				DataPtr[byteIdx] |= (1u << bitInByte);
+			} else
+			{
+				DataPtr[byteIdx] &= ~(1u << bitInByte);
+			}
+		}
+	} else
+	{
+		for (uint8_t i = 0u; i < bitLength; i++)
+		{
+			uint8_t absBit = startBit + i;
+			uint8_t byteIdx = absBit / 8u;
+			uint8_t bitInByte = 7 - absBit % 8u;
+			if ((rawValue >> bitLength - 1u -i) & 0x01u)
+			{
+				DataPtr[byteIdx] |= (1u << bitInByte);
+			} else
+			{
+				DataPtr[byteIdx] &= ~(1u << bitInByte);
+			}
+		}
+
+	}
 }
 
 // 获取类型为uint8_t的数据

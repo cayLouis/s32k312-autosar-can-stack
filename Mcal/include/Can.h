@@ -18,5 +18,9 @@ void Can_Init(void);
 
 void Can_MainFunction_Read(void);
 
+void Can_MainFunction_Write(void);
+
+Std_ReturnType Can_Write(uint8_t HwChannel, const PduInfoType* PduInfo);
+
 
 #endif /* INCLUDE_CAN_H_ */

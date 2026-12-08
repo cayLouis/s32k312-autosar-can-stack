@@ -17,6 +17,8 @@
 
 static Can_RingBuffer_t s_RxRingBuf; // 接收Buffer，对外不可见
 static Can_RingBuffer_t s_TxRingBuf; // 发送Buffer，对外不可见
+#define CAN_ENTER_CRITICAL()    __disable_irq()
+#define CAN_EXIT_CRITICAL()     __enable_irq()
 
 static uint32_t s_TxErrorCnt = 0;
 static uint32_t s_RxErrorCnt = 0;
@@ -92,6 +94,44 @@ void CAN_MainFunction_Read(void) {
 		pduInfo.Dlc = (rxFrame.cs >> CAN_DLC_SHIFT) & CAN_DLC_MASK;
 		CanIf_RxIndication(0, &pduInfo);
 	}
+}
+
+void CAN_MainFunction_Write(void) {
+
+}
+
+Std_ReturnType Can_Write(uint8_t HwChannel, const PduInfoType* PduInfo)
+{
+	Std_ReturnType ret = E_NOT_OK;
+	// 1.参数校验
+	if (PduInfo == NULL || PduInfo->DataPtr == NULL)
+	{
+		return E_NOT_OK;
+	}
+
+	if (HwChannel != INST_FLEXCAN_0)
+	{
+		return E_NOT_OK;
+	}
+
+	// 2.组装帧结构
+	Flexcan_Ip_MsgBuffType* txFrame;
+	txFrame->msgId = PduInfo->CanId;
+	txFrame->dataLen = PduInfo->Dlc;
+	memcpy(txFrame->data, PduInfo->DataPtr, PduInfo->Dlc);
+
+	// 3.放入环形队列，等待消费发送
+	CAN_ENTER_CRITICAL(); // 关中断，禁止调度
+	if (CAN_RingBuffer_IsFull(&s_TxRingBuf))
+	{
+		s_TxErrorCnt++;
+		ret = E_NOT_OK;
+	} else
+	{
+		ret = Can_RingBuffer_Push(&s_TxRingBuf, &txFrame);
+	}
+	CAN_EXIT_CRITICAL(); // 打开中断
+	return ret;
 }
 
 
