@@ -1,55 +1,53 @@
-# Prerequisites
-*.d
+# ===============================
+# S32DS / Eclipse 编译输出
+# ===============================
+Debug_FLASH/
+debug_t32/
+Release/
+# 如果你自建过 Build Configuration（如 Flash/、Ram/、Test/），把输出目录也加上
+# Flash/
+# Ram/
 
-# Object files
+# 编译中间文件与产物（防止有人在工程根目录直接生成）
 *.o
-*.ko
+*.d
 *.obj
 *.elf
-
-# Linker output
-*.ilk
 *.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
+*.lst
+*.srec
+*.s19
+*.hex
+*.bin
 *.a
 *.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
 *.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# 自动生成的 makefile（都在 Debug/Release 里，这两行是双保险）
+makefile
+*.mk
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# ===============================
+# Eclipse / S32DS 工作区与本地配置
+# ===============================
+# 工作区元数据（如果仓库根目录就是工作区，必须忽略）
+.metadata/
 
-# debug information files
-*.dwo
+# ===============================
+# 调试器 / 烧录的本地临时脚本
+# ===============================
+*.jlink
+*.gdb
+*.launch.bak
+
+# ===============================
+# 编辑器 / 操作系统垃圾
+# ===============================
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
