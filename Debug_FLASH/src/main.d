@@ -62,7 +62,13 @@ src/main.o: ../src/main.c ../RTD/include/Clock_Ip.h \
  C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/BaseNXP_TS_T40D34M60I0R0/include/Platform_MemMap.h \
  ../RTD/include/Siul2_Dio_Ip.h \
  C\:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/generate/include/Siul2_Dio_Ip_Cfg.h \
- C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/BaseNXP_TS_T40D34M60I0R0/include/Dio_MemMap.h
+ C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/BaseNXP_TS_T40D34M60I0R0/include/Dio_MemMap.h \
+ ../RTD/include/IntCtrl_Ip.h \
+ C\:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/generate/include/IntCtrl_Ip_Cfg.h \
+ ../RTD/include/IntCtrl_Ip_TypesDef.h \
+ C\:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/generate/include/IntCtrl_Ip_CfgDefines.h \
+ C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/BaseNXP_TS_T40D34M60I0R0/header/S32K312_NVIC.h \
+ C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/BaseNXP_TS_T40D34M60I0R0/include/Mcal.h
 ../RTD/include/Clock_Ip.h:
 ../RTD/include/Clock_Ip_Types.h:
 C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/BaseNXP_TS_T40D34M60I0R0/include/Std_Types.h:
@@ -131,3 +137,9 @@ C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/
 ../RTD/include/Siul2_Dio_Ip.h:
 C\:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/generate/include/Siul2_Dio_Ip_Cfg.h:
 C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/BaseNXP_TS_T40D34M60I0R0/include/Dio_MemMap.h:
+../RTD/include/IntCtrl_Ip.h:
+C\:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/generate/include/IntCtrl_Ip_Cfg.h:
+../RTD/include/IntCtrl_Ip_TypesDef.h:
+C\:/Users/luo.can4/Documents/S32DSWorkspace3.5/S32K312_AutoSAR_Can_Stack/generate/include/IntCtrl_Ip_CfgDefines.h:
+C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/BaseNXP_TS_T40D34M60I0R0/header/S32K312_NVIC.h:
+C\:/Users/luo.can4/AppData/Local/S32DS.3.6/S32DS/software/PlatformSDK_S32K3/RTD/BaseNXP_TS_T40D34M60I0R0/include/Mcal.h:

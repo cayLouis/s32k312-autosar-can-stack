@@ -14,7 +14,9 @@ const Can_MbConfigType Can_MbConfigTable[] = {
 			.MbType = CAN_MB_RX_INDIVIDUAL,
 			.CanId = 0x2E3U,
 			.IdMask = 0x7FFU,
+			.dataLength = 8U,
 			.IsExtended = FALSE,
+			.fdEnable = FALSE
 		}
 };
 

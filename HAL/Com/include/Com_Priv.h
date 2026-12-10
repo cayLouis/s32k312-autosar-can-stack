@@ -11,6 +11,8 @@
 #include "Com.h"
 #include "CanIf.h"
 
+#define COM_PDU_MAX_COUNT 32u
+
 // 信号类型枚举定义
 typedef enum {
 	COM_SIG_TYPE_UINT8 = 0U,

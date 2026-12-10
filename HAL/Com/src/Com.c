@@ -15,7 +15,7 @@ static int16_t s_SigCacheInt16[SIGNAL_MAX_COUNT];
 static int32_t s_SigCacheInt32[SIGNAL_MAX_COUNT];
 static float s_SigCacheFloat[SIGNAL_MAX_COUNT];
 
-static uint16_t s_PduTimer[Com_PduMapCount]; // 接收/发送计时器
+static uint16_t s_PduTimer[COM_PDU_MAX_COUNT]; // 接收/发送计时器
 
 static void Com_UpdateSignalCache(uint16_t signalId, Com_SignalType signalType, float phy);
 static void Com_PackRawValue(uint8_t* DataPtr, const Com_SignalConfigType* sigCfg, uint32_t rawValue);
@@ -37,6 +37,7 @@ void Com_Init(void){
 
 // COM层主函数，主要负责周期发送
 void Com_MainFunction(void) {
+	const Com_SignalConfigType* signalList;
 	// 1.遍历配置表，查询发送PDU，并判断发送是否超时
 	for (uint8_t i = 0; i < Com_PduMapCount; i++) {
 		const Com_PduSignalMapType* pduMap = &Com_PduMapTable[i];
@@ -44,7 +45,7 @@ void Com_MainFunction(void) {
 		if (s_PduTimer[i] == 0) {
 			// 如果已到PDU发送时间，更新计数
 			s_PduTimer[i] = pduMap->TxPeriodMs;
-			Com_SignalConfigType* signalList = pduMap->SignalList;
+			signalList = pduMap->SignalList;
 			// 触发发送
 			uint8_t txData[8] = {0}; // 假定是CAN报文
 			for (uint8_t j = 0; j < pduMap->SignalCount; j++)
@@ -61,16 +62,17 @@ void Com_MainFunction(void) {
 	}
 }
 
+// 事件报文
 Std_ReturnType Com_TriggerTransmit(uint16_t PduId) {
-
+	(void)PduId;
 	// TODO
 
 	return E_OK;
 }
 
 void Com_RxIndication(uint16_t PduId, const PduInfoType* pduInfo) {
-	Com_SignalConfigType* signalList;
-	Com_PduSignalMapType* pduMap;
+	const Com_SignalConfigType* signalList;
+	const Com_PduSignalMapType* pduMap = NULL;
 	// 根据PDU ID查询信号列表
 	for (uint8_t i = 0U; i < Com_PduMapCount; i++)
 	{
@@ -136,7 +138,6 @@ uint32_t Com_ExtractRawValue(const uint8_t* DataPtr, const Com_SignalConfigType*
 		}
 
 	}
-
 	return rawValue;
 }
 
@@ -150,24 +151,24 @@ static uint32_t Com_GetRawValueFromCache(const Com_SignalConfigType* sigCfg){
 	switch (sigCfg->signalType)
 	{
 		case COM_SIG_TYPE_UINT8:
-			phyFloat = (float) s_SigCacheUint8[sigCfg->signalId];
+			phyFloat = (float) s_SigCacheUint8[sigCfg->SignalId];
 			break;
 		case COM_SIG_TYPE_UINT16:
-			phyFloat = (float) s_SigCacheUint16[sigCfg->signalId];
+			phyFloat = (float) s_SigCacheUint16[sigCfg->SignalId];
 			break;
 		case COM_SIG_TYPE_UINT32:
-			phyFloat = (float) s_SigCacheUint32[sigCfg->signalId];
+			phyFloat = (float) s_SigCacheUint32[sigCfg->SignalId];
 			break;
 		case COM_SIG_TYPE_INT8:
-			phySigned = s_SigCacheInt8[sigCfg->signalId];
+			phySigned = s_SigCacheInt8[sigCfg->SignalId];
 			phyFloat = (float)phySigned;
 			break;
 		case COM_SIG_TYPE_INT16:
-			phySigned = s_SigCacheInt16[sigCfg->signalId];
+			phySigned = s_SigCacheInt16[sigCfg->SignalId];
 			phyFloat = (float)phySigned;
 			break;
 		case COM_SIG_TYPE_INT32:
-			phySigned = s_SigCacheInt32[sigCfg->signalId];
+			phySigned = s_SigCacheInt32[sigCfg->SignalId];
 			phyFloat = (float)phySigned;
 			break;
 		default:
@@ -223,7 +224,7 @@ static void Com_PackRawValue(uint8_t* DataPtr, const Com_SignalConfigType* sigCf
 	uint8_t startBit = sigCfg->StartBit; //  信号起始位
 	uint8_t bitLength = sigCfg->BitLength; // 信号长度
 
-	uint32_t mask = (bitLength == 32u) ? 0xFFFFFFFFu: ((1uL << bitLen) - 1u);
+	uint32_t mask = (bitLength == 32u) ? 0xFFFFFFFFu: ((1uL << bitLength) - 1u);
 	rawValue &= mask;
 
 	if (sigCfg->ByteOrder == COM_BYTE_ORDER_INTEL)
@@ -250,7 +251,7 @@ static void Com_PackRawValue(uint8_t* DataPtr, const Com_SignalConfigType* sigCf
 			uint8_t absBit = startBit + i;
 			uint8_t byteIdx = absBit / 8u;
 			uint8_t bitInByte = 7 - absBit % 8u;
-			if ((rawValue >> bitLength - 1u -i) & 0x01u)
+			if ((rawValue>>(bitLength - 1u -i)) & 0x01u)
 			{
 				DataPtr[byteIdx] |= (1u << bitInByte);
 			} else
@@ -269,7 +270,7 @@ Std_ReturnType Com_GetSignalUint8(uint16_t SignalId, uint8_t* ValuePtr){
 		return E_NOT_OK;
 	}
 
-	*ValuePtr = s_SigCacheUint8[signalId];
+	*ValuePtr = s_SigCacheUint8[SignalId];
 	return E_OK;
 }
 
@@ -280,7 +281,7 @@ Std_ReturnType Com_GetSignalUint16(uint16_t SignalId, uint16_t* ValuePtr){
 		return E_NOT_OK;
 	}
 
-	*ValuePtr = s_SigCacheUint16[signalId];
+	*ValuePtr = s_SigCacheUint16[SignalId];
 	return E_OK;
 }
 
@@ -291,6 +292,6 @@ Std_ReturnType Com_GetSignalUint32(uint16_t SignalId, uint32_t* ValuePtr){
 			return E_NOT_OK;
 		}
 
-	*ValuePtr = s_SigCacheUint32[signalId];
+	*ValuePtr = s_SigCacheUint32[SignalId];
 	return E_OK;
 }

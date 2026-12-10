@@ -14,11 +14,12 @@
 #define CAN_EXT_ID_MASK 0x3FFFFU // 扩展ID掩码
 #define CAN_DLC_SHIFT 16U
 #define CAN_DLC_MASK 0xFU // DLC掩码
+#define CAN_TX_MB_INDEX 9U // 发送MB
 
 static Can_RingBuffer_t s_RxRingBuf; // 接收Buffer，对外不可见
 static Can_RingBuffer_t s_TxRingBuf; // 发送Buffer，对外不可见
-#define CAN_ENTER_CRITICAL()    __disable_irq()
-#define CAN_EXIT_CRITICAL()     __enable_irq()
+#define CAN_ENTER_CRITICAL()    OsIf_SuspendAllInterrupts()
+#define CAN_EXIT_CRITICAL()     OsIf_ResumeAllInterrupts()
 
 static uint32_t s_TxErrorCnt = 0;
 static uint32_t s_RxErrorCnt = 0;
@@ -97,12 +98,35 @@ void CAN_MainFunction_Read(void) {
 }
 
 void CAN_MainFunction_Write(void) {
+	Flexcan_Ip_MsgBuffType txFrame;
+	Flexcan_Ip_DataInfoType txInfo;
 
+	// 1、查询MB传输状态
+	if (FlexCAN_Ip_GetTransferStatus(INST_FLEXCAN_0, CAN_TX_MB_INDEX) != FLEXCAN_STATUS_SUCCESS)
+	{
+	  return;
+	}
+	// 2、队列空就返回
+	if ( Can_RingBuffer_IsEmpty(&s_TxRingBuf) )
+	{
+	  return;
+	}
+	// 3、组装数据
+	Can_RingBuffer_Pop(&s_TxRingBuf, &txFrame);
+	txInfo.msg_id_type = FLEXCAN_MSG_ID_STD;
+	txInfo.data_length = txFrame.dataLen;
+	txInfo.is_polling = FALSE; // 不使用轮询，轮询状态下需要手动更新标志
+	txInfo.is_remote = FALSE; // 非远程帧
+	// 4、发送
+	FlexCAN_Ip_Send(INST_FLEXCAN_0, CAN_TX_MB_INDEX, &txInfo, txFrame.msgId, txFrame.data);
 }
+
 
 Std_ReturnType Can_Write(uint8_t HwChannel, const PduInfoType* PduInfo)
 {
 	Std_ReturnType ret = E_NOT_OK;
+	Flexcan_Ip_MsgBuffType* txFrame;
+
 	// 1.参数校验
 	if (PduInfo == NULL || PduInfo->DataPtr == NULL)
 	{
@@ -115,14 +139,13 @@ Std_ReturnType Can_Write(uint8_t HwChannel, const PduInfoType* PduInfo)
 	}
 
 	// 2.组装帧结构
-	Flexcan_Ip_MsgBuffType* txFrame;
 	txFrame->msgId = PduInfo->CanId;
 	txFrame->dataLen = PduInfo->Dlc;
 	memcpy(txFrame->data, PduInfo->DataPtr, PduInfo->Dlc);
 
 	// 3.放入环形队列，等待消费发送
 	CAN_ENTER_CRITICAL(); // 关中断，禁止调度
-	if (CAN_RingBuffer_IsFull(&s_TxRingBuf))
+	if (Can_RingBuffer_IsFull(&s_TxRingBuf))
 	{
 		s_TxErrorCnt++;
 		ret = E_NOT_OK;
@@ -133,7 +156,6 @@ Std_ReturnType Can_Write(uint8_t HwChannel, const PduInfoType* PduInfo)
 	CAN_EXIT_CRITICAL(); // 打开中断
 	return ret;
 }
-
 
 
 void CAN0_Rx_Callback(uint8 instance, Flexcan_Ip_EventType eventType,

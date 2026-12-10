@@ -21,6 +21,7 @@
 #include "semphr.h"
 #include "Siul2_Port_Ip.h"
 #include "Siul2_Dio_Ip.h"
+#include "IntCtrl_Ip.h"
 
 #define main_TASK_PRIORITY                ( tskIDLE_PRIORITY + 2 )
 
