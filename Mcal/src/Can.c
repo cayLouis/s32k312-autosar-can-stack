@@ -83,7 +83,7 @@ static uint32_t Can_GetRealCanId(uint32_t cs, uint32_t msgId)
 	}
 }
 
-void CAN_MainFunction_Read(void) {
+void Can_MainFunction_Read(void) {
 
 	Flexcan_Ip_MsgBuffType rxFrame;
 	PduInfoType pduInfo;
@@ -97,7 +97,7 @@ void CAN_MainFunction_Read(void) {
 	}
 }
 
-void CAN_MainFunction_Write(void) {
+void Can_MainFunction_Write(void) {
 	Flexcan_Ip_MsgBuffType txFrame;
 	Flexcan_Ip_DataInfoType txInfo;
 
@@ -125,7 +125,7 @@ void CAN_MainFunction_Write(void) {
 Std_ReturnType Can_Write(uint8_t HwChannel, const PduInfoType* PduInfo)
 {
 	Std_ReturnType ret = E_NOT_OK;
-	Flexcan_Ip_MsgBuffType* txFrame;
+	Flexcan_Ip_MsgBuffType txFrame;
 
 	// 1.参数校验
 	if (PduInfo == NULL || PduInfo->DataPtr == NULL)
@@ -139,9 +139,9 @@ Std_ReturnType Can_Write(uint8_t HwChannel, const PduInfoType* PduInfo)
 	}
 
 	// 2.组装帧结构
-	txFrame->msgId = PduInfo->CanId;
-	txFrame->dataLen = PduInfo->Dlc;
-	memcpy(txFrame->data, PduInfo->DataPtr, PduInfo->Dlc);
+	txFrame.msgId = PduInfo->CanId;
+	txFrame.dataLen = PduInfo->Dlc;
+	memcpy(&txFrame.data, PduInfo->DataPtr, PduInfo->Dlc);
 
 	// 3.放入环形队列，等待消费发送
 	CAN_ENTER_CRITICAL(); // 关中断，禁止调度

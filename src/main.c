@@ -22,11 +22,26 @@
 #include "Siul2_Port_Ip.h"
 #include "Siul2_Dio_Ip.h"
 #include "IntCtrl_Ip.h"
+#include "Can.h"
+#include "Com.h"
 
 #define main_TASK_PRIORITY                ( tskIDLE_PRIORITY + 2 )
 
-SemaphoreHandle_t sem_handle;
+//SemaphoreHandle_t sem_handle;
 volatile BaseType_t testResult = 0x33U;
+
+
+void OsTask_5ms(void *pvParameter)
+{
+	for (;;)
+	{
+		// 1、先处理接收
+		Can_MainFunction_Read();
+
+		// 2、再处理发送
+		Can_MainFunction_Write();
+	}
+}
 
 /**
 * @brief        SendTask is used to give the semaphore
@@ -39,7 +54,6 @@ void SendTask( void *pvParameters )
 
     for( ;; )
     {
-        operation_status = xSemaphoreGive(sem_handle);
         configASSERT(operation_status == pdPASS);
         /* Not very exciting - just delay... */
         vTaskDelay(pdMS_TO_TICKS(1000));
@@ -60,7 +74,6 @@ void ReceiveTask( void *pvParameters )
 
     for( ;; )
     {
-        operation_status = xSemaphoreTake(sem_handle, portMAX_DELAY);
         configASSERT(operation_status == pdPASS);
         Siul2_Dio_Ip_TogglePins(LED_PORT, (1 << LED_PIN));
         if(count++ > 10)
@@ -95,7 +108,11 @@ int main(void)
         while(1); /* Error during initialization. */
     }
 
-    vSemaphoreCreateBinary(sem_handle);
+    // 初始化工作
+    Can_Init();
+    Com_Init();
+
+//    vSemaphoreCreateBinary(sem_handle);
     xTaskCreate( SendTask   , ( const char * const ) "SendTask", configMINIMAL_STACK_SIZE, (void*)0, main_TASK_PRIORITY, NULL );
     xTaskCreate( ReceiveTask, ( const char * const ) "RecTask" , configMINIMAL_STACK_SIZE, (void*)0, main_TASK_PRIORITY + 1, NULL );
     vTaskStartScheduler();

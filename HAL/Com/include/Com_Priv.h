@@ -11,7 +11,9 @@
 #include "Com.h"
 #include "CanIf.h"
 
-#define COM_PDU_MAX_COUNT 32u
+#define COM_PDU_MAX_COUNT    32u
+#define COM_TX_PDU_MAX_LEN   8u    /* = max(Com_TxPduCfg[].Length) */
+#define COM_RX_PDU_MAX_LEN   8u    /* = max(Com_RxPduCfg[].Length) */
 
 // 信号类型枚举定义
 typedef enum {
@@ -29,11 +31,12 @@ typedef enum {
 	COM_BYTE_ORDER_MOTORALA // 大端
 } Com_ByteOrderType;
 
-// PDU方向枚举值定义
 typedef enum {
-	COM_PDU_DIR_RX = 0u,
-	COM_PDU_DIR_TX
-} Com_PduDirectionType;
+	COM_TX_PERIODIC = 0U, // 周期型
+	COM_TX_EVENT, // 事件型
+	COM_TX_MIXED // 混合型
+} Com_PduTxMode;
+
 
 // 信号配置结构体
 typedef struct {
@@ -44,21 +47,55 @@ typedef struct {
 	Com_SignalType signalType; // 信号类型
 	float Factor; // 缩放因子
 	float Offset; // 偏移量
+	uint16_t PduId; // PduId，用户反查PDU配置
 } Com_SignalConfigType;
 
-// PDU-信号映射结构体
+// 发送PDU配置结构体
 typedef struct {
 	uint16_t PduId; // 逻辑PDU ID (与CanIf层对应)
-	Com_PduDirectionType Direction; // PDU方向
-	const Com_SignalConfigType* SignalList;
-	uint8_t SignalCount; // 信号数量
-	uint16_t TxPeriodMs; // 发送周期，仅发送PDU有效，接收设为0
-	uint16_t RxTimeoutMs; // 接收超时，仅接收PDU有效，发送设为0
-} Com_PduSignalMapType;
+	uint8_t Length;
+	uint16_t PeriodMs; // 0 代表纯事件型
+	uint8_t SigStart;
+	uint8_t SigCount;
+	Com_PduTxMode TxMode; // 发送模式 
+} Com_TxPduCfgType;
 
-extern const Com_SignalConfigType Com_SignalConfigTable[];
-extern const Com_PduSignalMapType Com_PduMapTable[];
-extern const uint8_t Com_PduMapCount;
+// 接收PDU配置结构体
+typedef struct {
+	uint16_t PduId; // 逻辑PDU ID (与CanIf层对应)
+	uint8_t Length;
+	uint16_t TimeoutMs; // 超时
+	uint8_t SigStart;
+	uint8_t SigCount;
+} Com_RxPduCfgType;
+
+// 发送I-PDU缓冲结构体
+type struct {
+	uint8_t Sdu[COM_TX_PDU_MAX_LEN];
+	uint8_t Length; // 实际长度
+	uint16_t PeriodMs; 
+	uint32_t TxTimerMs;
+	boolean TxPending;
+} Com_TxPduBufType;
+
+// 接收I-PDU缓冲结构体
+type struct {
+	uint8_t Sdu[COM_RX_PDU_MAX_LEN];
+	uint8_t Length; // 实际长度
+	uint16_t TimeoutMs; // 剩余超时
+	uint32_t RxTimerMs;
+	boolean TxPending;
+} Com_RxPduBufType;
+
+
+extern const Com_SignalConfigType Com_TxSigCfg[]; // 发送信号定义
+extern const Com_TxPduCfgType Com_TxPduCfg[]; // 发送PDU定义
+extern const uint8_t Com_TxPduCount; // 发送PDU的数量
+
+extern const Com_SignalConfigType Com_RxSigCfg[];
+extern const Com_RxPduCfgType Com_RxPduCfg[];
+extern const uint8_t Com_RxPduCount; // 接收PDU的数量
+
 
 uint32_t Com_ExtractRawValue(const uint8_t* DataPtr, const Com_SignalConfigType* SigCfg);
 void Com_UpdateSignal(const Com_SignalConfigType* sigCfg, uint32_t rawValue);

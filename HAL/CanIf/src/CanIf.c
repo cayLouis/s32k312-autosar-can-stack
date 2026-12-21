@@ -26,7 +26,7 @@ void CanIf_RxIndication(uint8_t HwChannel, const PduInfoType* pduInfo) {
 
 		// 回调
 		if (cfg->RxCallback != NULL) {
-			cfg->RxCallback(cfg->PduId, pduInfo->DataPtr, pduInfo->Dlc);
+			cfg->RxCallback(cfg->PduId, pduInfo);
 		}
 	}
 }

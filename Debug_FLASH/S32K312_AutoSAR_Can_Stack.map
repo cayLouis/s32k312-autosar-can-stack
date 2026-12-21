@@ -7536,6 +7536,71 @@ Discarded input sections
  .group         0x00000000        0xc ./src/main.o
  .group         0x00000000        0xc ./src/main.o
  .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
  .debug_macro   0x00000000      0xa90 ./src/main.o
  .debug_macro   0x00000000       0x22 ./src/main.o
  .debug_macro   0x00000000       0x56 ./src/main.o
@@ -7627,6 +7692,71 @@ Discarded input sections
  .debug_macro   0x00000000       0x50 ./src/main.o
  .debug_macro   0x00000000       0x50 ./src/main.o
  .debug_macro   0x00000000       0x34 ./src/main.o
+ .debug_macro   0x00000000       0x35 ./src/main.o
+ .debug_macro   0x00000000     0x51fd ./src/main.o
+ .debug_macro   0x00000000      0xd0a ./src/main.o
+ .debug_macro   0x00000000       0xf8 ./src/main.o
+ .debug_macro   0x00000000      0x159 ./src/main.o
+ .debug_macro   0x00000000      0xd4e ./src/main.o
+ .debug_macro   0x00000000      0x2ea ./src/main.o
+ .debug_macro   0x00000000       0x8e ./src/main.o
+ .debug_macro   0x00000000     0x4eed ./src/main.o
+ .debug_macro   0x00000000      0x765 ./src/main.o
+ .debug_macro   0x00000000      0x781 ./src/main.o
+ .debug_macro   0x00000000      0xb4d ./src/main.o
+ .debug_macro   0x00000000     0x14dd ./src/main.o
+ .debug_macro   0x00000000      0x867 ./src/main.o
+ .debug_macro   0x00000000       0xd6 ./src/main.o
+ .debug_macro   0x00000000      0x106 ./src/main.o
+ .debug_macro   0x00000000      0x507 ./src/main.o
+ .debug_macro   0x00000000      0x76c ./src/main.o
+ .debug_macro   0x00000000      0xe1f ./src/main.o
+ .debug_macro   0x00000000      0x923 ./src/main.o
+ .debug_macro   0x00000000      0xce3 ./src/main.o
+ .debug_macro   0x00000000      0x2ce ./src/main.o
+ .debug_macro   0x00000000      0x204 ./src/main.o
+ .debug_macro   0x00000000     0x15b6 ./src/main.o
+ .debug_macro   0x00000000      0x529 ./src/main.o
+ .debug_macro   0x00000000      0x234 ./src/main.o
+ .debug_macro   0x00000000      0x2c6 ./src/main.o
+ .debug_macro   0x00000000      0x2d9 ./src/main.o
+ .debug_macro   0x00000000      0xf51 ./src/main.o
+ .debug_macro   0x00000000       0xf2 ./src/main.o
+ .debug_macro   0x00000000      0x2c8 ./src/main.o
+ .debug_macro   0x00000000       0xb3 ./src/main.o
+ .debug_macro   0x00000000      0x1c2 ./src/main.o
+ .debug_macro   0x00000000      0x56e ./src/main.o
+ .debug_macro   0x00000000      0x3f8 ./src/main.o
+ .debug_macro   0x00000000      0x258 ./src/main.o
+ .debug_macro   0x00000000      0x4a2 ./src/main.o
+ .debug_macro   0x00000000      0xb8b ./src/main.o
+ .debug_macro   0x00000000       0x2e ./src/main.o
+ .debug_macro   0x00000000      0x12b ./src/main.o
+ .debug_macro   0x00000000       0x46 ./src/main.o
+ .debug_macro   0x00000000      0x126 ./src/main.o
+ .debug_macro   0x00000000       0x5e ./src/main.o
+ .debug_macro   0x00000000       0xea ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0x43 ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0xba ./src/main.o
+ .debug_macro   0x00000000       0x58 ./src/main.o
+ .debug_macro   0x00000000       0x18 ./src/main.o
+ .debug_macro   0x00000000       0x35 ./src/main.o
+ .debug_macro   0x00000000       0x34 ./src/main.o
+ .debug_macro   0x00000000       0x16 ./src/main.o
+ .debug_macro   0x00000000       0x43 ./src/main.o
+ .debug_macro   0x00000000       0x34 ./src/main.o
+ .debug_macro   0x00000000       0x10 ./src/main.o
+ .debug_macro   0x00000000       0x52 ./src/main.o
+ .debug_macro   0x00000000      0x182 ./src/main.o
+ .debug_macro   0x00000000      0x356 ./src/main.o
+ .debug_macro   0x00000000       0x10 ./src/main.o
+ .debug_macro   0x00000000       0x35 ./src/main.o
 
 Memory Configuration
 
@@ -7733,7 +7863,7 @@ END GROUP
                 0x00000200                HEAP_SIZE = DEFINED (__heap_size__)?__heap_size__:0x200
                 0x20407fff                __STANDBY_RAM_LIMIT_END = 0x20407fff
 
-.pflash         0x00400000    0x10900
+.pflash         0x00400000    0x10890
  *(.boot_header)
  .boot_header   0x00400000      0x100 ./Project_Settings/Startup_Code/startup_cm7.o
                 0x00402000                . = ALIGN (0x2000)
@@ -7760,890 +7890,890 @@ END GROUP
  *(.systeminit)
                 0x00402634                . = ALIGN (0x4)
  *(.text.startup)
- .text.startup  0x00402634       0x7c ./src/main.o
+ .text.startup  0x00402634       0x64 ./src/main.o
                 0x00402634                main
-                0x004026b0                . = ALIGN (0x4)
+                0x00402698                . = ALIGN (0x4)
  *(.text)
- .text          0x004026b0        0x2 ./APP/Light/Light.o
-                0x004026b0                LightMusicRhythm
- .text          0x004026b2        0x0 ./FreeRTOS/Source/croutine.o
- *fill*         0x004026b2        0x2 
- .text          0x004026b4      0x2d0 ./FreeRTOS/Source/event_groups.o
-                0x004026b4                xEventGroupCreate
-                0x004026ce                xEventGroupWaitBits
-                0x004027a6                xEventGroupClearBits
-                0x004027d0                vEventGroupClearBitsCallback
-                0x004027d4                xEventGroupClearBitsFromISR
-                0x004027e4                xEventGroupGetBitsFromISR
-                0x00402810                xEventGroupSetBits
-                0x0040287a                xEventGroupSync
-                0x0040292c                vEventGroupSetBitsCallback
-                0x00402930                vEventGroupDelete
-                0x00402968                xEventGroupSetBitsFromISR
-                0x00402978                uxEventGroupGetNumber
-                0x0040297e                vEventGroupSetNumber
- .text          0x00402984       0x80 ./FreeRTOS/Source/list.o
-                0x00402984                vListInitialise
-                0x0040299a                vListInitialiseItem
-                0x004029a0                vListInsertEnd
-                0x004029b8                vListInsert
-                0x004029e6                uxListRemove
- .text          0x00402a04      0xb18 ./FreeRTOS/Source/queue.o
-                0x00402b1e                xQueueGenericReset
-                0x00402b9c                xQueueGenericCreate
-                0x00402be2                xQueueGetMutexHolder
-                0x00402c02                xQueueGetMutexHolderFromISR
-                0x00402c14                xQueueCreateCountingSemaphore
-                0x00402c30                xQueueGenericSend
-                0x00402d5e                xQueueCreateMutex
-                0x00402d82                xQueueGiveMutexRecursive
-                0x00402db0                xQueueGenericSendFromISR
-                0x00402e6a                xQueueGiveFromISR
-                0x00402f08                xQueueReceive
-                0x0040301c                xQueueSemaphoreTake
-                0x00403164                xQueueTakeMutexRecursive
-                0x0040319a                xQueuePeek
-                0x004032ae                xQueueReceiveFromISR
-                0x00403350                xQueuePeekFromISR
-                0x004033ac                uxQueueMessagesWaiting
-                0x004033c8                uxQueueSpacesAvailable
-                0x004033e8                uxQueueMessagesWaitingFromISR
-                0x004033f2                uxQueueGetQueueNumber
-                0x004033f6                vQueueSetQueueNumber
-                0x004033fa                ucQueueGetQueueType
-                0x00403400                uxQueueGetQueueItemSize
-                0x00403404                uxQueueGetQueueLength
-                0x00403408                xQueueIsQueueEmptyFromISR
-                0x00403418                xQueueIsQueueFullFromISR
-                0x0040342a                vQueueAddToRegistry
-                0x0040346c                pcQueueGetName
-                0x00403494                vQueueUnregisterQueue
-                0x004034c0                vQueueDelete
-                0x004034d4                vQueueWaitForMessageRestricted
- .text          0x0040351c      0x6d6 ./FreeRTOS/Source/stream_buffer.o
-                0x00403690                xStreamBufferGenericCreate
-                0x004036f6                vStreamBufferDelete
-                0x0040370e                xStreamBufferReset
-                0x0040374c                xStreamBufferResetFromISR
-                0x004037a6                xStreamBufferSetTriggerLevel
-                0x004037c0                xStreamBufferSpacesAvailable
-                0x004037e4                xStreamBufferBytesAvailable
-                0x004037ec                xStreamBufferSend
-                0x004038e0                xStreamBufferSendFromISR
-                0x00403970                xStreamBufferReceive
-                0x00403a2a                xStreamBufferNextMessageLengthBytes
-                0x00403a60                xStreamBufferReceiveFromISR
-                0x00403ae4                xStreamBufferIsEmpty
-                0x00403af6                xStreamBufferIsFull
-                0x00403b18                xStreamBufferSendCompletedFromISR
-                0x00403b68                xStreamBufferReceiveCompletedFromISR
-                0x00403bb8                uxStreamBufferGetStreamBufferNotificationIndex
-                0x00403bc2                vStreamBufferSetStreamBufferNotificationIndex
-                0x00403be2                uxStreamBufferGetStreamBufferNumber
-                0x00403be6                vStreamBufferSetStreamBufferNumber
-                0x00403bea                ucStreamBufferGetStreamBufferType
- *fill*         0x00403bf2        0x2 
- .text          0x00403bf4     0x1940 ./FreeRTOS/Source/tasks.o
-                0x00403d5c                xTaskCreate
-                0x00403eec                vTaskDelete
-                0x00403f88                eTaskGetState
-                0x00404000                uxTaskPriorityGet
-                0x00404020                uxTaskPriorityGetFromISR
-                0x00404060                uxTaskBasePriorityGet
-                0x00404080                uxTaskBasePriorityGetFromISR
-                0x004040c0                vTaskPrioritySet
-                0x00404190                vTaskResume
-                0x00404214                xTaskResumeFromISR
-                0x004042c8                vTaskStartScheduler
-                0x00404350                vTaskEndScheduler
-                0x00404398                vTaskSuspendAll
-                0x004043ac                xTaskGetTickCount
-                0x004043b8                xTaskGetTickCountFromISR
-                0x004043c8                uxTaskGetNumberOfTasks
-                0x004043d4                pcTaskGetName
-                0x004043e8                xTaskIncrementTick
-                0x00404524                xTaskResumeAll
-                0x00404634                xTaskDelayUntil
-                0x004046a4                vTaskDelay
-                0x004046e4                xTaskGetHandle
-                0x00404758                xTaskCatchUpTicks
-                0x0040478c                xTaskAbortDelay
-                0x00404818                vTaskSwitchContext
-                0x00404878                vTaskSuspend
-                0x00404910                vTaskPlaceOnEventList
-                0x00404934                vTaskPlaceOnUnorderedEventList
-                0x00404984                vTaskPlaceOnEventListRestricted
-                0x004049d0                xTaskRemoveFromEventList
-                0x00404a88                vTaskRemoveFromUnorderedEventList
-                0x00404b24                vTaskSetTimeOutState
-                0x00404b4c                vTaskInternalSetTimeOutState
-                0x00404b60                xTaskCheckForTimeOut
-                0x00404bcc                vTaskMissedYield
-                0x00404bdc                uxTaskGetTaskNumber
-                0x00404be2                vTaskSetTaskNumber
-                0x00404be8                vTaskGetInfo
-                0x00404cba                uxTaskGetSystemState
-                0x00404d58                uxTaskGetStackHighWaterMark
-                0x00404d74                xTaskGetCurrentTaskHandle
-                0x00404d80                xTaskGetCurrentTaskHandleForCore
-                0x00404d90                xTaskGetSchedulerState
-                0x00404db0                xTaskPriorityInherit
-                0x00404e40                xTaskPriorityDisinherit
-                0x00404eb8                vTaskPriorityDisinheritAfterTimeout
-                0x00404f44                vTaskListTasks
-                0x0040502c                uxTaskResetEventItemValue
-                0x00405044                pvTaskIncrementMutexHeldCount
-                0x00405058                ulTaskGenericNotifyTake
-                0x004050dc                xTaskGenericNotifyWait
-                0x00405188                xTaskGenericNotify
-                0x0040526c                xTaskGenericNotifyFromISR
-                0x004053a4                vTaskGenericNotifyGiveFromISR
-                0x004054a0                xTaskGenericNotifyStateClear
-                0x004054d4                ulTaskGenericNotifyValueClear
-                0x00405504                vTaskResetState
- .text          0x00405534      0x4cc ./FreeRTOS/Source/timers.o
-                0x004057bc                xTimerCreateTimerTask
-                0x004057f8                xTimerCreate
-                0x00405844                xTimerGenericCommandFromTask
-                0x00405884                xTimerGenericCommandFromISR
-                0x004058b8                xTimerGetTimerDaemonTaskHandle
-                0x004058c8                xTimerGetPeriod
-                0x004058d2                vTimerSetReloadMode
-                0x004058fe                xTimerGetReloadMode
-                0x00405920                uxTimerGetReloadMode
-                0x00405924                xTimerGetExpiryTime
-                0x0040592e                pcTimerGetName
-                0x00405938                xTimerIsTimerActive
-                0x0040595a                pvTimerGetTimerID
-                0x00405976                vTimerSetTimerID
-                0x00405990                xTimerPendFunctionCallFromISR
-                0x004059b8                xTimerPendFunctionCall
-                0x004059e8                uxTimerGetTimerNumber
-                0x004059ec                vTimerSetTimerNumber
-                0x004059f0                vTimerResetState
- .text          0x00405a00        0x0 ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/mpu_wrappers.o
- .text          0x00405a00        0x0 ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/mru_smp.o
- .text          0x00405a00      0x35c ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/port.o
-                0x00405a3c                PendSV_Handler
-                0x00405ab0                SVC_Handler
-                0x00405b14                pxPortInitialiseStack
-                0x00405b38                prvPortStartFirstTask
-                0x00405b5c                vPortEndScheduler
-                0x00405b70                vPortEnterCritical
-                0x00405bb0                vPortExitCritical
-                0x00405bd0                SysTick_Handler
-                0x00405c0e                vPortSetupTimerInterrupt
-                0x00405c28                xPortStartScheduler
-                0x00405d18                vPortValidateInterruptPriority
- .text          0x00405d5c       0x84 ./FreeRTOS/Source/portable/MemMang/heap_1.o
-                0x00405d5c                pvPortMalloc
-                0x00405db0                vPortFree
-                0x00405db8                vPortInitialiseBlocks
-                0x00405dc4                xPortGetFreeHeapSize
-                0x00405dd4                vPortHeapResetState
- .text          0x00405de0       0xc4 ./HAL/CanIf/src/CanIf.o
-                0x00405de0                CanIf_Init
-                0x00405de2                CanIf_RxIndication
-                0x00405e2c                CanIf_RegisterRxCallback
-                0x00405e58                CanIf_Transmit
- .text          0x00405ea4        0x0 ./HAL/CanIf/src/CanIf_Cfg.o
- .text          0x00405ea4      0x3c4 ./HAL/Com/src/Com.o
-                0x00405ea4                Com_Init
-                0x00405edc                Com_MainFunction
-                0x004060b8                Com_TriggerTransmit
-                0x004060bc                Com_ExtractRawValue
-                0x0040612e                Com_RxIndication
-                0x00406210                Com_GetSignalUint8
-                0x0040622c                Com_GetSignalUint16
-                0x0040624c                Com_GetSignalUint32
- .text          0x00406268        0x0 ./HAL/Com/src/Com_Cfg.o
- .text          0x00406268      0x1b4 ./Mcal/src/Can.o
-                0x00406268                Can_Init
-                0x00406304                CAN_MainFunction_Read
-                0x00406344                CAN_MainFunction_Write
-                0x0040638c                Can_Write
-                0x004063e4                CAN0_Rx_Callback
- .text          0x0040641c        0x0 ./Mcal/src/Can_MbConfig.o
- .text          0x0040641c       0xb0 ./Mcal/src/Can_RingBuffer.o
-                0x0040641c                Can_RingBuffer_Init
-                0x00406432                Can_RingBuffer_IsFull
-                0x0040644c                Can_RingBuffer_IsEmpty
-                0x00406460                Can_RingBuffer_Push
-                0x0040649a                Can_RingBuffer_Pop
- .text          0x004064cc        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
- .text          0x004064cc        0x0 ./Project_Settings/Startup_Code/exceptions.o
- .text          0x004064cc        0x0 ./Project_Settings/Startup_Code/nvic.o
- .text          0x004064cc        0x0 ./Project_Settings/Startup_Code/startup.o
- .text          0x004064cc        0x0 ./Project_Settings/Startup_Code/startup_cm7.o
- .text          0x004064cc        0x0 ./Project_Settings/Startup_Code/system.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_Data.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_Divider.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_DividerTrigger.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_ExtOsc.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_FracDiv.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_Frequency.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_Gate.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_IntOsc.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_Irq.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_Monitor.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_Pll.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_Selector.o
- .text          0x004064cc        0x0 ./RTD/src/Clock_Ip_Specific.o
- .text          0x004064cc        0x0 ./RTD/src/Det.o
- .text          0x004064cc        0x0 ./RTD/src/Det_stub.o
- .text          0x004064cc       0x14 ./RTD/src/FlexCAN_Ip.o
- .text          0x004064e0       0x14 ./RTD/src/FlexCAN_Ip_HwAccess.o
- .text          0x004064f4        0x0 ./RTD/src/FlexCAN_Ip_Irq.o
- .text          0x004064f4       0x14 ./RTD/src/IntCtrl_Ip.o
- .text          0x00406508        0x0 ./RTD/src/OsIf_Interrupts.o
- .text          0x00406508        0x0 ./RTD/src/OsIf_Software_Semaphore.o
- .text          0x00406508        0x0 ./RTD/src/OsIf_Timer.o
- .text          0x00406508        0x0 ./RTD/src/OsIf_Timer_System.o
- .text          0x00406508        0x0 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .text          0x00406508        0x6 ./RTD/src/SchM_BaseNXP.o
-                0x00406508                BaseNXP_schm_read_msr
- .text          0x0040650e        0x6 ./RTD/src/SchM_Can_43_FLEXCAN.o
-                0x0040650e                Can_43_FLEXCan_43_FLEXCAN_schm_read_msr
- .text          0x00406514        0x6 ./RTD/src/SchM_Dio.o
-                0x00406514                Dio_schm_read_msr
- .text          0x0040651a        0x6 ./RTD/src/SchM_Mcu.o
-                0x0040651a                Mcu_schm_read_msr
- .text          0x00406520        0x6 ./RTD/src/SchM_Port.o
-                0x00406520                Port_schm_read_msr
- .text          0x00406526       0x14 ./RTD/src/Siul2_Dio_Ip.o
- .text          0x0040653a       0x14 ./RTD/src/Siul2_Port_Ip.o
- .text          0x0040654e        0x0 ./RTD/src/Tspc_Port_Ip.o
- .text          0x0040654e        0x0 ./board/Siul2_Port_Ip_Cfg.o
- .text          0x0040654e        0x0 ./board/Tspc_Port_Ip_Cfg.o
- .text          0x0040654e        0x0 ./generate/src/Clock_Ip_Cfg.o
- .text          0x0040654e        0x0 ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
- .text          0x0040654e        0x0 ./generate/src/IntCtrl_Ip_Cfg.o
- .text          0x0040654e        0x0 ./generate/src/OsIf_Cfg.o
- *fill*         0x0040654e        0x2 
- .text          0x00406550       0x64 ./src/main.o
-                0x00406550                SendTask
-                0x00406578                ReceiveTask
- .text          0x004065b4        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
- .text          0x004065b4        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memmove.o)
- .text          0x004065b4        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
- .text          0x004065b4        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-snprintf.o)
- .text          0x004065b4        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strcpy.o)
- .text          0x004065b4       0x10 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strlen.o)
-                0x004065b4                strlen
- .text          0x004065c4        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
- .text          0x004065c4        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
- .text          0x004065c4        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
- *fill*         0x004065c4        0xc 
- .text          0x004065d0       0xa0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memchr.o)
-                0x004065d0                memchr
- .text          0x00406670        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-freer.o)
- .text          0x00406670        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
- .text          0x00406670        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-reallocr.o)
- .text          0x00406670        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-sbrkr.o)
- .text          0x00406670        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mlock.o)
- .text          0x00406670        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-msizer.o)
- .text          0x00406670        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
- .text          0x00406670       0x30 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
-                0x00406670                __aeabi_uldivmod
- .text          0x004066a0      0x2d8 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x004066a0                __udivmoddi4
- .text          0x00406978        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
-                0x00406978                __aeabi_idiv0
-                0x00406978                __aeabi_ldiv0
- .text          0x0040697c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .text          0x00402698        0x2 ./APP/Light/Light.o
+                0x00402698                LightMusicRhythm
+ .text          0x0040269a        0x0 ./FreeRTOS/Source/croutine.o
+ *fill*         0x0040269a        0x2 
+ .text          0x0040269c      0x2d0 ./FreeRTOS/Source/event_groups.o
+                0x0040269c                xEventGroupCreate
+                0x004026b6                xEventGroupWaitBits
+                0x0040278e                xEventGroupClearBits
+                0x004027b8                vEventGroupClearBitsCallback
+                0x004027bc                xEventGroupClearBitsFromISR
+                0x004027cc                xEventGroupGetBitsFromISR
+                0x004027f8                xEventGroupSetBits
+                0x00402862                xEventGroupSync
+                0x00402914                vEventGroupSetBitsCallback
+                0x00402918                vEventGroupDelete
+                0x00402950                xEventGroupSetBitsFromISR
+                0x00402960                uxEventGroupGetNumber
+                0x00402966                vEventGroupSetNumber
+ .text          0x0040296c       0x80 ./FreeRTOS/Source/list.o
+                0x0040296c                vListInitialise
+                0x00402982                vListInitialiseItem
+                0x00402988                vListInsertEnd
+                0x004029a0                vListInsert
+                0x004029ce                uxListRemove
+ .text          0x004029ec      0xb18 ./FreeRTOS/Source/queue.o
+                0x00402b06                xQueueGenericReset
+                0x00402b84                xQueueGenericCreate
+                0x00402bca                xQueueGetMutexHolder
+                0x00402bea                xQueueGetMutexHolderFromISR
+                0x00402bfc                xQueueCreateCountingSemaphore
+                0x00402c18                xQueueGenericSend
+                0x00402d46                xQueueCreateMutex
+                0x00402d6a                xQueueGiveMutexRecursive
+                0x00402d98                xQueueGenericSendFromISR
+                0x00402e52                xQueueGiveFromISR
+                0x00402ef0                xQueueReceive
+                0x00403004                xQueueSemaphoreTake
+                0x0040314c                xQueueTakeMutexRecursive
+                0x00403182                xQueuePeek
+                0x00403296                xQueueReceiveFromISR
+                0x00403338                xQueuePeekFromISR
+                0x00403394                uxQueueMessagesWaiting
+                0x004033b0                uxQueueSpacesAvailable
+                0x004033d0                uxQueueMessagesWaitingFromISR
+                0x004033da                uxQueueGetQueueNumber
+                0x004033de                vQueueSetQueueNumber
+                0x004033e2                ucQueueGetQueueType
+                0x004033e8                uxQueueGetQueueItemSize
+                0x004033ec                uxQueueGetQueueLength
+                0x004033f0                xQueueIsQueueEmptyFromISR
+                0x00403400                xQueueIsQueueFullFromISR
+                0x00403412                vQueueAddToRegistry
+                0x00403454                pcQueueGetName
+                0x0040347c                vQueueUnregisterQueue
+                0x004034a8                vQueueDelete
+                0x004034bc                vQueueWaitForMessageRestricted
+ .text          0x00403504      0x6d6 ./FreeRTOS/Source/stream_buffer.o
+                0x00403678                xStreamBufferGenericCreate
+                0x004036de                vStreamBufferDelete
+                0x004036f6                xStreamBufferReset
+                0x00403734                xStreamBufferResetFromISR
+                0x0040378e                xStreamBufferSetTriggerLevel
+                0x004037a8                xStreamBufferSpacesAvailable
+                0x004037cc                xStreamBufferBytesAvailable
+                0x004037d4                xStreamBufferSend
+                0x004038c8                xStreamBufferSendFromISR
+                0x00403958                xStreamBufferReceive
+                0x00403a12                xStreamBufferNextMessageLengthBytes
+                0x00403a48                xStreamBufferReceiveFromISR
+                0x00403acc                xStreamBufferIsEmpty
+                0x00403ade                xStreamBufferIsFull
+                0x00403b00                xStreamBufferSendCompletedFromISR
+                0x00403b50                xStreamBufferReceiveCompletedFromISR
+                0x00403ba0                uxStreamBufferGetStreamBufferNotificationIndex
+                0x00403baa                vStreamBufferSetStreamBufferNotificationIndex
+                0x00403bca                uxStreamBufferGetStreamBufferNumber
+                0x00403bce                vStreamBufferSetStreamBufferNumber
+                0x00403bd2                ucStreamBufferGetStreamBufferType
+ *fill*         0x00403bda        0x2 
+ .text          0x00403bdc     0x1940 ./FreeRTOS/Source/tasks.o
+                0x00403d44                xTaskCreate
+                0x00403ed4                vTaskDelete
+                0x00403f70                eTaskGetState
+                0x00403fe8                uxTaskPriorityGet
+                0x00404008                uxTaskPriorityGetFromISR
+                0x00404048                uxTaskBasePriorityGet
+                0x00404068                uxTaskBasePriorityGetFromISR
+                0x004040a8                vTaskPrioritySet
+                0x00404178                vTaskResume
+                0x004041fc                xTaskResumeFromISR
+                0x004042b0                vTaskStartScheduler
+                0x00404338                vTaskEndScheduler
+                0x00404380                vTaskSuspendAll
+                0x00404394                xTaskGetTickCount
+                0x004043a0                xTaskGetTickCountFromISR
+                0x004043b0                uxTaskGetNumberOfTasks
+                0x004043bc                pcTaskGetName
+                0x004043d0                xTaskIncrementTick
+                0x0040450c                xTaskResumeAll
+                0x0040461c                xTaskDelayUntil
+                0x0040468c                vTaskDelay
+                0x004046cc                xTaskGetHandle
+                0x00404740                xTaskCatchUpTicks
+                0x00404774                xTaskAbortDelay
+                0x00404800                vTaskSwitchContext
+                0x00404860                vTaskSuspend
+                0x004048f8                vTaskPlaceOnEventList
+                0x0040491c                vTaskPlaceOnUnorderedEventList
+                0x0040496c                vTaskPlaceOnEventListRestricted
+                0x004049b8                xTaskRemoveFromEventList
+                0x00404a70                vTaskRemoveFromUnorderedEventList
+                0x00404b0c                vTaskSetTimeOutState
+                0x00404b34                vTaskInternalSetTimeOutState
+                0x00404b48                xTaskCheckForTimeOut
+                0x00404bb4                vTaskMissedYield
+                0x00404bc4                uxTaskGetTaskNumber
+                0x00404bca                vTaskSetTaskNumber
+                0x00404bd0                vTaskGetInfo
+                0x00404ca2                uxTaskGetSystemState
+                0x00404d40                uxTaskGetStackHighWaterMark
+                0x00404d5c                xTaskGetCurrentTaskHandle
+                0x00404d68                xTaskGetCurrentTaskHandleForCore
+                0x00404d78                xTaskGetSchedulerState
+                0x00404d98                xTaskPriorityInherit
+                0x00404e28                xTaskPriorityDisinherit
+                0x00404ea0                vTaskPriorityDisinheritAfterTimeout
+                0x00404f2c                vTaskListTasks
+                0x00405014                uxTaskResetEventItemValue
+                0x0040502c                pvTaskIncrementMutexHeldCount
+                0x00405040                ulTaskGenericNotifyTake
+                0x004050c4                xTaskGenericNotifyWait
+                0x00405170                xTaskGenericNotify
+                0x00405254                xTaskGenericNotifyFromISR
+                0x0040538c                vTaskGenericNotifyGiveFromISR
+                0x00405488                xTaskGenericNotifyStateClear
+                0x004054bc                ulTaskGenericNotifyValueClear
+                0x004054ec                vTaskResetState
+ .text          0x0040551c      0x4cc ./FreeRTOS/Source/timers.o
+                0x004057a4                xTimerCreateTimerTask
+                0x004057e0                xTimerCreate
+                0x0040582c                xTimerGenericCommandFromTask
+                0x0040586c                xTimerGenericCommandFromISR
+                0x004058a0                xTimerGetTimerDaemonTaskHandle
+                0x004058b0                xTimerGetPeriod
+                0x004058ba                vTimerSetReloadMode
+                0x004058e6                xTimerGetReloadMode
+                0x00405908                uxTimerGetReloadMode
+                0x0040590c                xTimerGetExpiryTime
+                0x00405916                pcTimerGetName
+                0x00405920                xTimerIsTimerActive
+                0x00405942                pvTimerGetTimerID
+                0x0040595e                vTimerSetTimerID
+                0x00405978                xTimerPendFunctionCallFromISR
+                0x004059a0                xTimerPendFunctionCall
+                0x004059d0                uxTimerGetTimerNumber
+                0x004059d4                vTimerSetTimerNumber
+                0x004059d8                vTimerResetState
+ .text          0x004059e8        0x0 ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/mpu_wrappers.o
+ .text          0x004059e8        0x0 ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/mru_smp.o
+ .text          0x004059e8      0x35c ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/port.o
+                0x00405a24                PendSV_Handler
+                0x00405a98                SVC_Handler
+                0x00405afc                pxPortInitialiseStack
+                0x00405b20                prvPortStartFirstTask
+                0x00405b44                vPortEndScheduler
+                0x00405b58                vPortEnterCritical
+                0x00405b98                vPortExitCritical
+                0x00405bb8                SysTick_Handler
+                0x00405bf6                vPortSetupTimerInterrupt
+                0x00405c10                xPortStartScheduler
+                0x00405d00                vPortValidateInterruptPriority
+ .text          0x00405d44       0x84 ./FreeRTOS/Source/portable/MemMang/heap_1.o
+                0x00405d44                pvPortMalloc
+                0x00405d98                vPortFree
+                0x00405da0                vPortInitialiseBlocks
+                0x00405dac                xPortGetFreeHeapSize
+                0x00405dbc                vPortHeapResetState
+ .text          0x00405dc8       0xc4 ./HAL/CanIf/src/CanIf.o
+                0x00405dc8                CanIf_Init
+                0x00405dca                CanIf_RxIndication
+                0x00405e14                CanIf_RegisterRxCallback
+                0x00405e40                CanIf_Transmit
+ .text          0x00405e8c        0x0 ./HAL/CanIf/src/CanIf_Cfg.o
+ .text          0x00405e8c      0x3c4 ./HAL/Com/src/Com.o
+                0x00405e8c                Com_Init
+                0x00405ec4                Com_MainFunction
+                0x004060a0                Com_TriggerTransmit
+                0x004060a4                Com_ExtractRawValue
+                0x00406116                Com_RxIndication
+                0x004061f8                Com_GetSignalUint8
+                0x00406214                Com_GetSignalUint16
+                0x00406234                Com_GetSignalUint32
+ .text          0x00406250        0x0 ./HAL/Com/src/Com_Cfg.o
+ .text          0x00406250      0x1b4 ./Mcal/src/Can.o
+                0x00406250                Can_Init
+                0x004062ec                Can_MainFunction_Read
+                0x0040632c                Can_MainFunction_Write
+                0x00406374                Can_Write
+                0x004063cc                CAN0_Rx_Callback
+ .text          0x00406404        0x0 ./Mcal/src/Can_MbConfig.o
+ .text          0x00406404       0xb0 ./Mcal/src/Can_RingBuffer.o
+                0x00406404                Can_RingBuffer_Init
+                0x0040641a                Can_RingBuffer_IsFull
+                0x00406434                Can_RingBuffer_IsEmpty
+                0x00406448                Can_RingBuffer_Push
+                0x00406482                Can_RingBuffer_Pop
+ .text          0x004064b4        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
+ .text          0x004064b4        0x0 ./Project_Settings/Startup_Code/exceptions.o
+ .text          0x004064b4        0x0 ./Project_Settings/Startup_Code/nvic.o
+ .text          0x004064b4        0x0 ./Project_Settings/Startup_Code/startup.o
+ .text          0x004064b4        0x0 ./Project_Settings/Startup_Code/startup_cm7.o
+ .text          0x004064b4        0x0 ./Project_Settings/Startup_Code/system.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_Data.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_Divider.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_DividerTrigger.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_ExtOsc.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_FracDiv.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_Frequency.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_Gate.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_IntOsc.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_Irq.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_Monitor.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_Pll.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_Selector.o
+ .text          0x004064b4        0x0 ./RTD/src/Clock_Ip_Specific.o
+ .text          0x004064b4        0x0 ./RTD/src/Det.o
+ .text          0x004064b4        0x0 ./RTD/src/Det_stub.o
+ .text          0x004064b4       0x14 ./RTD/src/FlexCAN_Ip.o
+ .text          0x004064c8       0x14 ./RTD/src/FlexCAN_Ip_HwAccess.o
+ .text          0x004064dc        0x0 ./RTD/src/FlexCAN_Ip_Irq.o
+ .text          0x004064dc       0x14 ./RTD/src/IntCtrl_Ip.o
+ .text          0x004064f0        0x0 ./RTD/src/OsIf_Interrupts.o
+ .text          0x004064f0        0x0 ./RTD/src/OsIf_Software_Semaphore.o
+ .text          0x004064f0        0x0 ./RTD/src/OsIf_Timer.o
+ .text          0x004064f0        0x0 ./RTD/src/OsIf_Timer_System.o
+ .text          0x004064f0        0x0 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .text          0x004064f0        0x6 ./RTD/src/SchM_BaseNXP.o
+                0x004064f0                BaseNXP_schm_read_msr
+ .text          0x004064f6        0x6 ./RTD/src/SchM_Can_43_FLEXCAN.o
+                0x004064f6                Can_43_FLEXCan_43_FLEXCAN_schm_read_msr
+ .text          0x004064fc        0x6 ./RTD/src/SchM_Dio.o
+                0x004064fc                Dio_schm_read_msr
+ .text          0x00406502        0x6 ./RTD/src/SchM_Mcu.o
+                0x00406502                Mcu_schm_read_msr
+ .text          0x00406508        0x6 ./RTD/src/SchM_Port.o
+                0x00406508                Port_schm_read_msr
+ .text          0x0040650e       0x14 ./RTD/src/Siul2_Dio_Ip.o
+ .text          0x00406522       0x14 ./RTD/src/Siul2_Port_Ip.o
+ .text          0x00406536        0x0 ./RTD/src/Tspc_Port_Ip.o
+ .text          0x00406536        0x0 ./board/Siul2_Port_Ip_Cfg.o
+ .text          0x00406536        0x0 ./board/Tspc_Port_Ip_Cfg.o
+ .text          0x00406536        0x0 ./generate/src/Clock_Ip_Cfg.o
+ .text          0x00406536        0x0 ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
+ .text          0x00406536        0x0 ./generate/src/IntCtrl_Ip_Cfg.o
+ .text          0x00406536        0x0 ./generate/src/OsIf_Cfg.o
+ .text          0x00406536       0x18 ./src/main.o
+                0x00406536                SendTask
+                0x0040653c                ReceiveTask
+                0x00406542                OsTask_5ms
+ .text          0x0040654e        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
+ .text          0x0040654e        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memmove.o)
+ .text          0x0040654e        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .text          0x0040654e        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-snprintf.o)
+ .text          0x0040654e        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strcpy.o)
+ .text          0x0040654e       0x10 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strlen.o)
+                0x0040654e                strlen
+ .text          0x0040655e        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+ .text          0x0040655e        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
+ .text          0x0040655e        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
+ *fill*         0x0040655e        0x2 
+ .text          0x00406560       0xa0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memchr.o)
+                0x00406560                memchr
+ .text          0x00406600        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-freer.o)
+ .text          0x00406600        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
+ .text          0x00406600        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-reallocr.o)
+ .text          0x00406600        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-sbrkr.o)
+ .text          0x00406600        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mlock.o)
+ .text          0x00406600        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-msizer.o)
+ .text          0x00406600        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
+ .text          0x00406600       0x30 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+                0x00406600                __aeabi_uldivmod
+ .text          0x00406630      0x2d8 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x00406630                __udivmoddi4
+ .text          0x00406908        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+                0x00406908                __aeabi_idiv0
+                0x00406908                __aeabi_ldiv0
+ .text          0x0040690c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
  *(.text*)
- .text.memcpy   0x0040697c       0x1c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
-                0x0040697c                memcpy
- .text.memmove  0x00406998       0x34 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memmove.o)
-                0x00406998                memmove
- .text.memset   0x004069cc       0x10 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
-                0x004069cc                memset
+ .text.memcpy   0x0040690c       0x1c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
+                0x0040690c                memcpy
+ .text.memmove  0x00406928       0x34 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memmove.o)
+                0x00406928                memmove
+ .text.memset   0x0040695c       0x10 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+                0x0040695c                memset
  .text._snprintf_r
-                0x004069dc       0x5e c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-snprintf.o)
-                0x004069dc                _snprintf_r
-                0x004069dc                _sniprintf_r
- *fill*         0x00406a3a        0x2 
+                0x0040696c       0x5e c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-snprintf.o)
+                0x0040696c                _snprintf_r
+                0x0040696c                _sniprintf_r
+ *fill*         0x004069ca        0x2 
  .text.snprintf
-                0x00406a3c       0x68 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-snprintf.o)
-                0x00406a3c                sniprintf
-                0x00406a3c                snprintf
- .text.strcpy   0x00406aa4       0x10 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strcpy.o)
-                0x00406aa4                strcpy
+                0x004069cc       0x68 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-snprintf.o)
+                0x004069cc                sniprintf
+                0x004069cc                snprintf
+ .text.strcpy   0x00406a34       0x10 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strcpy.o)
+                0x00406a34                strcpy
  .text.__ssputs_r
-                0x00406ab4       0xb6 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
-                0x00406ab4                __ssputs_r
+                0x00406a44       0xb6 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
+                0x00406a44                __ssputs_r
  .text.__ssprint_r
-                0x00406b6a       0xf6 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
-                0x00406b6a                __ssprint_r
+                0x00406afa       0xf6 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
+                0x00406afa                __ssprint_r
  .text._svfprintf_r
-                0x00406c60      0x200 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
-                0x00406c60                _svfiprintf_r
-                0x00406c60                _svfprintf_r
+                0x00406bf0      0x200 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
+                0x00406bf0                _svfiprintf_r
+                0x00406bf0                _svfprintf_r
  .text._printf_common
-                0x00406e60       0xda c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
-                0x00406e60                _printf_common
- *fill*         0x00406f3a        0x2 
+                0x00406df0       0xda c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
+                0x00406df0                _printf_common
+ *fill*         0x00406eca        0x2 
  .text._printf_i
-                0x00406f3c      0x24c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
-                0x00406f3c                _printf_i
- .text._free_r  0x00407188       0x98 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-freer.o)
-                0x00407188                _free_r
+                0x00406ecc      0x24c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
+                0x00406ecc                _printf_i
+ .text._free_r  0x00407118       0x98 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-freer.o)
+                0x00407118                _free_r
  .text._malloc_r
-                0x00407220       0xb4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
-                0x00407220                _malloc_r
+                0x004071b0       0xb4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
+                0x004071b0                _malloc_r
  .text._realloc_r
-                0x004072d4       0x4c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-reallocr.o)
-                0x004072d4                _realloc_r
- .text._sbrk_r  0x00407320       0x20 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-sbrkr.o)
-                0x00407320                _sbrk_r
+                0x00407264       0x4c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-reallocr.o)
+                0x00407264                _realloc_r
+ .text._sbrk_r  0x004072b0       0x20 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-sbrkr.o)
+                0x004072b0                _sbrk_r
  .text.__malloc_lock
-                0x00407340        0x2 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mlock.o)
-                0x00407340                __malloc_lock
+                0x004072d0        0x2 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mlock.o)
+                0x004072d0                __malloc_lock
  .text.__malloc_unlock
-                0x00407342        0x2 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mlock.o)
-                0x00407342                __malloc_unlock
+                0x004072d2        0x2 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mlock.o)
+                0x004072d2                __malloc_unlock
  .text._malloc_usable_size_r
-                0x00407344       0x10 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-msizer.o)
-                0x00407344                _malloc_usable_size_r
+                0x004072d4       0x10 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-msizer.o)
+                0x004072d4                _malloc_usable_size_r
  .text.cleanup_glue
-                0x00407354       0x1a c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
-                0x00407354                cleanup_glue
- *fill*         0x0040736e        0x2 
+                0x004072e4       0x1a c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
+                0x004072e4                cleanup_glue
+ *fill*         0x004072fe        0x2 
  .text._reclaim_reent
-                0x00407370       0xb8 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
-                0x00407370                _reclaim_reent
- .text._sbrk    0x00407428       0x1c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
-                0x00407428                _sbrk
-                0x00407444                . = ALIGN (0x4)
+                0x00407300       0xb8 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
+                0x00407300                _reclaim_reent
+ .text._sbrk    0x004073b8       0x1c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+                0x004073b8                _sbrk
+                0x004073d4                . = ALIGN (0x4)
  *(.mcal_text)
- .mcal_text     0x00407444       0x14 ./Project_Settings/Startup_Code/exceptions.o
-                0x00407444                NMI_Handler
-                0x00407446                HardFault_Handler
-                0x00407448                MemManage_Handler
-                0x0040744a                BusFault_Handler
-                0x0040744c                UsageFault_Handler
-                0x00407450                DebugMon_Handler
-                0x00407456                undefined_handler
- .mcal_text     0x00407458       0x52 ./Project_Settings/Startup_Code/nvic.o
-                0x00407458                NVIC_SetPriorityGrouping
-                0x0040746c                NVIC_EnableIRQ
-                0x00407484                NVIC_DisableIRQ
-                0x0040749c                NVIC_SetPriority
- *fill*         0x004074aa        0x2 
- .mcal_text     0x004074ac       0xe8 ./Project_Settings/Startup_Code/startup.o
-                0x004074ac                init_data_bss
-                0x00407538                init_data_bss_core2
- .mcal_text     0x00407594      0x338 ./Project_Settings/Startup_Code/system.o
-                0x00407594                startup_go_to_user_mode
-                0x00407596                default_interrupt_routine
-                0x00407598                Sys_GetCoreID
-                0x004075a8                SystemInit
-                0x004078b0                Enable_FPU
- .mcal_text     0x004078cc      0x884 ./RTD/src/Clock_Ip.o
-                0x004078ce                Clock_Ip_InitClock
-                0x00407e74                Clock_Ip_GetPllStatus
-                0x00407f18                Clock_Ip_DistributePll
-                0x00408004                Clock_Ip_Init
-                0x00408028                Clock_Ip_DisableClockMonitor
-                0x0040804c                Clock_Ip_InstallNotificationsCallback
-                0x00408058                Clock_Ip_DisableModuleClock
-                0x00408080                Clock_Ip_EnableModuleClock
-                0x004080a8                Clock_Ip_DisableFircInStandby
-                0x004080c0                Clock_Ip_EnableFircInStandby
-                0x004080d8                Clock_Ip_DisableSircInStandby
-                0x004080f0                Clock_Ip_EnableSircInStandby
-                0x00408108                Clock_Ip_ReportClockErrors
-                0x00408114                Clock_Ip_StartTimeout
-                0x00408134                Clock_Ip_TimeoutExpired
- .mcal_text     0x00408150      0x1e4 ./RTD/src/Clock_Ip_Divider.o
- .mcal_text     0x00408334       0x9c ./RTD/src/Clock_Ip_DividerTrigger.o
- .mcal_text     0x004083d0      0x214 ./RTD/src/Clock_Ip_ExtOsc.o
- .mcal_text     0x004085e4        0x6 ./RTD/src/Clock_Ip_FracDiv.o
- .mcal_text     0x004085ea        0x2 ./RTD/src/Clock_Ip_Frequency.o
-                0x004085ea                Clock_Ip_SetExternalSignalFrequency
- .mcal_text     0x004085ec      0x150 ./RTD/src/Clock_Ip_Gate.o
- .mcal_text     0x0040873c      0x104 ./RTD/src/Clock_Ip_IntOsc.o
- .mcal_text     0x00408840        0x4 ./RTD/src/Clock_Ip_Irq.o
-                0x00408840                Mcu_Cmu_ClockFail_IRQHandler
- .mcal_text     0x00408844      0x280 ./RTD/src/Clock_Ip_Monitor.o
-                0x00408a80                Clock_Ip_CMU_ClockFailInt
- .mcal_text     0x00408ac4      0x184 ./RTD/src/Clock_Ip_Pll.o
- .mcal_text     0x00408c48      0x130 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
- .mcal_text     0x00408d78      0x3dc ./RTD/src/Clock_Ip_Selector.o
-                0x00409128                Clock_Ip_SetRtcRtccClksel_TrustedCall
- .mcal_text     0x00409154      0x344 ./RTD/src/Clock_Ip_Specific.o
-                0x00409154                Clock_Ip_SetFlashWaitStates
-                0x00409158                Clock_Ip_McMeEnterKey
-                0x0040916c                Clock_Ip_PowerClockIpModules
-                0x004093ec                DisableFircInStandbyMode
-                0x004093fc                EnableFircInStandbyMode
-                0x00409418                DisableSircInStandbyMode
-                0x00409428                EnableSircInStandbyMode
-                0x00409444                Clock_Ip_Command
-                0x00409494                Clock_Ip_SetRamWaitStates
- .mcal_text     0x00409498      0x51c ./RTD/src/Det.o
-                0x00409498                Det_Start
-                0x0040949a                Det_InitDataNode
-                0x00409520                Det_LinkNodeToHead
-                0x00409550                Det_DelAllNodesSameId
-                0x0040964e                Det_FreeNodesInLinkedList
-                0x00409684                Det_Init
-                0x00409888                Det_ReportError
-                0x004098ec                Det_ReportRuntimeError
-                0x00409950                Det_ReportTransientFault
- .mcal_text     0x004099b4      0x1f8 ./RTD/src/Det_stub.o
-                0x004099b4                Det_TestLastReportError
-                0x00409a08                Det_TestLastReportRuntimeError
-                0x00409a5c                Det_TestLastReportTransientFault
-                0x00409ab0                Det_TestNoError
-                0x00409b04                Det_TestNoRuntimeError
-                0x00409b58                Det_TestNoTransientFault
- .mcal_text     0x00409bac     0x20ec ./RTD/src/FlexCAN_Ip.o
-                0x0040a28c                FlexCAN_Ip_Init_Privileged
-                0x0040a468                FlexCAN_Ip_Send
-                0x0040a4e0                FlexCAN_Ip_ConfigRxMb
-                0x0040a574                FlexCAN_Ip_Receive
-                0x0040a5c4                FlexCAN_Ip_ReceiveBlocking
-                0x0040a6b0                FlexCAN_Ip_RxFifo
-                0x0040a6ec                FlexCAN_Ip_RxFifoBlocking
-                0x0040a880                FlexCAN_Ip_ConfigRxFifo_Privileged
-                0x0040a8fc                FlexCAN_Ip_ConfigEnhancedRxFifo_Privileged
-                0x0040a978                FlexCAN_Ip_ConfigRemoteResponseMb
-                0x0040aa38                FlexCAN_Ip_GetTransferStatus
-                0x0040aa84                FlexCAN_IRQHandler
-                0x0040aca8                FlexCAN_Ip_ClearErrorStatus
-                0x0040acc4                FlexCAN_Ip_GetErrorStatus
-                0x0040ace0                FlexCAN_Ip_GetControllerTxErrorCounter
-                0x0040ad00                FlexCAN_Ip_GetControllerRxErrorCounter
-                0x0040ad20                FlexCAN_Busoff_Error_IRQHandler
-                0x0040ade0                FlexCAN_Ip_SendBlocking
-                0x0040aef8                FlexCAN_Ip_SetRxMbGlobalMask_Privileged
-                0x0040af50                FlexCAN_Ip_EnterFreezeMode_Privileged
-                0x0040af60                FlexCAN_Ip_ExitFreezeMode_Privileged
-                0x0040af70                FlexCAN_Ip_SetRxIndividualMask_Privileged
-                0x0040afe8                FlexCAN_Ip_SetRxFifoGlobalMask_Privileged
-                0x0040b040                FlexCAN_Ip_Deinit_Privileged
-                0x0040b130                FlexCAN_Ip_MainFunctionRead
-                0x0040b1c8                FlexCAN_Ip_MainFunctionBusOff_Privileged
-                0x0040b210                FlexCAN_Ip_MainFunctionWrite
-                0x0040b2a0                FlexCAN_Ip_GetStopMode_Privileged
-                0x0040b2b4                FlexCAN_Ip_GetStartMode_Privileged
-                0x0040b2cc                FlexCAN_Ip_SetStartMode_Privileged
-                0x0040b300                FlexCAN_Ip_SetStopMode_Privileged
-                0x0040b330                FlexCAN_Ip_SetRxMaskType_Privileged
-                0x0040b39c                FlexCAN_Ip_SetBitrate_Privileged
-                0x0040b440                FlexCAN_Ip_GetBitrate
-                0x0040b4f4                FlexCAN_Ip_ClearTDCFail
-                0x0040b53c                FlexCAN_Ip_GetTDCFail
-                0x0040b570                FlexCAN_Ip_GetTDCValue
-                0x0040b5a4                FlexCAN_Ip_SetBitrateCbt_Privileged
-                0x0040b66c                FlexCAN_Ip_GetBitrateFD
-                0x0040b708                FlexCAN_Ip_SetTDCOffset_Privileged
-                0x0040b7b4                FlexCAN_Ip_SetTxArbitrationStartDelay_Privileged
-                0x0040b820                FlexCAN_Ip_GetBuffStatusFlag
-                0x0040b854                FlexCAN_Ip_ClearBuffStatusFlag
-                0x0040b884                FlexCAN_Ip_EnableInterrupts_Privileged
-                0x0040b8d8                FlexCAN_Ip_DisableInterrupts_Privileged
-                0x0040b920                FlexCAN_Ip_SetErrorInt_Privileged
-                0x0040b9b8                FlexCAN_Ip_AbortTransfer
-                0x0040baec                FlexCAN_Ip_SetRxMb14Mask_Privileged
-                0x0040bb44                FlexCAN_Ip_SetRxMb15Mask_Privileged
-                0x0040bb9c                FlexCAN_Ip_SetListenOnlyMode_Privileged
-                0x0040bc0c                FlexCAN_Ip_GetListenOnlyMode
-                0x0040bc20                FlexCAN_Ip_ManualBusOffRecovery
- .mcal_text     0x0040bc98      0xe20 ./RTD/src/FlexCAN_Ip_HwAccess.o
-                0x0040bcca                FlexCAN_ComputePayloadSize
-                0x0040bce4                FlexCAN_GetMsgBuffRegion
-                0x0040bd40                FlexCAN_GetMaxMbNum
-                0x0040bd88                FlexCAN_EnterFreezeMode
-                0x0040bde8                FlexCAN_Enable
-                0x0040be32                FlexCAN_ExitFreezeMode
-                0x0040be84                FlexCAN_Disable
-                0x0040bed4                FlexCAN_SetErrIntCmd
-                0x0040bf3c                FlexCAN_Init
-                0x0040c01c                FlexCAN_EnableRxFifo
-                0x0040c06a                FlexCAN_SetPayloadSize
-                0x0040c0ba                FlexCAN_GetMbPayloadSize
-                0x0040c0e6                FlexCAN_LockRxMsgBuff
-                0x0040c0f0                FlexCAN_SetMsgBuffIntCmd
-                0x0040c180                FLEXCAN_ClearMsgBuffIntCmd
-                0x0040c1e0                FlexCAN_DisableInterrupts
-                0x0040c1f4                FlexCAN_EnableInterrupts
-                0x0040c218                FlexCAN_SetRxMsgBuff
-                0x0040c2a4                FlexCAN_GetMsgBuffTimestamp
-                0x0040c2b0                FlexCAN_GetMsgBuff
-                0x0040c346                FlexCAN_SetTxMsgBuff
-                0x0040c454                FlexCAN_SetMaxMsgBuffNum
-                0x0040c4ea                FlexCAN_SetOperationMode
-                0x0040c520                FlexCAN_SetRxFifoFilter
-                0x0040c68c                FlexCAN_ReadRxFifo
-                0x0040c6f4                FlexCAN_ReadEnhancedRxFifo
-                0x0040c794                FlexCAN_IsMbOutOfRange
-                0x0040c7b6                FlexCAN_IsEnhancedRxFifoAvailable
-                0x0040c7c4                FlexCAN_IsEnhancedRxFifoEnabled
-                0x0040c7d6                FlexCAN_EnableEnhancedRxFifo
-                0x0040c860                FlexCAN_SetEnhancedRxFifoFilter
-                0x0040c9d4                FlexCAN_ConfigCtrlOptions
-                0x0040ca60                FlexCAN_ResetImaskBuff
-                0x0040ca74                FlexCAN_DisableMemErrorDetection
- .mcal_text     0x0040cab8       0x90 ./RTD/src/FlexCAN_Ip_Irq.o
-                0x0040cab8                CAN0_ORED_IRQHandler
-                0x0040cabe                CAN0_ORED_0_31_MB_IRQHandler
-                0x0040caca                CAN0_ORED_32_63_MB_IRQHandler
-                0x0040cad6                CAN1_ORED_IRQHandler
-                0x0040cadc                CAN1_ORED_0_31_MB_IRQHandler
-                0x0040cae8                CAN1_ORED_32_63_MB_IRQHandler
-                0x0040caf4                CAN2_ORED_IRQHandler
-                0x0040cafa                CAN2_ORED_0_31_MB_IRQHandler
-                0x0040cb06                CAN2_ORED_32_63_MB_IRQHandler
-                0x0040cb12                CAN3_ORED_IRQHandler
-                0x0040cb18                CAN3_ORED_0_31_MB_IRQHandler
-                0x0040cb24                CAN4_ORED_IRQHandler
-                0x0040cb2a                CAN4_ORED_0_31_MB_IRQHandler
-                0x0040cb36                CAN5_ORED_IRQHandler
-                0x0040cb3c                CAN5_ORED_0_31_MB_IRQHandler
- .mcal_text     0x0040cb48      0x282 ./RTD/src/IntCtrl_Ip.o
-                0x0040cb48                IntCtrl_Ip_InstallHandlerPrivileged
-                0x0040cb86                IntCtrl_Ip_EnableIrqPrivileged
-                0x0040cbc6                IntCtrl_Ip_DisableIrqPrivileged
-                0x0040cc06                IntCtrl_Ip_SetPriorityPrivileged
-                0x0040cc3e                IntCtrl_Ip_GetPriorityPrivileged
-                0x0040cc66                IntCtrl_Ip_ClearPendingPrivileged
-                0x0040cc96                IntCtrl_Ip_SetPendingPrivileged
-                0x0040ccc6                IntCtrl_Ip_GetPendingPrivileged
-                0x0040ccf6                IntCtrl_Ip_GetActivePrivileged
-                0x0040cd26                IntCtrl_Ip_Init
-                0x0040cd92                IntCtrl_Ip_InstallHandler
-                0x0040cd96                IntCtrl_Ip_EnableIrq
-                0x0040cd9a                IntCtrl_Ip_DisableIrq
-                0x0040cd9e                IntCtrl_Ip_SetPriority
-                0x0040cda2                IntCtrl_Ip_GetPriority
-                0x0040cda6                IntCtrl_Ip_ClearPending
-                0x0040cdaa                IntCtrl_Ip_SetPending
-                0x0040cdae                IntCtrl_Ip_GetPending
-                0x0040cdbc                IntCtrl_Ip_GetActive
- *fill*         0x0040cdca        0x2 
- .mcal_text     0x0040cdcc       0x84 ./RTD/src/OsIf_Interrupts.o
-                0x0040cdcc                OsIf_Interrupts_SuspendAllInterrupts
-                0x0040ce10                OsIf_Interrupts_ResumeAllInterrupts
- .mcal_text     0x0040ce50       0x1e ./RTD/src/OsIf_Timer.o
-                0x0040ce50                OsIf_Init
-                0x0040ce58                OsIf_GetCounter
-                0x0040ce5c                OsIf_GetElapsed
-                0x0040ce64                OsIf_SetTimerFrequency
-                0x0040ce66                OsIf_MicrosToTicks
- *fill*         0x0040ce6e        0x2 
- .mcal_text     0x0040ce70       0x50 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
-                0x0040ce70                OsIf_Timer_System_Internal_Init
-                0x0040ce88                OsIf_Timer_System_Internal_GetCounter
-                0x0040ce94                OsIf_Timer_System_Internal_GetElapsed
- .mcal_text     0x0040cec0       0xd8 ./RTD/src/SchM_BaseNXP.o
-                0x0040cec0                SchM_Enter_BaseNXP_BASENXP_EXCLUSIVE_AREA_00
-                0x0040cef8                SchM_Exit_BaseNXP_BASENXP_EXCLUSIVE_AREA_00
-                0x0040cf2c                SchM_Enter_BaseNXP_BASENXP_EXCLUSIVE_AREA_01
-                0x0040cf64                SchM_Exit_BaseNXP_BASENXP_EXCLUSIVE_AREA_01
- .mcal_text     0x0040cf98      0xa20 ./RTD/src/SchM_Can_43_FLEXCAN.o
-                0x0040cf98                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_00
-                0x0040cfd0                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_00
-                0x0040d004                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_01
-                0x0040d03c                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_01
-                0x0040d070                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_02
-                0x0040d0a8                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_02
-                0x0040d0dc                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_03
-                0x0040d114                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_03
-                0x0040d148                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_04
-                0x0040d180                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_04
-                0x0040d1b4                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_05
-                0x0040d1ec                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_05
-                0x0040d220                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_06
-                0x0040d258                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_06
-                0x0040d28c                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_07
-                0x0040d2c4                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_07
-                0x0040d2f8                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_08
-                0x0040d330                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_08
-                0x0040d364                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_09
-                0x0040d39c                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_09
-                0x0040d3d0                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_10
-                0x0040d408                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_10
-                0x0040d43c                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_11
-                0x0040d474                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_11
-                0x0040d4a8                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_12
-                0x0040d4e0                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_12
-                0x0040d514                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_13
-                0x0040d54c                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_13
-                0x0040d580                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_14
-                0x0040d5b8                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_14
-                0x0040d5ec                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_15
-                0x0040d624                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_15
-                0x0040d658                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_16
-                0x0040d690                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_16
-                0x0040d6c4                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_17
-                0x0040d6fc                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_17
-                0x0040d730                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_18
-                0x0040d768                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_18
-                0x0040d79c                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_19
-                0x0040d7d4                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_19
-                0x0040d808                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_20
-                0x0040d840                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_20
-                0x0040d874                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_21
-                0x0040d8ac                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_21
-                0x0040d8e0                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_22
-                0x0040d918                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_22
-                0x0040d94c                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_23
-                0x0040d984                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_23
- .mcal_text     0x0040d9b8       0xd8 ./RTD/src/SchM_Dio.o
-                0x0040d9b8                SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_00
-                0x0040d9f0                SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_00
-                0x0040da24                SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01
-                0x0040da5c                SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01
- .mcal_text     0x0040da90      0x144 ./RTD/src/SchM_Mcu.o
-                0x0040da90                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_00
-                0x0040dac8                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_00
-                0x0040dafc                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_01
-                0x0040db34                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_01
-                0x0040db68                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_02
-                0x0040dba0                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_02
- .mcal_text     0x0040dbd4      0xbd0 ./RTD/src/SchM_Port.o
-                0x0040dbd4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_00
-                0x0040dc0c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_00
-                0x0040dc40                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_01
-                0x0040dc78                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_01
-                0x0040dcac                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_02
-                0x0040dce4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_02
-                0x0040dd18                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_03
-                0x0040dd50                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_03
-                0x0040dd84                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_04
-                0x0040ddbc                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_04
-                0x0040ddf0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_05
-                0x0040de28                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_05
-                0x0040de5c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_06
-                0x0040de94                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_06
-                0x0040dec8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_07
-                0x0040df00                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_07
-                0x0040df34                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_08
-                0x0040df6c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_08
-                0x0040dfa0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_09
-                0x0040dfd8                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_09
-                0x0040e00c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_10
-                0x0040e044                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_10
-                0x0040e078                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_11
-                0x0040e0b0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_11
-                0x0040e0e4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_12
-                0x0040e11c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_12
-                0x0040e150                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_13
-                0x0040e188                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_13
-                0x0040e1bc                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_14
-                0x0040e1f4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_14
-                0x0040e228                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_15
-                0x0040e260                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_15
-                0x0040e294                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_16
-                0x0040e2cc                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_16
-                0x0040e300                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_17
-                0x0040e338                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_17
-                0x0040e36c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_18
-                0x0040e3a4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_18
-                0x0040e3d8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_19
-                0x0040e410                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_19
-                0x0040e444                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_20
-                0x0040e47c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_20
-                0x0040e4b0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_21
-                0x0040e4e8                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_21
-                0x0040e51c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_22
-                0x0040e554                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_22
-                0x0040e588                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_23
-                0x0040e5c0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_23
-                0x0040e5f4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_24
-                0x0040e62c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_24
-                0x0040e660                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_25
-                0x0040e698                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_25
-                0x0040e6cc                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_26
-                0x0040e704                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_26
-                0x0040e738                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_27
-                0x0040e770                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_27
- .mcal_text     0x0040e7a4      0x1e0 ./RTD/src/Siul2_Dio_Ip.o
-                0x0040e7da                Siul2_Dio_Ip_WritePin
-                0x0040e846                Siul2_Dio_Ip_SetGPDO
-                0x0040e860                Siul2_Dio_Ip_ClearGPDO
-                0x0040e87c                Siul2_Dio_Ip_WritePins
-                0x0040e894                Siul2_Dio_Ip_GetPinsOutput
-                0x0040e8ac                Siul2_Dio_Ip_SetPins
-                0x0040e8ca                Siul2_Dio_Ip_ClearPins
-                0x0040e8ea                Siul2_Dio_Ip_TogglePins
-                0x0040e908                Siul2_Dio_Ip_ReadPins
-                0x0040e922                Siul2_Dio_Ip_ReadPin
-                0x0040e954                Siul2_Dio_Ip_MaskedWritePins
- .mcal_text     0x0040e984      0x458 ./RTD/src/Siul2_Port_Ip.o
-                0x0040ead8                Siul2_Port_Ip_Init
-                0x0040eb08                Siul2_Port_Ip_SetPullSel
-                0x0040eb64                Siul2_Port_Ip_SetOutputBuffer
-                0x0040ebca                Siul2_Port_Ip_SetInputBuffer
-                0x0040ec3a                Siul2_Port_Ip_SetPinDirection
-                0x0040ecb2                Siul2_Port_Ip_RevertPinConfiguration
-                0x0040ed14                Siul2_Port_Ip_GetPinConfiguration
- .mcal_text     0x0040eddc      0x120 ./RTD/src/Tspc_Port_Ip.o
-                0x0040eddc                Tspc_Port_Ip_EnableObeGroup
-                0x0040ee0c                Tspc_Port_Ip_DisableObeGroup
-                0x0040ee3c                Tspc_Port_Ip_MaskObeGroup
-                0x0040ee5a                Tspc_Port_Ip_ConfigureObeGroup
-                0x0040eefc                . = ALIGN (0x4)
+ .mcal_text     0x004073d4       0x14 ./Project_Settings/Startup_Code/exceptions.o
+                0x004073d4                NMI_Handler
+                0x004073d6                HardFault_Handler
+                0x004073d8                MemManage_Handler
+                0x004073da                BusFault_Handler
+                0x004073dc                UsageFault_Handler
+                0x004073e0                DebugMon_Handler
+                0x004073e6                undefined_handler
+ .mcal_text     0x004073e8       0x52 ./Project_Settings/Startup_Code/nvic.o
+                0x004073e8                NVIC_SetPriorityGrouping
+                0x004073fc                NVIC_EnableIRQ
+                0x00407414                NVIC_DisableIRQ
+                0x0040742c                NVIC_SetPriority
+ *fill*         0x0040743a        0x2 
+ .mcal_text     0x0040743c       0xe8 ./Project_Settings/Startup_Code/startup.o
+                0x0040743c                init_data_bss
+                0x004074c8                init_data_bss_core2
+ .mcal_text     0x00407524      0x338 ./Project_Settings/Startup_Code/system.o
+                0x00407524                startup_go_to_user_mode
+                0x00407526                default_interrupt_routine
+                0x00407528                Sys_GetCoreID
+                0x00407538                SystemInit
+                0x00407840                Enable_FPU
+ .mcal_text     0x0040785c      0x884 ./RTD/src/Clock_Ip.o
+                0x0040785e                Clock_Ip_InitClock
+                0x00407e04                Clock_Ip_GetPllStatus
+                0x00407ea8                Clock_Ip_DistributePll
+                0x00407f94                Clock_Ip_Init
+                0x00407fb8                Clock_Ip_DisableClockMonitor
+                0x00407fdc                Clock_Ip_InstallNotificationsCallback
+                0x00407fe8                Clock_Ip_DisableModuleClock
+                0x00408010                Clock_Ip_EnableModuleClock
+                0x00408038                Clock_Ip_DisableFircInStandby
+                0x00408050                Clock_Ip_EnableFircInStandby
+                0x00408068                Clock_Ip_DisableSircInStandby
+                0x00408080                Clock_Ip_EnableSircInStandby
+                0x00408098                Clock_Ip_ReportClockErrors
+                0x004080a4                Clock_Ip_StartTimeout
+                0x004080c4                Clock_Ip_TimeoutExpired
+ .mcal_text     0x004080e0      0x1e4 ./RTD/src/Clock_Ip_Divider.o
+ .mcal_text     0x004082c4       0x9c ./RTD/src/Clock_Ip_DividerTrigger.o
+ .mcal_text     0x00408360      0x214 ./RTD/src/Clock_Ip_ExtOsc.o
+ .mcal_text     0x00408574        0x6 ./RTD/src/Clock_Ip_FracDiv.o
+ .mcal_text     0x0040857a        0x2 ./RTD/src/Clock_Ip_Frequency.o
+                0x0040857a                Clock_Ip_SetExternalSignalFrequency
+ .mcal_text     0x0040857c      0x150 ./RTD/src/Clock_Ip_Gate.o
+ .mcal_text     0x004086cc      0x104 ./RTD/src/Clock_Ip_IntOsc.o
+ .mcal_text     0x004087d0        0x4 ./RTD/src/Clock_Ip_Irq.o
+                0x004087d0                Mcu_Cmu_ClockFail_IRQHandler
+ .mcal_text     0x004087d4      0x280 ./RTD/src/Clock_Ip_Monitor.o
+                0x00408a10                Clock_Ip_CMU_ClockFailInt
+ .mcal_text     0x00408a54      0x184 ./RTD/src/Clock_Ip_Pll.o
+ .mcal_text     0x00408bd8      0x130 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+ .mcal_text     0x00408d08      0x3dc ./RTD/src/Clock_Ip_Selector.o
+                0x004090b8                Clock_Ip_SetRtcRtccClksel_TrustedCall
+ .mcal_text     0x004090e4      0x344 ./RTD/src/Clock_Ip_Specific.o
+                0x004090e4                Clock_Ip_SetFlashWaitStates
+                0x004090e8                Clock_Ip_McMeEnterKey
+                0x004090fc                Clock_Ip_PowerClockIpModules
+                0x0040937c                DisableFircInStandbyMode
+                0x0040938c                EnableFircInStandbyMode
+                0x004093a8                DisableSircInStandbyMode
+                0x004093b8                EnableSircInStandbyMode
+                0x004093d4                Clock_Ip_Command
+                0x00409424                Clock_Ip_SetRamWaitStates
+ .mcal_text     0x00409428      0x51c ./RTD/src/Det.o
+                0x00409428                Det_Start
+                0x0040942a                Det_InitDataNode
+                0x004094b0                Det_LinkNodeToHead
+                0x004094e0                Det_DelAllNodesSameId
+                0x004095de                Det_FreeNodesInLinkedList
+                0x00409614                Det_Init
+                0x00409818                Det_ReportError
+                0x0040987c                Det_ReportRuntimeError
+                0x004098e0                Det_ReportTransientFault
+ .mcal_text     0x00409944      0x1f8 ./RTD/src/Det_stub.o
+                0x00409944                Det_TestLastReportError
+                0x00409998                Det_TestLastReportRuntimeError
+                0x004099ec                Det_TestLastReportTransientFault
+                0x00409a40                Det_TestNoError
+                0x00409a94                Det_TestNoRuntimeError
+                0x00409ae8                Det_TestNoTransientFault
+ .mcal_text     0x00409b3c     0x20ec ./RTD/src/FlexCAN_Ip.o
+                0x0040a21c                FlexCAN_Ip_Init_Privileged
+                0x0040a3f8                FlexCAN_Ip_Send
+                0x0040a470                FlexCAN_Ip_ConfigRxMb
+                0x0040a504                FlexCAN_Ip_Receive
+                0x0040a554                FlexCAN_Ip_ReceiveBlocking
+                0x0040a640                FlexCAN_Ip_RxFifo
+                0x0040a67c                FlexCAN_Ip_RxFifoBlocking
+                0x0040a810                FlexCAN_Ip_ConfigRxFifo_Privileged
+                0x0040a88c                FlexCAN_Ip_ConfigEnhancedRxFifo_Privileged
+                0x0040a908                FlexCAN_Ip_ConfigRemoteResponseMb
+                0x0040a9c8                FlexCAN_Ip_GetTransferStatus
+                0x0040aa14                FlexCAN_IRQHandler
+                0x0040ac38                FlexCAN_Ip_ClearErrorStatus
+                0x0040ac54                FlexCAN_Ip_GetErrorStatus
+                0x0040ac70                FlexCAN_Ip_GetControllerTxErrorCounter
+                0x0040ac90                FlexCAN_Ip_GetControllerRxErrorCounter
+                0x0040acb0                FlexCAN_Busoff_Error_IRQHandler
+                0x0040ad70                FlexCAN_Ip_SendBlocking
+                0x0040ae88                FlexCAN_Ip_SetRxMbGlobalMask_Privileged
+                0x0040aee0                FlexCAN_Ip_EnterFreezeMode_Privileged
+                0x0040aef0                FlexCAN_Ip_ExitFreezeMode_Privileged
+                0x0040af00                FlexCAN_Ip_SetRxIndividualMask_Privileged
+                0x0040af78                FlexCAN_Ip_SetRxFifoGlobalMask_Privileged
+                0x0040afd0                FlexCAN_Ip_Deinit_Privileged
+                0x0040b0c0                FlexCAN_Ip_MainFunctionRead
+                0x0040b158                FlexCAN_Ip_MainFunctionBusOff_Privileged
+                0x0040b1a0                FlexCAN_Ip_MainFunctionWrite
+                0x0040b230                FlexCAN_Ip_GetStopMode_Privileged
+                0x0040b244                FlexCAN_Ip_GetStartMode_Privileged
+                0x0040b25c                FlexCAN_Ip_SetStartMode_Privileged
+                0x0040b290                FlexCAN_Ip_SetStopMode_Privileged
+                0x0040b2c0                FlexCAN_Ip_SetRxMaskType_Privileged
+                0x0040b32c                FlexCAN_Ip_SetBitrate_Privileged
+                0x0040b3d0                FlexCAN_Ip_GetBitrate
+                0x0040b484                FlexCAN_Ip_ClearTDCFail
+                0x0040b4cc                FlexCAN_Ip_GetTDCFail
+                0x0040b500                FlexCAN_Ip_GetTDCValue
+                0x0040b534                FlexCAN_Ip_SetBitrateCbt_Privileged
+                0x0040b5fc                FlexCAN_Ip_GetBitrateFD
+                0x0040b698                FlexCAN_Ip_SetTDCOffset_Privileged
+                0x0040b744                FlexCAN_Ip_SetTxArbitrationStartDelay_Privileged
+                0x0040b7b0                FlexCAN_Ip_GetBuffStatusFlag
+                0x0040b7e4                FlexCAN_Ip_ClearBuffStatusFlag
+                0x0040b814                FlexCAN_Ip_EnableInterrupts_Privileged
+                0x0040b868                FlexCAN_Ip_DisableInterrupts_Privileged
+                0x0040b8b0                FlexCAN_Ip_SetErrorInt_Privileged
+                0x0040b948                FlexCAN_Ip_AbortTransfer
+                0x0040ba7c                FlexCAN_Ip_SetRxMb14Mask_Privileged
+                0x0040bad4                FlexCAN_Ip_SetRxMb15Mask_Privileged
+                0x0040bb2c                FlexCAN_Ip_SetListenOnlyMode_Privileged
+                0x0040bb9c                FlexCAN_Ip_GetListenOnlyMode
+                0x0040bbb0                FlexCAN_Ip_ManualBusOffRecovery
+ .mcal_text     0x0040bc28      0xe20 ./RTD/src/FlexCAN_Ip_HwAccess.o
+                0x0040bc5a                FlexCAN_ComputePayloadSize
+                0x0040bc74                FlexCAN_GetMsgBuffRegion
+                0x0040bcd0                FlexCAN_GetMaxMbNum
+                0x0040bd18                FlexCAN_EnterFreezeMode
+                0x0040bd78                FlexCAN_Enable
+                0x0040bdc2                FlexCAN_ExitFreezeMode
+                0x0040be14                FlexCAN_Disable
+                0x0040be64                FlexCAN_SetErrIntCmd
+                0x0040becc                FlexCAN_Init
+                0x0040bfac                FlexCAN_EnableRxFifo
+                0x0040bffa                FlexCAN_SetPayloadSize
+                0x0040c04a                FlexCAN_GetMbPayloadSize
+                0x0040c076                FlexCAN_LockRxMsgBuff
+                0x0040c080                FlexCAN_SetMsgBuffIntCmd
+                0x0040c110                FLEXCAN_ClearMsgBuffIntCmd
+                0x0040c170                FlexCAN_DisableInterrupts
+                0x0040c184                FlexCAN_EnableInterrupts
+                0x0040c1a8                FlexCAN_SetRxMsgBuff
+                0x0040c234                FlexCAN_GetMsgBuffTimestamp
+                0x0040c240                FlexCAN_GetMsgBuff
+                0x0040c2d6                FlexCAN_SetTxMsgBuff
+                0x0040c3e4                FlexCAN_SetMaxMsgBuffNum
+                0x0040c47a                FlexCAN_SetOperationMode
+                0x0040c4b0                FlexCAN_SetRxFifoFilter
+                0x0040c61c                FlexCAN_ReadRxFifo
+                0x0040c684                FlexCAN_ReadEnhancedRxFifo
+                0x0040c724                FlexCAN_IsMbOutOfRange
+                0x0040c746                FlexCAN_IsEnhancedRxFifoAvailable
+                0x0040c754                FlexCAN_IsEnhancedRxFifoEnabled
+                0x0040c766                FlexCAN_EnableEnhancedRxFifo
+                0x0040c7f0                FlexCAN_SetEnhancedRxFifoFilter
+                0x0040c964                FlexCAN_ConfigCtrlOptions
+                0x0040c9f0                FlexCAN_ResetImaskBuff
+                0x0040ca04                FlexCAN_DisableMemErrorDetection
+ .mcal_text     0x0040ca48       0x90 ./RTD/src/FlexCAN_Ip_Irq.o
+                0x0040ca48                CAN0_ORED_IRQHandler
+                0x0040ca4e                CAN0_ORED_0_31_MB_IRQHandler
+                0x0040ca5a                CAN0_ORED_32_63_MB_IRQHandler
+                0x0040ca66                CAN1_ORED_IRQHandler
+                0x0040ca6c                CAN1_ORED_0_31_MB_IRQHandler
+                0x0040ca78                CAN1_ORED_32_63_MB_IRQHandler
+                0x0040ca84                CAN2_ORED_IRQHandler
+                0x0040ca8a                CAN2_ORED_0_31_MB_IRQHandler
+                0x0040ca96                CAN2_ORED_32_63_MB_IRQHandler
+                0x0040caa2                CAN3_ORED_IRQHandler
+                0x0040caa8                CAN3_ORED_0_31_MB_IRQHandler
+                0x0040cab4                CAN4_ORED_IRQHandler
+                0x0040caba                CAN4_ORED_0_31_MB_IRQHandler
+                0x0040cac6                CAN5_ORED_IRQHandler
+                0x0040cacc                CAN5_ORED_0_31_MB_IRQHandler
+ .mcal_text     0x0040cad8      0x282 ./RTD/src/IntCtrl_Ip.o
+                0x0040cad8                IntCtrl_Ip_InstallHandlerPrivileged
+                0x0040cb16                IntCtrl_Ip_EnableIrqPrivileged
+                0x0040cb56                IntCtrl_Ip_DisableIrqPrivileged
+                0x0040cb96                IntCtrl_Ip_SetPriorityPrivileged
+                0x0040cbce                IntCtrl_Ip_GetPriorityPrivileged
+                0x0040cbf6                IntCtrl_Ip_ClearPendingPrivileged
+                0x0040cc26                IntCtrl_Ip_SetPendingPrivileged
+                0x0040cc56                IntCtrl_Ip_GetPendingPrivileged
+                0x0040cc86                IntCtrl_Ip_GetActivePrivileged
+                0x0040ccb6                IntCtrl_Ip_Init
+                0x0040cd22                IntCtrl_Ip_InstallHandler
+                0x0040cd26                IntCtrl_Ip_EnableIrq
+                0x0040cd2a                IntCtrl_Ip_DisableIrq
+                0x0040cd2e                IntCtrl_Ip_SetPriority
+                0x0040cd32                IntCtrl_Ip_GetPriority
+                0x0040cd36                IntCtrl_Ip_ClearPending
+                0x0040cd3a                IntCtrl_Ip_SetPending
+                0x0040cd3e                IntCtrl_Ip_GetPending
+                0x0040cd4c                IntCtrl_Ip_GetActive
+ *fill*         0x0040cd5a        0x2 
+ .mcal_text     0x0040cd5c       0x84 ./RTD/src/OsIf_Interrupts.o
+                0x0040cd5c                OsIf_Interrupts_SuspendAllInterrupts
+                0x0040cda0                OsIf_Interrupts_ResumeAllInterrupts
+ .mcal_text     0x0040cde0       0x1e ./RTD/src/OsIf_Timer.o
+                0x0040cde0                OsIf_Init
+                0x0040cde8                OsIf_GetCounter
+                0x0040cdec                OsIf_GetElapsed
+                0x0040cdf4                OsIf_SetTimerFrequency
+                0x0040cdf6                OsIf_MicrosToTicks
+ *fill*         0x0040cdfe        0x2 
+ .mcal_text     0x0040ce00       0x50 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+                0x0040ce00                OsIf_Timer_System_Internal_Init
+                0x0040ce18                OsIf_Timer_System_Internal_GetCounter
+                0x0040ce24                OsIf_Timer_System_Internal_GetElapsed
+ .mcal_text     0x0040ce50       0xd8 ./RTD/src/SchM_BaseNXP.o
+                0x0040ce50                SchM_Enter_BaseNXP_BASENXP_EXCLUSIVE_AREA_00
+                0x0040ce88                SchM_Exit_BaseNXP_BASENXP_EXCLUSIVE_AREA_00
+                0x0040cebc                SchM_Enter_BaseNXP_BASENXP_EXCLUSIVE_AREA_01
+                0x0040cef4                SchM_Exit_BaseNXP_BASENXP_EXCLUSIVE_AREA_01
+ .mcal_text     0x0040cf28      0xa20 ./RTD/src/SchM_Can_43_FLEXCAN.o
+                0x0040cf28                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_00
+                0x0040cf60                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_00
+                0x0040cf94                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_01
+                0x0040cfcc                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_01
+                0x0040d000                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_02
+                0x0040d038                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_02
+                0x0040d06c                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_03
+                0x0040d0a4                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_03
+                0x0040d0d8                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_04
+                0x0040d110                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_04
+                0x0040d144                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_05
+                0x0040d17c                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_05
+                0x0040d1b0                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_06
+                0x0040d1e8                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_06
+                0x0040d21c                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_07
+                0x0040d254                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_07
+                0x0040d288                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_08
+                0x0040d2c0                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_08
+                0x0040d2f4                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_09
+                0x0040d32c                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_09
+                0x0040d360                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_10
+                0x0040d398                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_10
+                0x0040d3cc                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_11
+                0x0040d404                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_11
+                0x0040d438                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_12
+                0x0040d470                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_12
+                0x0040d4a4                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_13
+                0x0040d4dc                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_13
+                0x0040d510                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_14
+                0x0040d548                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_14
+                0x0040d57c                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_15
+                0x0040d5b4                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_15
+                0x0040d5e8                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_16
+                0x0040d620                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_16
+                0x0040d654                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_17
+                0x0040d68c                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_17
+                0x0040d6c0                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_18
+                0x0040d6f8                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_18
+                0x0040d72c                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_19
+                0x0040d764                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_19
+                0x0040d798                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_20
+                0x0040d7d0                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_20
+                0x0040d804                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_21
+                0x0040d83c                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_21
+                0x0040d870                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_22
+                0x0040d8a8                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_22
+                0x0040d8dc                SchM_Enter_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_23
+                0x0040d914                SchM_Exit_Can_43_FLEXCAN_CAN_EXCLUSIVE_AREA_23
+ .mcal_text     0x0040d948       0xd8 ./RTD/src/SchM_Dio.o
+                0x0040d948                SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_00
+                0x0040d980                SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_00
+                0x0040d9b4                SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01
+                0x0040d9ec                SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01
+ .mcal_text     0x0040da20      0x144 ./RTD/src/SchM_Mcu.o
+                0x0040da20                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_00
+                0x0040da58                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_00
+                0x0040da8c                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_01
+                0x0040dac4                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_01
+                0x0040daf8                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_02
+                0x0040db30                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_02
+ .mcal_text     0x0040db64      0xbd0 ./RTD/src/SchM_Port.o
+                0x0040db64                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_00
+                0x0040db9c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_00
+                0x0040dbd0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_01
+                0x0040dc08                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_01
+                0x0040dc3c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_02
+                0x0040dc74                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_02
+                0x0040dca8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_03
+                0x0040dce0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_03
+                0x0040dd14                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_04
+                0x0040dd4c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_04
+                0x0040dd80                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_05
+                0x0040ddb8                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_05
+                0x0040ddec                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_06
+                0x0040de24                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_06
+                0x0040de58                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_07
+                0x0040de90                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_07
+                0x0040dec4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_08
+                0x0040defc                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_08
+                0x0040df30                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_09
+                0x0040df68                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_09
+                0x0040df9c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_10
+                0x0040dfd4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_10
+                0x0040e008                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_11
+                0x0040e040                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_11
+                0x0040e074                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_12
+                0x0040e0ac                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_12
+                0x0040e0e0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_13
+                0x0040e118                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_13
+                0x0040e14c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_14
+                0x0040e184                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_14
+                0x0040e1b8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_15
+                0x0040e1f0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_15
+                0x0040e224                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_16
+                0x0040e25c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_16
+                0x0040e290                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_17
+                0x0040e2c8                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_17
+                0x0040e2fc                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_18
+                0x0040e334                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_18
+                0x0040e368                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_19
+                0x0040e3a0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_19
+                0x0040e3d4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_20
+                0x0040e40c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_20
+                0x0040e440                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_21
+                0x0040e478                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_21
+                0x0040e4ac                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_22
+                0x0040e4e4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_22
+                0x0040e518                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_23
+                0x0040e550                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_23
+                0x0040e584                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_24
+                0x0040e5bc                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_24
+                0x0040e5f0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_25
+                0x0040e628                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_25
+                0x0040e65c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_26
+                0x0040e694                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_26
+                0x0040e6c8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_27
+                0x0040e700                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_27
+ .mcal_text     0x0040e734      0x1e0 ./RTD/src/Siul2_Dio_Ip.o
+                0x0040e76a                Siul2_Dio_Ip_WritePin
+                0x0040e7d6                Siul2_Dio_Ip_SetGPDO
+                0x0040e7f0                Siul2_Dio_Ip_ClearGPDO
+                0x0040e80c                Siul2_Dio_Ip_WritePins
+                0x0040e824                Siul2_Dio_Ip_GetPinsOutput
+                0x0040e83c                Siul2_Dio_Ip_SetPins
+                0x0040e85a                Siul2_Dio_Ip_ClearPins
+                0x0040e87a                Siul2_Dio_Ip_TogglePins
+                0x0040e898                Siul2_Dio_Ip_ReadPins
+                0x0040e8b2                Siul2_Dio_Ip_ReadPin
+                0x0040e8e4                Siul2_Dio_Ip_MaskedWritePins
+ .mcal_text     0x0040e914      0x458 ./RTD/src/Siul2_Port_Ip.o
+                0x0040ea68                Siul2_Port_Ip_Init
+                0x0040ea98                Siul2_Port_Ip_SetPullSel
+                0x0040eaf4                Siul2_Port_Ip_SetOutputBuffer
+                0x0040eb5a                Siul2_Port_Ip_SetInputBuffer
+                0x0040ebca                Siul2_Port_Ip_SetPinDirection
+                0x0040ec42                Siul2_Port_Ip_RevertPinConfiguration
+                0x0040eca4                Siul2_Port_Ip_GetPinConfiguration
+ .mcal_text     0x0040ed6c      0x120 ./RTD/src/Tspc_Port_Ip.o
+                0x0040ed6c                Tspc_Port_Ip_EnableObeGroup
+                0x0040ed9c                Tspc_Port_Ip_DisableObeGroup
+                0x0040edcc                Tspc_Port_Ip_MaskObeGroup
+                0x0040edea                Tspc_Port_Ip_ConfigureObeGroup
+                0x0040ee8c                . = ALIGN (0x4)
  *(.acmcu_code_rom)
-                0x0040eefc                . = ALIGN (0x4)
-                0x0040eefc                __acfls_code_rom_start = .
+                0x0040ee8c                . = ALIGN (0x4)
+                0x0040ee8c                __acfls_code_rom_start = .
  *(.acfls_code_rom)
  .acfls_code_rom
-                0x0040eefc       0x40 ./RTD/src/Clock_Ip_Specific.o
-                0x0040eefc                Clock_Ip_PRAMCSetRamIWS
- *fill*         0x0040ef3c        0x4 
+                0x0040ee8c       0x40 ./RTD/src/Clock_Ip_Specific.o
+                0x0040ee8c                Clock_Ip_PRAMCSetRamIWS
+ *fill*         0x0040eecc        0x4 
  .acfls_code_rom.__stub
-                0x0040ef40        0x8 linker stubs
-                0x0040ef48                . = ALIGN (0x4)
-                0x0040ef48                __acfls_code_rom_end = .
-                0x0040ef48                __acmem_43_infls_code_rom_start = .
+                0x0040eed0        0x8 linker stubs
+                0x0040eed8                . = ALIGN (0x4)
+                0x0040eed8                __acfls_code_rom_end = .
+                0x0040eed8                __acmem_43_infls_code_rom_start = .
  *(.acmem_43_infls_code_rom)
-                0x0040ef48                . = ALIGN (0x4)
-                0x0040ef48                __acmem_43_infls_code_rom_end = .
+                0x0040eed8                . = ALIGN (0x4)
+                0x0040eed8                __acmem_43_infls_code_rom_end = .
  *(.init)
-                0x0040ef48                . = ALIGN (0x4)
+                0x0040eed8                . = ALIGN (0x4)
  *(.fini)
-                0x0040ef48                . = ALIGN (0x4)
+                0x0040eed8                . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x0040ef48        0x5 ./FreeRTOS/Source/tasks.o
- .rodata        0x0040ef4d        0x1 ./HAL/CanIf/src/CanIf_Cfg.o
-                0x0040ef4d                CanIf_PduConfigNum
- *fill*         0x0040ef4e        0x2 
- .rodata        0x0040ef50      0x16c ./HAL/Com/src/Com_Cfg.o
-                0x0040ef50                Com_PduMapCount
-                0x0040ef54                Com_PduMapTable
-                0x0040ef7c                Com_SignalConfigTable
- .rodata        0x0040f0bc       0x1c ./Mcal/src/Can_MbConfig.o
-                0x0040f0bc                MB_CONFIG_NUM
-                0x0040f0c0                Can_MbConfigTable
- .rodata        0x0040f0d8        0x3 ./RTD/src/Clock_Ip_IntOsc.o
- .rodata        0x0040f0db       0x48 ./RTD/src/FlexCAN_Ip_HwAccess.o
- *fill*         0x0040f123        0x1 
- .rodata        0x0040f124        0x4 ./RTD/src/Siul2_Port_Ip.o
-                0x0040f124                Port_au32Siul2BaseAddr
+ .rodata        0x0040eed8        0x5 ./FreeRTOS/Source/tasks.o
+ .rodata        0x0040eedd        0x1 ./HAL/CanIf/src/CanIf_Cfg.o
+                0x0040eedd                CanIf_PduConfigNum
+ *fill*         0x0040eede        0x2 
+ .rodata        0x0040eee0      0x16c ./HAL/Com/src/Com_Cfg.o
+                0x0040eee0                Com_PduMapCount
+                0x0040eee4                Com_PduMapTable
+                0x0040ef0c                Com_SignalConfigTable
+ .rodata        0x0040f04c       0x1c ./Mcal/src/Can_MbConfig.o
+                0x0040f04c                MB_CONFIG_NUM
+                0x0040f050                Can_MbConfigTable
+ .rodata        0x0040f068        0x3 ./RTD/src/Clock_Ip_IntOsc.o
+ .rodata        0x0040f06b       0x48 ./RTD/src/FlexCAN_Ip_HwAccess.o
+ *fill*         0x0040f0b3        0x1 
+ .rodata        0x0040f0b4        0x4 ./RTD/src/Siul2_Port_Ip.o
+                0x0040f0b4                Port_au32Siul2BaseAddr
  *(.rodata*)
  .rodata.str1.1
-                0x0040f128       0x14 ./FreeRTOS/Source/tasks.o
+                0x0040f0b8       0x14 ./FreeRTOS/Source/tasks.o
  .rodata.str1.1
-                0x0040f13c        0xd ./FreeRTOS/Source/timers.o
+                0x0040f0cc        0xd ./FreeRTOS/Source/timers.o
  .rodata.str1.1
-                0x0040f149       0x11 ./src/main.o
- *fill*         0x0040f15a        0x2 
+                0x0040f0d9       0x11 ./src/main.o
+ *fill*         0x0040f0ea        0x2 
  .rodata._global_impure_ptr
-                0x0040f15c        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
-                0x0040f15c                _global_impure_ptr
+                0x0040f0ec        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+                0x0040f0ec                _global_impure_ptr
  .rodata._svfprintf_r.str1.1
-                0x0040f160       0x11 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
+                0x0040f0f0       0x11 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
  .rodata._printf_i.str1.1
-                0x0040f171       0x22 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
-                0x0040f194                . = ALIGN (0x4)
- *fill*         0x0040f193        0x1 
+                0x0040f101       0x22 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
+                0x0040f124                . = ALIGN (0x4)
+ *fill*         0x0040f123        0x1 
  *(.mcal_const_cfg)
  .mcal_const_cfg
-                0x0040f194      0x240 ./board/Siul2_Port_Ip_Cfg.o
-                0x0040f194                g_pin_mux_InitConfigArr_PortContainer_0_BOARD_InitPeripherals
+                0x0040f124      0x240 ./board/Siul2_Port_Ip_Cfg.o
+                0x0040f124                g_pin_mux_InitConfigArr_PortContainer_0_BOARD_InitPeripherals
  .mcal_const_cfg
-                0x0040f3d4      0x41c ./generate/src/Clock_Ip_Cfg.o
-                0x0040f3d4                Clock_Ip_aClockConfig
+                0x0040f364      0x41c ./generate/src/Clock_Ip_Cfg.o
+                0x0040f364                Clock_Ip_aClockConfig
  .mcal_const_cfg
-                0x0040f7f0       0x64 ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
-                0x0040f7f0                FlexCAN_Config0
+                0x0040f780       0x64 ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
+                0x0040f780                FlexCAN_Config0
  .mcal_const_cfg
-                0x0040f854       0x14 ./generate/src/IntCtrl_Ip_Cfg.o
-                0x0040f854                IntCtrlConfig_0
-                0x0040f868                . = ALIGN (0x4)
+                0x0040f7e4       0x14 ./generate/src/IntCtrl_Ip_Cfg.o
+                0x0040f7e4                IntCtrlConfig_0
+                0x0040f7f8                . = ALIGN (0x4)
  *(.mcal_const)
- .mcal_const    0x0040f868      0xefe ./RTD/src/Clock_Ip_Data.o
-                0x0040f868                Clock_Ip_axGateInfo
-                0x0040ff50                Clock_Ip_axFeatureExtensions
-                0x004101a0                Clock_Ip_aeHwDfsName
-                0x004101a4                Clock_Ip_aeHwPllName
-                0x004101a8                Clock_Ip_aeSourceTypeClockName
-                0x004101f0                Clock_Ip_apxMcMeTriggerPartitions
-                0x00410200                Clock_Ip_apxMcMeGetPartitions
-                0x00410210                Clock_Ip_apxMcMeSetPartitions
-                0x00410220                Clock_Ip_axCmuInfo
-                0x004102ac                Clock_Ip_aeCmuNames
-                0x004102c8                Clock_Ip_apxCmu
-                0x004102e4                Clock_Ip_apxPll
-                0x004102f4                Clock_Ip_apxXosc
-                0x004102fc                Clock_Ip_apxCgmPcfs
-                0x00410300                Clock_Ip_apxCgm
-                0x00410354                Clock_Ip_au16SelectorEntryRtcHardwareValue
-                0x00410378                Clock_Ip_au16SelectorEntryHardwareValue
-                0x0041039c                Clock_Ip_au8SoftwareMuxResetValue
-                0x004103f3                Clock_Ip_au8ClockFeatures
-                0x00410702                Clock_Ip_au8CmuCallbackIndex
-                0x0041070c                Clock_Ip_au8PcfsCallbackIndex
-                0x00410716                Clock_Ip_au8SelectorCallbackIndex
-                0x00410720                Clock_Ip_au8PllCallbackIndex
-                0x0041072a                Clock_Ip_au8FractionalDividerCallbackIndex
-                0x00410734                Clock_Ip_au8GateCallbackIndex
-                0x0041073e                Clock_Ip_au8IrcoscCallbackIndex
-                0x00410748                Clock_Ip_au8XoscCallbackIndex
-                0x00410752                Clock_Ip_au8DividerTriggerCallbackIndex
-                0x0041075c                Clock_Ip_au8DividerCallbackIndex
- *fill*         0x00410766        0x2 
- .mcal_const    0x00410768       0x14 ./RTD/src/Clock_Ip_Divider.o
-                0x00410768                Clock_Ip_axDividerCallbacks
- .mcal_const    0x0041077c       0x10 ./RTD/src/Clock_Ip_DividerTrigger.o
-                0x0041077c                Clock_Ip_axDividerTriggerCallbacks
- .mcal_const    0x0041078c       0x30 ./RTD/src/Clock_Ip_ExtOsc.o
-                0x0041078c                Clock_Ip_axExtOscCallbacks
- .mcal_const    0x004107bc        0xc ./RTD/src/Clock_Ip_FracDiv.o
-                0x004107bc                Clock_Ip_axFracDivCallbacks
- .mcal_const    0x004107c8       0x10 ./RTD/src/Clock_Ip_Gate.o
-                0x004107c8                Clock_Ip_axGateCallbacks
- .mcal_const    0x004107d8       0x30 ./RTD/src/Clock_Ip_IntOsc.o
-                0x004107d8                Clock_Ip_axIntOscCallbacks
- .mcal_const    0x00410808       0x20 ./RTD/src/Clock_Ip_Monitor.o
-                0x00410808                Clock_Ip_axCmuCallbacks
- .mcal_const    0x00410828       0x28 ./RTD/src/Clock_Ip_Pll.o
-                0x00410828                Clock_Ip_axPllCallbacks
- .mcal_const    0x00410850        0x8 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
-                0x00410850                Clock_Ip_axPcfsCallbacks
- .mcal_const    0x00410858       0x28 ./RTD/src/Clock_Ip_Selector.o
-                0x00410858                Clock_Ip_axSelectorCallbacks
- .mcal_const    0x00410880       0x18 ./RTD/src/FlexCAN_Ip.o
-                0x00410898                . = ALIGN (0x4)
-                0x00410898                __init_table = .
+ .mcal_const    0x0040f7f8      0xefe ./RTD/src/Clock_Ip_Data.o
+                0x0040f7f8                Clock_Ip_axGateInfo
+                0x0040fee0                Clock_Ip_axFeatureExtensions
+                0x00410130                Clock_Ip_aeHwDfsName
+                0x00410134                Clock_Ip_aeHwPllName
+                0x00410138                Clock_Ip_aeSourceTypeClockName
+                0x00410180                Clock_Ip_apxMcMeTriggerPartitions
+                0x00410190                Clock_Ip_apxMcMeGetPartitions
+                0x004101a0                Clock_Ip_apxMcMeSetPartitions
+                0x004101b0                Clock_Ip_axCmuInfo
+                0x0041023c                Clock_Ip_aeCmuNames
+                0x00410258                Clock_Ip_apxCmu
+                0x00410274                Clock_Ip_apxPll
+                0x00410284                Clock_Ip_apxXosc
+                0x0041028c                Clock_Ip_apxCgmPcfs
+                0x00410290                Clock_Ip_apxCgm
+                0x004102e4                Clock_Ip_au16SelectorEntryRtcHardwareValue
+                0x00410308                Clock_Ip_au16SelectorEntryHardwareValue
+                0x0041032c                Clock_Ip_au8SoftwareMuxResetValue
+                0x00410383                Clock_Ip_au8ClockFeatures
+                0x00410692                Clock_Ip_au8CmuCallbackIndex
+                0x0041069c                Clock_Ip_au8PcfsCallbackIndex
+                0x004106a6                Clock_Ip_au8SelectorCallbackIndex
+                0x004106b0                Clock_Ip_au8PllCallbackIndex
+                0x004106ba                Clock_Ip_au8FractionalDividerCallbackIndex
+                0x004106c4                Clock_Ip_au8GateCallbackIndex
+                0x004106ce                Clock_Ip_au8IrcoscCallbackIndex
+                0x004106d8                Clock_Ip_au8XoscCallbackIndex
+                0x004106e2                Clock_Ip_au8DividerTriggerCallbackIndex
+                0x004106ec                Clock_Ip_au8DividerCallbackIndex
+ *fill*         0x004106f6        0x2 
+ .mcal_const    0x004106f8       0x14 ./RTD/src/Clock_Ip_Divider.o
+                0x004106f8                Clock_Ip_axDividerCallbacks
+ .mcal_const    0x0041070c       0x10 ./RTD/src/Clock_Ip_DividerTrigger.o
+                0x0041070c                Clock_Ip_axDividerTriggerCallbacks
+ .mcal_const    0x0041071c       0x30 ./RTD/src/Clock_Ip_ExtOsc.o
+                0x0041071c                Clock_Ip_axExtOscCallbacks
+ .mcal_const    0x0041074c        0xc ./RTD/src/Clock_Ip_FracDiv.o
+                0x0041074c                Clock_Ip_axFracDivCallbacks
+ .mcal_const    0x00410758       0x10 ./RTD/src/Clock_Ip_Gate.o
+                0x00410758                Clock_Ip_axGateCallbacks
+ .mcal_const    0x00410768       0x30 ./RTD/src/Clock_Ip_IntOsc.o
+                0x00410768                Clock_Ip_axIntOscCallbacks
+ .mcal_const    0x00410798       0x20 ./RTD/src/Clock_Ip_Monitor.o
+                0x00410798                Clock_Ip_axCmuCallbacks
+ .mcal_const    0x004107b8       0x28 ./RTD/src/Clock_Ip_Pll.o
+                0x004107b8                Clock_Ip_axPllCallbacks
+ .mcal_const    0x004107e0        0x8 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+                0x004107e0                Clock_Ip_axPcfsCallbacks
+ .mcal_const    0x004107e8       0x28 ./RTD/src/Clock_Ip_Selector.o
+                0x004107e8                Clock_Ip_axSelectorCallbacks
+ .mcal_const    0x00410810       0x18 ./RTD/src/FlexCAN_Ip.o
+                0x00410828                . = ALIGN (0x4)
+                0x00410828                __init_table = .
  *(.init_table)
- .init_table    0x00410898       0x4c ./Project_Settings/Startup_Code/startup_cm7.o
-                0x004108e4                . = ALIGN (0x4)
-                0x004108e4                __zero_table = .
+ .init_table    0x00410828       0x4c ./Project_Settings/Startup_Code/startup_cm7.o
+                0x00410874                . = ALIGN (0x4)
+                0x00410874                __zero_table = .
  *(.zero_table)
- .zero_table    0x004108e4       0x1c ./Project_Settings/Startup_Code/startup_cm7.o
+ .zero_table    0x00410874       0x1c ./Project_Settings/Startup_Code/startup_cm7.o
 
-.ARM.extab      0x00410900        0x0
- .ARM.extab     0x00410900        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+.ARM.extab      0x00410890        0x0
+ .ARM.extab     0x00410890        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
 
-.ARM.exidx      0x00410900        0x8
- .ARM.exidx     0x00410900        0x8 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+.ARM.exidx      0x00410890        0x8
+ .ARM.exidx     0x00410890        0x8 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
 
-.glue_7         0x00410908        0x0
- .glue_7        0x00410908        0x0 linker stubs
+.glue_7         0x00410898        0x0
+ .glue_7        0x00410898        0x0 linker stubs
 
-.glue_7t        0x00410908        0x0
- .glue_7t       0x00410908        0x0 linker stubs
+.glue_7t        0x00410898        0x0
+ .glue_7t       0x00410898        0x0 linker stubs
 
-.vfp11_veneer   0x00410908        0x0
- .vfp11_veneer  0x00410908        0x0 linker stubs
+.vfp11_veneer   0x00410898        0x0
+ .vfp11_veneer  0x00410898        0x0 linker stubs
 
-.v4_bx          0x00410908        0x0
- .v4_bx         0x00410908        0x0 linker stubs
+.v4_bx          0x00410898        0x0
+ .v4_bx         0x00410898        0x0 linker stubs
 
-.iplt           0x00410908        0x0
- .iplt          0x00410908        0x0 ./FreeRTOS/Source/event_groups.o
+.iplt           0x00410898        0x0
+ .iplt          0x00410898        0x0 ./FreeRTOS/Source/event_groups.o
 
-.rel.dyn        0x00410908        0x0
- .rel.iplt      0x00410908        0x0 ./FreeRTOS/Source/event_groups.o
-                0x00410908                . = ALIGN (0x4)
-                0x00410908                __text_end = .
-                0x00410908                __sram_data_rom = __text_end
+.rel.dyn        0x00410898        0x0
+ .rel.iplt      0x00410898        0x0 ./FreeRTOS/Source/event_groups.o
+                0x00410898                . = ALIGN (0x4)
+                0x00410898                __text_end = .
+                0x00410898                __sram_data_rom = __text_end
 
 .sram_bss       0x20400000     0x534c
                 0x20400000                . = ALIGN (0x8)
@@ -8726,42 +8856,41 @@ END GROUP
  .bss           0x20404b28        0x0 ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
  .bss           0x20404b28        0x0 ./generate/src/IntCtrl_Ip_Cfg.o
  .bss           0x20404b28        0x0 ./generate/src/OsIf_Cfg.o
- .bss           0x20404b28        0x4 ./src/main.o
-                0x20404b28                sem_handle
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memmove.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-snprintf.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strcpy.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strlen.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memchr.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-freer.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-reallocr.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-sbrkr.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mlock.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-msizer.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
- .bss           0x20404b2c        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .bss           0x20404b28        0x0 ./src/main.o
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memmove.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-snprintf.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strcpy.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-strlen.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-svfprintf.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memchr.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-freer.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-reallocr.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-sbrkr.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mlock.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-msizer.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+ .bss           0x20404b28        0x0 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
  *(.bss*)
  .bss.__malloc_free_list
-                0x20404b2c        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
-                0x20404b2c                __malloc_free_list
+                0x20404b28        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
+                0x20404b28                __malloc_free_list
  .bss.__malloc_sbrk_start
-                0x20404b30        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
-                0x20404b30                __malloc_sbrk_start
- .bss.errno     0x20404b34        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
-                0x20404b34                errno
+                0x20404b2c        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-nano-mallocr.o)
+                0x20404b2c                __malloc_sbrk_start
+ .bss.errno     0x20404b30        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
+                0x20404b30                errno
  .bss.heap_end.0
-                0x20404b38        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+                0x20404b34        0x4 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
                 0x20404b40                . = ALIGN (0x10)
- *fill*         0x20404b3c        0x4 
+ *fill*         0x20404b38        0x8 
  *(.mcal_bss)
  .mcal_bss      0x20404b40        0x4 ./Project_Settings/Startup_Code/system.o
                 0x20404b40                RESET_CATCH_CORE
@@ -8783,7 +8912,7 @@ END GROUP
                 0x2040534c                . = ALIGN (0x4)
                 0x2040534c                __sram_bss_end = .
 
-.sram_data      0x2040534c      0x134 load address 0x00410908
+.sram_data      0x2040534c      0x134 load address 0x00410898
                 0x2040534c                . = ALIGN (0x4)
                 0x2040534c                __sram_data_begin__ = .
                 0x2040534c                . = ALIGN (0x4)
@@ -8892,9 +9021,9 @@ END GROUP
                 0x2040547c                Siul2_Dio_Ip_au32BaseAdresses
                 0x20405480                . = ALIGN (0x4)
                 0x20405480                __sram_data_end__ = .
-                0x00410a3c                __sram_data_rom_end = (__sram_data_rom + (__sram_data_end__ - __sram_data_begin__))
+                0x004109cc                __sram_data_rom_end = (__sram_data_rom + (__sram_data_end__ - __sram_data_begin__))
 
-.heap           0x20405480      0x200 load address 0x00410a3c
+.heap           0x20405480      0x200 load address 0x004109cc
                 0x00000000                . = (. + ALIGN (0x4))
                 0x20405480                _end = .
                 0x20405480                end = .
@@ -8911,10 +9040,10 @@ END GROUP
                 0x20407f00                __acmem_43_infls_code_ram_start = .
  *(.acmem_43_infls_code_ram)
                 0x20407f00                __acmem_43_infls_code_ram_end = .
-                0x00410a3c                __non_cacheable_data_rom = __sram_data_rom_end
+                0x004109cc                __non_cacheable_data_rom = __sram_data_rom_end
 
 .non_cacheable_data
-                0x20408000        0x4 load address 0x00410a3c
+                0x20408000        0x4 load address 0x004109cc
                 0x20408000                . = ALIGN (0x4)
                 0x20408000                __non_cacheable_data_start__ = .
  *(.mcal_data_no_cacheable)
@@ -8924,13 +9053,13 @@ END GROUP
                 0x20408000                HSE_LOOP_ADDR = .
                 0x20408000        0x4 LONG 0x0
                 0x20408004                __non_cacheable_data_end__ = .
-                0x00410a40                __non_cacheable_data_rom_end = (__non_cacheable_data_rom + (__non_cacheable_data_end__ - __non_cacheable_data_start__))
+                0x004109d0                __non_cacheable_data_rom_end = (__non_cacheable_data_rom + (__non_cacheable_data_end__ - __non_cacheable_data_start__))
 
-.igot.plt       0x20408004        0x0 load address 0x00410a40
+.igot.plt       0x20408004        0x0 load address 0x004109d0
  .igot.plt      0x20408004        0x0 ./FreeRTOS/Source/event_groups.o
 
 .non_cacheable_bss
-                0x20408004      0xce0 load address 0x00410a40
+                0x20408004      0xce0 load address 0x004109d0
                 0x20408010                . = ALIGN (0x10)
  *fill*         0x20408004        0xc 
                 0x20408010                __non_cacheable_bss_start = .
@@ -8986,16 +9115,16 @@ END GROUP
  *(.int_results)
                 0x20410000                . = (. + 0x100)
  *fill*         0x2040ff00      0x100 
-                0x00410a40                __shareable_data_rom = __non_cacheable_data_rom_end
+                0x004109d0                __shareable_data_rom = __non_cacheable_data_rom_end
 
 .shareable_data
-                0x20410000        0x0 load address 0x00410a40
+                0x20410000        0x0 load address 0x004109d0
                 0x20410000                . = ALIGN (0x4)
                 0x20410000                __shareable_data_start__ = .
  *(.mcal_shared_data)
                 0x20410000                . = ALIGN (0x4)
                 0x20410000                __shareable_data_end__ = .
-                0x00410a40                __shareable_data_rom_end = (__shareable_data_rom + (__shareable_data_end__ - __shareable_data_start__))
+                0x004109d0                __shareable_data_rom_end = (__shareable_data_rom + (__shareable_data_end__ - __shareable_data_start__))
 
 .int_vector     0x20000000      0x408
                 0x20000000                . = ALIGN (0x800)
@@ -9004,15 +9133,15 @@ END GROUP
  *fill*         0x20000000      0x408 
                 0x20000408                . = ALIGN (0x4)
                 0x20000408                __interrupts_ram_end = .
-                0x00410a40                __tcm_data_rom = __shareable_data_rom_end
+                0x004109d0                __tcm_data_rom = __shareable_data_rom_end
 
-.data_tcm_data  0x20000408        0x0 load address 0x00410a40
+.data_tcm_data  0x20000408        0x0 load address 0x004109d0
                 0x20000408                . = ALIGN (0x4)
                 0x20000408                __dtcm_data_start__ = .
  *(.dtcm_data*)
                 0x20000408                . = ALIGN (0x4)
                 0x20000408                __dtcm_data_end__ = .
-                0x00410a40                __tcm_data_rom_end = (__tcm_data_rom + (__dtcm_data_end__ - __dtcm_data_start__))
+                0x004109d0                __tcm_data_rom_end = (__tcm_data_rom + (__dtcm_data_end__ - __dtcm_data_start__))
 
 .bss_tcm_data   0x20000408        0x0
                 0x20000408                . = ALIGN (0x4)
@@ -9020,15 +9149,15 @@ END GROUP
  *(.dtcm_bss*)
                 0x20000408                . = ALIGN (0x4)
                 0x20000408                __dtcm_bss_end__ = .
-                0x00410a40                __tcm_code_rom_start = __tcm_data_rom_end
+                0x004109d0                __tcm_code_rom_start = __tcm_data_rom_end
 
-.itcm_text      0x00000000        0x0 load address 0x00410a40
+.itcm_text      0x00000000        0x0 load address 0x004109d0
                 0x00000000                . = ALIGN (0x4)
                 0x00000000                __itcm_start__ = .
  *(.itcm_text*)
                 0x00000000                . = ALIGN (0x4)
                 0x00000000                __itcm_end__ = .
-                0x00410a40                __tcm_code_rom_end = (__tcm_code_rom_start + (__itcm_end__ - __itcm_start__))
+                0x004109d0                __tcm_code_rom_end = (__tcm_code_rom_start + (__itcm_end__ - __itcm_start__))
 
 .shareable_bss  0x20410000        0x0
                 0x20410000                . = ALIGN (0x10)
@@ -9046,16 +9175,16 @@ END GROUP
                 0x20010000                __INT_DTCM_END = ((ORIGIN (int_dtcm) + LENGTH (int_dtcm)) + LENGTH (int_stack_dtcm))
                 0x20410000                __RAM_SHAREABLE_START = __shareable_data_start__
                 0x0000000f                __RAM_SHAREABLE_SIZE = 0xf
-                0x00410a40                __ROM_SHAREABLE_START = __shareable_data_rom
-                0x00410a40                __ROM_SHAREABLE_END = __shareable_data_rom_end
+                0x004109d0                __ROM_SHAREABLE_START = __shareable_data_rom
+                0x004109d0                __ROM_SHAREABLE_END = __shareable_data_rom_end
                 0x20408000                __RAM_NO_CACHEABLE_START = __non_cacheable_data_start__
                 0x0000000f                __RAM_NO_CACHEABLE_SIZE = 0xf
-                0x00410a3c                __ROM_NO_CACHEABLE_START = __non_cacheable_data_rom
-                0x00410a40                __ROM_NO_CACHEABLE_END = __non_cacheable_data_rom_end
+                0x004109cc                __ROM_NO_CACHEABLE_START = __non_cacheable_data_rom
+                0x004109d0                __ROM_NO_CACHEABLE_END = __non_cacheable_data_rom_end
                 0x2040534c                __RAM_CACHEABLE_START = __sram_data_begin__
                 0x0000000f                __RAM_CACHEABLE_SIZE = 0xf
-                0x00410908                __ROM_CACHEABLE_START = __sram_data_rom
-                0x00410a3c                __ROM_CACHEABLE_END = __sram_data_rom_end
+                0x00410898                __ROM_CACHEABLE_START = __sram_data_rom
+                0x004109cc                __ROM_CACHEABLE_END = __sram_data_rom_end
                 0x00400000                __ROM_CODE_START = ORIGIN (int_pflash)
                 0x10000000                __ROM_DATA_START = ORIGIN (int_dflash)
                 0x20400000                __BSS_SRAM_START = __sram_bss_start
@@ -9071,29 +9200,29 @@ END GROUP
                 0x00402000                __INIT_INTERRUPT_START = __interrupts_init_start
                 0x00402408                __INIT_INTERRUPT_END = __interrupts_init_end
                 0x00000000                __RAM_ITCM_START = __itcm_start__
-                0x00410a40                __ROM_ITCM_START = __tcm_code_rom_start
-                0x00410a40                __ROM_ITCM_END = __tcm_code_rom_end
+                0x004109d0                __ROM_ITCM_START = __tcm_code_rom_start
+                0x004109d0                __ROM_ITCM_END = __tcm_code_rom_end
                 0x20000408                __RAM_DTCM_DATA_START = __dtcm_data_start__
-                0x00410a40                __ROM_DTCM_DATA_START = __tcm_data_rom
-                0x00410a40                __ROM_DTCM_END = __tcm_data_rom_end
-                0x00410898                __INIT_TABLE = __init_table
-                0x004108e4                __ZERO_TABLE = __zero_table
+                0x004109d0                __ROM_DTCM_DATA_START = __tcm_data_rom
+                0x004109d0                __ROM_DTCM_END = __tcm_data_rom_end
+                0x00410828                __INIT_TABLE = __init_table
+                0x00410874                __ZERO_TABLE = __zero_table
                 0x00000001                __RAM_INIT = 0x1
                 0x00000001                __ITCM_INIT = 0x1
                 0x00000001                __DTCM_INIT = 0x1
-                0x0040eefc                Fls_ACEraseRomStart = __acfls_code_rom_start
-                0x0040ef48                Fls_ACEraseRomEnd = __acfls_code_rom_end
+                0x0040ee8c                Fls_ACEraseRomStart = __acfls_code_rom_start
+                0x0040eed8                Fls_ACEraseRomEnd = __acfls_code_rom_end
                 0x00000013                Fls_ACEraseSize = ((__acfls_code_rom_end - __acfls_code_rom_start) / 0x4)
-                0x0040eefc                Fls_ACWriteRomStart = __acfls_code_rom_start
-                0x0040ef48                Fls_ACWriteRomEnd = __acfls_code_rom_end
+                0x0040ee8c                Fls_ACWriteRomStart = __acfls_code_rom_start
+                0x0040eed8                Fls_ACWriteRomEnd = __acfls_code_rom_end
                 0x00000013                Fls_ACWriteSize = ((__acfls_code_rom_end - __acfls_code_rom_start) / 0x4)
                 0x20407f00                _ERASE_FUNC_ADDRESS_ = __acfls_code_ram_start
                 0x20407f00                _WRITE_FUNC_ADDRESS_ = __acfls_code_ram_start
-                0x0040ef48                Mem_43_INFLS_ACEraseRomStart = __acmem_43_infls_code_rom_start
-                0x0040ef48                Mem_43_INFLS_ACEraseRomEnd = __acmem_43_infls_code_rom_end
+                0x0040eed8                Mem_43_INFLS_ACEraseRomStart = __acmem_43_infls_code_rom_start
+                0x0040eed8                Mem_43_INFLS_ACEraseRomEnd = __acmem_43_infls_code_rom_end
                 0x00000000                Mem_43_INFLS_ACEraseSize = (((__acmem_43_infls_code_rom_end - __acmem_43_infls_code_rom_start) + 0x3) / 0x4)
-                0x0040ef48                Mem_43_INFLS_ACWriteRomStart = __acmem_43_infls_code_rom_start
-                0x0040ef48                Mem_43_INFLS_ACWriteRomEnd = __acmem_43_infls_code_rom_end
+                0x0040eed8                Mem_43_INFLS_ACWriteRomStart = __acmem_43_infls_code_rom_start
+                0x0040eed8                Mem_43_INFLS_ACWriteRomEnd = __acmem_43_infls_code_rom_end
                 0x00000000                Mem_43_INFLS_ACWriteSize = (((__acmem_43_infls_code_rom_end - __acmem_43_infls_code_rom_start) + 0x3) / 0x4)
                 0x20407f00                _MEM_43_INFLS_ERASE_FUNC_ADDRESS_ = __acmem_43_infls_code_ram_start
                 0x20407f00                _MEM_43_INFLS_WRITE_FUNC_ADDRESS_ = __acmem_43_infls_code_ram_start
@@ -9107,7 +9236,7 @@ END GROUP
 OUTPUT(S32K312_AutoSAR_Can_Stack.elf elf32-littlearm)
 LOAD linker stubs
 
-.debug_info     0x00000000    0x356e4
+.debug_info     0x00000000    0x3568d
  .debug_info    0x00000000       0x97 ./APP/Light/Light.o
  .debug_info    0x00000097       0x6f ./FreeRTOS/Source/croutine.o
  .debug_info    0x00000106      0xd33 ./FreeRTOS/Source/event_groups.o
@@ -9120,64 +9249,64 @@ LOAD linker stubs
  .debug_info    0x00009b1d       0x68 ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/mru_smp.o
  .debug_info    0x00009b85      0x5ae ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/port.o
  .debug_info    0x0000a133      0x1cb ./FreeRTOS/Source/portable/MemMang/heap_1.o
- .debug_info    0x0000a2fe      0x3a8 ./HAL/CanIf/src/CanIf.o
- .debug_info    0x0000a6a6      0x1ef ./HAL/CanIf/src/CanIf_Cfg.o
- .debug_info    0x0000a895      0xbbb ./HAL/Com/src/Com.o
- .debug_info    0x0000b450      0x34d ./HAL/Com/src/Com_Cfg.o
- .debug_info    0x0000b79d      0xf03 ./Mcal/src/Can.o
- .debug_info    0x0000c6a0      0x1bf ./Mcal/src/Can_MbConfig.o
- .debug_info    0x0000c85f      0x3a4 ./Mcal/src/Can_RingBuffer.o
- .debug_info    0x0000cc03      0x140 ./Project_Settings/Startup_Code/exceptions.o
- .debug_info    0x0000cd43      0x76c ./Project_Settings/Startup_Code/nvic.o
- .debug_info    0x0000d4af      0x371 ./Project_Settings/Startup_Code/startup.o
- .debug_info    0x0000d820       0x22 ./Project_Settings/Startup_Code/startup_cm7.o
- .debug_info    0x0000d842      0xc70 ./Project_Settings/Startup_Code/system.o
- .debug_info    0x0000e4b2     0x20bd ./RTD/src/Clock_Ip.o
- .debug_info    0x0001056f     0x1501 ./RTD/src/Clock_Ip_Data.o
- .debug_info    0x00011a70      0xd0e ./RTD/src/Clock_Ip_Divider.o
- .debug_info    0x0001277e      0x6e7 ./RTD/src/Clock_Ip_DividerTrigger.o
- .debug_info    0x00012e65      0xa3a ./RTD/src/Clock_Ip_ExtOsc.o
- .debug_info    0x0001389f      0x4a2 ./RTD/src/Clock_Ip_FracDiv.o
- .debug_info    0x00013d41      0x314 ./RTD/src/Clock_Ip_Frequency.o
- .debug_info    0x00014055      0xabe ./RTD/src/Clock_Ip_Gate.o
- .debug_info    0x00014b13      0xb69 ./RTD/src/Clock_Ip_IntOsc.o
- .debug_info    0x0001567c       0xb9 ./RTD/src/Clock_Ip_Irq.o
- .debug_info    0x00015735     0x14e5 ./RTD/src/Clock_Ip_Monitor.o
- .debug_info    0x00016c1a      0x9cc ./RTD/src/Clock_Ip_Pll.o
- .debug_info    0x000175e6     0x10cd ./RTD/src/Clock_Ip_ProgFreqSwitch.o
- .debug_info    0x000186b3      0xf2e ./RTD/src/Clock_Ip_Selector.o
- .debug_info    0x000195e1     0x1af0 ./RTD/src/Clock_Ip_Specific.o
- .debug_info    0x0001b0d1      0xe72 ./RTD/src/Det.o
- .debug_info    0x0001bf43      0x661 ./RTD/src/Det_stub.o
- .debug_info    0x0001c5a4     0x6c6b ./RTD/src/FlexCAN_Ip.o
- .debug_info    0x0002320f     0x2cf9 ./RTD/src/FlexCAN_Ip_HwAccess.o
- .debug_info    0x00025f08      0x379 ./RTD/src/FlexCAN_Ip_Irq.o
- .debug_info    0x00026281     0x1243 ./RTD/src/IntCtrl_Ip.o
- .debug_info    0x000274c4      0x2ee ./RTD/src/OsIf_Interrupts.o
- .debug_info    0x000277b2       0x7d ./RTD/src/OsIf_Software_Semaphore.o
- .debug_info    0x0002782f      0x2d5 ./RTD/src/OsIf_Timer.o
- .debug_info    0x00027b04       0x84 ./RTD/src/OsIf_Timer_System.o
- .debug_info    0x00027b88      0x1a3 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_info    0x00027d2b      0x313 ./RTD/src/SchM_BaseNXP.o
- .debug_info    0x0002803e     0x163d ./RTD/src/SchM_Can_43_FLEXCAN.o
- .debug_info    0x0002967b      0x313 ./RTD/src/SchM_Dio.o
- .debug_info    0x0002998e      0x3f2 ./RTD/src/SchM_Mcu.o
- .debug_info    0x00029d80     0x19b9 ./RTD/src/SchM_Port.o
- .debug_info    0x0002b739      0xb91 ./RTD/src/Siul2_Dio_Ip.o
- .debug_info    0x0002c2ca     0x287f ./RTD/src/Siul2_Port_Ip.o
- .debug_info    0x0002eb49      0x493 ./RTD/src/Tspc_Port_Ip.o
- .debug_info    0x0002efdc     0x1b6a ./board/Siul2_Port_Ip_Cfg.o
- .debug_info    0x00030b46       0x7d ./board/Tspc_Port_Ip_Cfg.o
- .debug_info    0x00030bc3      0xef9 ./generate/src/Clock_Ip_Cfg.o
- .debug_info    0x00031abc      0x672 ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
- .debug_info    0x0003212e      0x445 ./generate/src/IntCtrl_Ip_Cfg.o
- .debug_info    0x00032573       0x84 ./generate/src/OsIf_Cfg.o
- .debug_info    0x000325f7     0x2b80 ./src/main.o
- .debug_info    0x00035177       0x26 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
- .debug_info    0x0003519d      0x521 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
- .debug_info    0x000356be       0x26 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+ .debug_info    0x0000a2fe      0x3af ./HAL/CanIf/src/CanIf.o
+ .debug_info    0x0000a6ad      0x232 ./HAL/CanIf/src/CanIf_Cfg.o
+ .debug_info    0x0000a8df      0xbbb ./HAL/Com/src/Com.o
+ .debug_info    0x0000b49a      0x34d ./HAL/Com/src/Com_Cfg.o
+ .debug_info    0x0000b7e7      0xf10 ./Mcal/src/Can.o
+ .debug_info    0x0000c6f7      0x1bf ./Mcal/src/Can_MbConfig.o
+ .debug_info    0x0000c8b6      0x3a4 ./Mcal/src/Can_RingBuffer.o
+ .debug_info    0x0000cc5a      0x140 ./Project_Settings/Startup_Code/exceptions.o
+ .debug_info    0x0000cd9a      0x76c ./Project_Settings/Startup_Code/nvic.o
+ .debug_info    0x0000d506      0x371 ./Project_Settings/Startup_Code/startup.o
+ .debug_info    0x0000d877       0x22 ./Project_Settings/Startup_Code/startup_cm7.o
+ .debug_info    0x0000d899      0xc70 ./Project_Settings/Startup_Code/system.o
+ .debug_info    0x0000e509     0x20bd ./RTD/src/Clock_Ip.o
+ .debug_info    0x000105c6     0x1501 ./RTD/src/Clock_Ip_Data.o
+ .debug_info    0x00011ac7      0xd0e ./RTD/src/Clock_Ip_Divider.o
+ .debug_info    0x000127d5      0x6e7 ./RTD/src/Clock_Ip_DividerTrigger.o
+ .debug_info    0x00012ebc      0xa3a ./RTD/src/Clock_Ip_ExtOsc.o
+ .debug_info    0x000138f6      0x4a2 ./RTD/src/Clock_Ip_FracDiv.o
+ .debug_info    0x00013d98      0x314 ./RTD/src/Clock_Ip_Frequency.o
+ .debug_info    0x000140ac      0xabe ./RTD/src/Clock_Ip_Gate.o
+ .debug_info    0x00014b6a      0xb69 ./RTD/src/Clock_Ip_IntOsc.o
+ .debug_info    0x000156d3       0xb9 ./RTD/src/Clock_Ip_Irq.o
+ .debug_info    0x0001578c     0x14e5 ./RTD/src/Clock_Ip_Monitor.o
+ .debug_info    0x00016c71      0x9cc ./RTD/src/Clock_Ip_Pll.o
+ .debug_info    0x0001763d     0x10cd ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+ .debug_info    0x0001870a      0xf2e ./RTD/src/Clock_Ip_Selector.o
+ .debug_info    0x00019638     0x1af0 ./RTD/src/Clock_Ip_Specific.o
+ .debug_info    0x0001b128      0xe72 ./RTD/src/Det.o
+ .debug_info    0x0001bf9a      0x661 ./RTD/src/Det_stub.o
+ .debug_info    0x0001c5fb     0x6c6b ./RTD/src/FlexCAN_Ip.o
+ .debug_info    0x00023266     0x2cf9 ./RTD/src/FlexCAN_Ip_HwAccess.o
+ .debug_info    0x00025f5f      0x379 ./RTD/src/FlexCAN_Ip_Irq.o
+ .debug_info    0x000262d8     0x1243 ./RTD/src/IntCtrl_Ip.o
+ .debug_info    0x0002751b      0x2ee ./RTD/src/OsIf_Interrupts.o
+ .debug_info    0x00027809       0x7d ./RTD/src/OsIf_Software_Semaphore.o
+ .debug_info    0x00027886      0x2d5 ./RTD/src/OsIf_Timer.o
+ .debug_info    0x00027b5b       0x84 ./RTD/src/OsIf_Timer_System.o
+ .debug_info    0x00027bdf      0x1a3 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_info    0x00027d82      0x313 ./RTD/src/SchM_BaseNXP.o
+ .debug_info    0x00028095     0x163d ./RTD/src/SchM_Can_43_FLEXCAN.o
+ .debug_info    0x000296d2      0x313 ./RTD/src/SchM_Dio.o
+ .debug_info    0x000299e5      0x3f2 ./RTD/src/SchM_Mcu.o
+ .debug_info    0x00029dd7     0x19b9 ./RTD/src/SchM_Port.o
+ .debug_info    0x0002b790      0xb91 ./RTD/src/Siul2_Dio_Ip.o
+ .debug_info    0x0002c321     0x287f ./RTD/src/Siul2_Port_Ip.o
+ .debug_info    0x0002eba0      0x493 ./RTD/src/Tspc_Port_Ip.o
+ .debug_info    0x0002f033     0x1b6a ./board/Siul2_Port_Ip_Cfg.o
+ .debug_info    0x00030b9d       0x7d ./board/Tspc_Port_Ip_Cfg.o
+ .debug_info    0x00030c1a      0xef9 ./generate/src/Clock_Ip_Cfg.o
+ .debug_info    0x00031b13      0x672 ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
+ .debug_info    0x00032185      0x445 ./generate/src/IntCtrl_Ip_Cfg.o
+ .debug_info    0x000325ca       0x84 ./generate/src/OsIf_Cfg.o
+ .debug_info    0x0003264e     0x2ad2 ./src/main.o
+ .debug_info    0x00035120       0x26 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x00035146      0x521 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_info    0x00035667       0x26 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
 
-.debug_abbrev   0x00000000     0x73ba
+.debug_abbrev   0x00000000     0x73d5
  .debug_abbrev  0x00000000       0x47 ./APP/Light/Light.o
  .debug_abbrev  0x00000047       0x29 ./FreeRTOS/Source/croutine.o
  .debug_abbrev  0x00000070      0x2ab ./FreeRTOS/Source/event_groups.o
@@ -9190,62 +9319,62 @@ LOAD linker stubs
  .debug_abbrev  0x000012c9       0x29 ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/mru_smp.o
  .debug_abbrev  0x000012f2      0x2cd ./FreeRTOS/Source/portable/GCC/ARM_CM7/r0p1/port.o
  .debug_abbrev  0x000015bf      0x150 ./FreeRTOS/Source/portable/MemMang/heap_1.o
- .debug_abbrev  0x0000170f      0x1f9 ./HAL/CanIf/src/CanIf.o
- .debug_abbrev  0x00001908       0xed ./HAL/CanIf/src/CanIf_Cfg.o
- .debug_abbrev  0x000019f5      0x2b4 ./HAL/Com/src/Com.o
- .debug_abbrev  0x00001ca9       0xdd ./HAL/Com/src/Com_Cfg.o
- .debug_abbrev  0x00001d86      0x336 ./Mcal/src/Can.o
- .debug_abbrev  0x000020bc       0xd4 ./Mcal/src/Can_MbConfig.o
- .debug_abbrev  0x00002190      0x1ce ./Mcal/src/Can_RingBuffer.o
- .debug_abbrev  0x0000235e       0x47 ./Project_Settings/Startup_Code/exceptions.o
- .debug_abbrev  0x000023a5      0x111 ./Project_Settings/Startup_Code/nvic.o
- .debug_abbrev  0x000024b6      0x128 ./Project_Settings/Startup_Code/startup.o
- .debug_abbrev  0x000025de       0x12 ./Project_Settings/Startup_Code/startup_cm7.o
- .debug_abbrev  0x000025f0      0x225 ./Project_Settings/Startup_Code/system.o
- .debug_abbrev  0x00002815      0x3c8 ./RTD/src/Clock_Ip.o
- .debug_abbrev  0x00002bdd      0x155 ./RTD/src/Clock_Ip_Data.o
- .debug_abbrev  0x00002d32      0x26c ./RTD/src/Clock_Ip_Divider.o
- .debug_abbrev  0x00002f9e      0x1b0 ./RTD/src/Clock_Ip_DividerTrigger.o
- .debug_abbrev  0x0000314e      0x2da ./RTD/src/Clock_Ip_ExtOsc.o
- .debug_abbrev  0x00003428      0x163 ./RTD/src/Clock_Ip_FracDiv.o
- .debug_abbrev  0x0000358b       0x92 ./RTD/src/Clock_Ip_Frequency.o
- .debug_abbrev  0x0000361d      0x249 ./RTD/src/Clock_Ip_Gate.o
- .debug_abbrev  0x00003866      0x25d ./RTD/src/Clock_Ip_IntOsc.o
- .debug_abbrev  0x00003ac3       0x6a ./RTD/src/Clock_Ip_Irq.o
- .debug_abbrev  0x00003b2d      0x2ec ./RTD/src/Clock_Ip_Monitor.o
- .debug_abbrev  0x00003e19      0x275 ./RTD/src/Clock_Ip_Pll.o
- .debug_abbrev  0x0000408e      0x1b3 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
- .debug_abbrev  0x00004241      0x2f8 ./RTD/src/Clock_Ip_Selector.o
- .debug_abbrev  0x00004539      0x35f ./RTD/src/Clock_Ip_Specific.o
- .debug_abbrev  0x00004898      0x274 ./RTD/src/Det.o
- .debug_abbrev  0x00004b0c      0x162 ./RTD/src/Det_stub.o
- .debug_abbrev  0x00004c6e      0x475 ./RTD/src/FlexCAN_Ip.o
- .debug_abbrev  0x000050e3      0x412 ./RTD/src/FlexCAN_Ip_HwAccess.o
- .debug_abbrev  0x000054f5       0x92 ./RTD/src/FlexCAN_Ip_Irq.o
- .debug_abbrev  0x00005587      0x2bd ./RTD/src/IntCtrl_Ip.o
- .debug_abbrev  0x00005844      0x18b ./RTD/src/OsIf_Interrupts.o
- .debug_abbrev  0x000059cf       0x29 ./RTD/src/OsIf_Software_Semaphore.o
- .debug_abbrev  0x000059f8      0x1ad ./RTD/src/OsIf_Timer.o
- .debug_abbrev  0x00005ba5       0x29 ./RTD/src/OsIf_Timer_System.o
- .debug_abbrev  0x00005bce      0x120 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_abbrev  0x00005cee      0x141 ./RTD/src/SchM_BaseNXP.o
- .debug_abbrev  0x00005e2f      0x141 ./RTD/src/SchM_Can_43_FLEXCAN.o
- .debug_abbrev  0x00005f70      0x141 ./RTD/src/SchM_Dio.o
- .debug_abbrev  0x000060b1      0x141 ./RTD/src/SchM_Mcu.o
- .debug_abbrev  0x000061f2      0x141 ./RTD/src/SchM_Port.o
- .debug_abbrev  0x00006333      0x32c ./RTD/src/Siul2_Dio_Ip.o
- .debug_abbrev  0x0000665f      0x385 ./RTD/src/Siul2_Port_Ip.o
- .debug_abbrev  0x000069e4      0x1bb ./RTD/src/Tspc_Port_Ip.o
- .debug_abbrev  0x00006b9f      0x146 ./board/Siul2_Port_Ip_Cfg.o
- .debug_abbrev  0x00006ce5       0x29 ./board/Tspc_Port_Ip_Cfg.o
- .debug_abbrev  0x00006d0e      0x10c ./generate/src/Clock_Ip_Cfg.o
- .debug_abbrev  0x00006e1a      0x11c ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
- .debug_abbrev  0x00006f36       0xe8 ./generate/src/IntCtrl_Ip_Cfg.o
- .debug_abbrev  0x0000701e       0x29 ./generate/src/OsIf_Cfg.o
- .debug_abbrev  0x00007047      0x229 ./src/main.o
- .debug_abbrev  0x00007270       0x14 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
- .debug_abbrev  0x00007284      0x122 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
- .debug_abbrev  0x000073a6       0x14 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x0000170f      0x1e6 ./HAL/CanIf/src/CanIf.o
+ .debug_abbrev  0x000018f5       0xfe ./HAL/CanIf/src/CanIf_Cfg.o
+ .debug_abbrev  0x000019f3      0x2b4 ./HAL/Com/src/Com.o
+ .debug_abbrev  0x00001ca7       0xdd ./HAL/Com/src/Com_Cfg.o
+ .debug_abbrev  0x00001d84      0x336 ./Mcal/src/Can.o
+ .debug_abbrev  0x000020ba       0xd4 ./Mcal/src/Can_MbConfig.o
+ .debug_abbrev  0x0000218e      0x1ce ./Mcal/src/Can_RingBuffer.o
+ .debug_abbrev  0x0000235c       0x47 ./Project_Settings/Startup_Code/exceptions.o
+ .debug_abbrev  0x000023a3      0x111 ./Project_Settings/Startup_Code/nvic.o
+ .debug_abbrev  0x000024b4      0x128 ./Project_Settings/Startup_Code/startup.o
+ .debug_abbrev  0x000025dc       0x12 ./Project_Settings/Startup_Code/startup_cm7.o
+ .debug_abbrev  0x000025ee      0x225 ./Project_Settings/Startup_Code/system.o
+ .debug_abbrev  0x00002813      0x3c8 ./RTD/src/Clock_Ip.o
+ .debug_abbrev  0x00002bdb      0x155 ./RTD/src/Clock_Ip_Data.o
+ .debug_abbrev  0x00002d30      0x26c ./RTD/src/Clock_Ip_Divider.o
+ .debug_abbrev  0x00002f9c      0x1b0 ./RTD/src/Clock_Ip_DividerTrigger.o
+ .debug_abbrev  0x0000314c      0x2da ./RTD/src/Clock_Ip_ExtOsc.o
+ .debug_abbrev  0x00003426      0x163 ./RTD/src/Clock_Ip_FracDiv.o
+ .debug_abbrev  0x00003589       0x92 ./RTD/src/Clock_Ip_Frequency.o
+ .debug_abbrev  0x0000361b      0x249 ./RTD/src/Clock_Ip_Gate.o
+ .debug_abbrev  0x00003864      0x25d ./RTD/src/Clock_Ip_IntOsc.o
+ .debug_abbrev  0x00003ac1       0x6a ./RTD/src/Clock_Ip_Irq.o
+ .debug_abbrev  0x00003b2b      0x2ec ./RTD/src/Clock_Ip_Monitor.o
+ .debug_abbrev  0x00003e17      0x275 ./RTD/src/Clock_Ip_Pll.o
+ .debug_abbrev  0x0000408c      0x1b3 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+ .debug_abbrev  0x0000423f      0x2f8 ./RTD/src/Clock_Ip_Selector.o
+ .debug_abbrev  0x00004537      0x35f ./RTD/src/Clock_Ip_Specific.o
+ .debug_abbrev  0x00004896      0x274 ./RTD/src/Det.o
+ .debug_abbrev  0x00004b0a      0x162 ./RTD/src/Det_stub.o
+ .debug_abbrev  0x00004c6c      0x475 ./RTD/src/FlexCAN_Ip.o
+ .debug_abbrev  0x000050e1      0x412 ./RTD/src/FlexCAN_Ip_HwAccess.o
+ .debug_abbrev  0x000054f3       0x92 ./RTD/src/FlexCAN_Ip_Irq.o
+ .debug_abbrev  0x00005585      0x2bd ./RTD/src/IntCtrl_Ip.o
+ .debug_abbrev  0x00005842      0x18b ./RTD/src/OsIf_Interrupts.o
+ .debug_abbrev  0x000059cd       0x29 ./RTD/src/OsIf_Software_Semaphore.o
+ .debug_abbrev  0x000059f6      0x1ad ./RTD/src/OsIf_Timer.o
+ .debug_abbrev  0x00005ba3       0x29 ./RTD/src/OsIf_Timer_System.o
+ .debug_abbrev  0x00005bcc      0x120 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_abbrev  0x00005cec      0x141 ./RTD/src/SchM_BaseNXP.o
+ .debug_abbrev  0x00005e2d      0x141 ./RTD/src/SchM_Can_43_FLEXCAN.o
+ .debug_abbrev  0x00005f6e      0x141 ./RTD/src/SchM_Dio.o
+ .debug_abbrev  0x000060af      0x141 ./RTD/src/SchM_Mcu.o
+ .debug_abbrev  0x000061f0      0x141 ./RTD/src/SchM_Port.o
+ .debug_abbrev  0x00006331      0x32c ./RTD/src/Siul2_Dio_Ip.o
+ .debug_abbrev  0x0000665d      0x385 ./RTD/src/Siul2_Port_Ip.o
+ .debug_abbrev  0x000069e2      0x1bb ./RTD/src/Tspc_Port_Ip.o
+ .debug_abbrev  0x00006b9d      0x146 ./board/Siul2_Port_Ip_Cfg.o
+ .debug_abbrev  0x00006ce3       0x29 ./board/Tspc_Port_Ip_Cfg.o
+ .debug_abbrev  0x00006d0c      0x10c ./generate/src/Clock_Ip_Cfg.o
+ .debug_abbrev  0x00006e18      0x11c ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
+ .debug_abbrev  0x00006f34       0xe8 ./generate/src/IntCtrl_Ip_Cfg.o
+ .debug_abbrev  0x0000701c       0x29 ./generate/src/OsIf_Cfg.o
+ .debug_abbrev  0x00007045      0x246 ./src/main.o
+ .debug_abbrev  0x0000728b       0x14 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x0000729f      0x122 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x000073c1       0x14 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
 
 .debug_aranges  0x00000000     0x13b8
  .debug_aranges
@@ -9379,7 +9508,7 @@ LOAD linker stubs
  .debug_aranges
                 0x00001390       0x28 ./src/main.o
 
-.debug_macro    0x00000000    0x48601
+.debug_macro    0x00000000    0x48a0d
  .debug_macro   0x00000000       0xe0 ./APP/Light/Light.o
  .debug_macro   0x000000e0      0xa90 ./APP/Light/Light.o
  .debug_macro   0x00000b70       0x22 ./APP/Light/Light.o
@@ -9714,12 +9843,12 @@ LOAD linker stubs
  .debug_macro   0x00047a2b      0x16a ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
  .debug_macro   0x00047b95      0x170 ./generate/src/IntCtrl_Ip_Cfg.o
  .debug_macro   0x00047d05      0x304 ./generate/src/OsIf_Cfg.o
- .debug_macro   0x00048009      0x4b7 ./src/main.o
- .debug_macro   0x000484c0       0x85 ./src/main.o
- .debug_macro   0x00048545       0x7c ./src/main.o
- .debug_macro   0x000485c1       0x40 ./src/main.o
+ .debug_macro   0x00048009      0x8c3 ./src/main.o
+ .debug_macro   0x000488cc       0x85 ./src/main.o
+ .debug_macro   0x00048951       0x7c ./src/main.o
+ .debug_macro   0x000489cd       0x40 ./src/main.o
 
-.debug_line     0x00000000    0x31e60
+.debug_line     0x00000000    0x323f6
  .debug_line    0x00000000      0x452 ./APP/Light/Light.o
  .debug_line    0x00000452      0x3cc ./FreeRTOS/Source/croutine.o
  .debug_line    0x0000081e      0xb67 ./FreeRTOS/Source/event_groups.o
@@ -9736,60 +9865,60 @@ LOAD linker stubs
  .debug_line    0x0000b65f      0xd8a ./HAL/CanIf/src/CanIf_Cfg.o
  .debug_line    0x0000c3e9     0x13a2 ./HAL/Com/src/Com.o
  .debug_line    0x0000d78b      0xe07 ./HAL/Com/src/Com_Cfg.o
- .debug_line    0x0000e592     0x101f ./Mcal/src/Can.o
- .debug_line    0x0000f5b1      0x3d6 ./Mcal/src/Can_MbConfig.o
- .debug_line    0x0000f987      0x611 ./Mcal/src/Can_RingBuffer.o
- .debug_line    0x0000ff98      0x7f8 ./Project_Settings/Startup_Code/exceptions.o
- .debug_line    0x00010790      0x594 ./Project_Settings/Startup_Code/nvic.o
- .debug_line    0x00010d24      0x60d ./Project_Settings/Startup_Code/startup.o
- .debug_line    0x00011331      0x161 ./Project_Settings/Startup_Code/startup_cm7.o
- .debug_line    0x00011492      0xb50 ./Project_Settings/Startup_Code/system.o
- .debug_line    0x00011fe2     0x16b0 ./RTD/src/Clock_Ip.o
- .debug_line    0x00013692      0x86f ./RTD/src/Clock_Ip_Data.o
- .debug_line    0x00013f01      0xb90 ./RTD/src/Clock_Ip_Divider.o
- .debug_line    0x00014a91      0x992 ./RTD/src/Clock_Ip_DividerTrigger.o
- .debug_line    0x00015423      0xb83 ./RTD/src/Clock_Ip_ExtOsc.o
- .debug_line    0x00015fa6      0x896 ./RTD/src/Clock_Ip_FracDiv.o
- .debug_line    0x0001683c      0x890 ./RTD/src/Clock_Ip_Frequency.o
- .debug_line    0x000170cc      0xa5b ./RTD/src/Clock_Ip_Gate.o
- .debug_line    0x00017b27      0x9f3 ./RTD/src/Clock_Ip_IntOsc.o
- .debug_line    0x0001851a      0x883 ./RTD/src/Clock_Ip_Irq.o
- .debug_line    0x00018d9d      0xbf0 ./RTD/src/Clock_Ip_Monitor.o
- .debug_line    0x0001998d      0xaea ./RTD/src/Clock_Ip_Pll.o
- .debug_line    0x0001a477      0xa6c ./RTD/src/Clock_Ip_ProgFreqSwitch.o
- .debug_line    0x0001aee3      0xe43 ./RTD/src/Clock_Ip_Selector.o
- .debug_line    0x0001bd26      0xd5f ./RTD/src/Clock_Ip_Specific.o
- .debug_line    0x0001ca85      0xd1e ./RTD/src/Det.o
- .debug_line    0x0001d7a3      0x8e8 ./RTD/src/Det_stub.o
- .debug_line    0x0001e08b     0x3e1a ./RTD/src/FlexCAN_Ip.o
- .debug_line    0x00021ea5     0x27b3 ./RTD/src/FlexCAN_Ip_HwAccess.o
- .debug_line    0x00024658      0xcb9 ./RTD/src/FlexCAN_Ip_Irq.o
- .debug_line    0x00025311      0xb00 ./RTD/src/IntCtrl_Ip.o
- .debug_line    0x00025e11      0x811 ./RTD/src/OsIf_Interrupts.o
- .debug_line    0x00026622      0x4f1 ./RTD/src/OsIf_Software_Semaphore.o
- .debug_line    0x00026b13      0x77d ./RTD/src/OsIf_Timer.o
- .debug_line    0x00027290      0x72b ./RTD/src/OsIf_Timer_System.o
- .debug_line    0x000279bb      0x665 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_line    0x00028020      0x85b ./RTD/src/SchM_BaseNXP.o
- .debug_line    0x0002887b     0x15d1 ./RTD/src/SchM_Can_43_FLEXCAN.o
- .debug_line    0x00029e4c      0x853 ./RTD/src/SchM_Dio.o
- .debug_line    0x0002a69f      0x8ef ./RTD/src/SchM_Mcu.o
- .debug_line    0x0002af8e     0x182d ./RTD/src/SchM_Port.o
- .debug_line    0x0002c7bb      0xa5f ./RTD/src/Siul2_Dio_Ip.o
- .debug_line    0x0002d21a      0xe9f ./RTD/src/Siul2_Port_Ip.o
- .debug_line    0x0002e0b9      0xa72 ./RTD/src/Tspc_Port_Ip.o
- .debug_line    0x0002eb2b      0x4d4 ./board/Siul2_Port_Ip_Cfg.o
- .debug_line    0x0002efff      0x436 ./board/Tspc_Port_Ip_Cfg.o
- .debug_line    0x0002f435      0x873 ./generate/src/Clock_Ip_Cfg.o
- .debug_line    0x0002fca8      0x442 ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
- .debug_line    0x000300ea      0x4e6 ./generate/src/IntCtrl_Ip_Cfg.o
- .debug_line    0x000305d0      0x6f3 ./generate/src/OsIf_Cfg.o
- .debug_line    0x00030cc3      0xb31 ./src/main.o
- .debug_line    0x000317f4       0x68 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
- .debug_line    0x0003185c      0x59c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
- .debug_line    0x00031df8       0x68 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+ .debug_line    0x0000e592     0x101e ./Mcal/src/Can.o
+ .debug_line    0x0000f5b0      0x3d6 ./Mcal/src/Can_MbConfig.o
+ .debug_line    0x0000f986      0x611 ./Mcal/src/Can_RingBuffer.o
+ .debug_line    0x0000ff97      0x7f8 ./Project_Settings/Startup_Code/exceptions.o
+ .debug_line    0x0001078f      0x594 ./Project_Settings/Startup_Code/nvic.o
+ .debug_line    0x00010d23      0x60d ./Project_Settings/Startup_Code/startup.o
+ .debug_line    0x00011330      0x161 ./Project_Settings/Startup_Code/startup_cm7.o
+ .debug_line    0x00011491      0xb50 ./Project_Settings/Startup_Code/system.o
+ .debug_line    0x00011fe1     0x16b0 ./RTD/src/Clock_Ip.o
+ .debug_line    0x00013691      0x86f ./RTD/src/Clock_Ip_Data.o
+ .debug_line    0x00013f00      0xb90 ./RTD/src/Clock_Ip_Divider.o
+ .debug_line    0x00014a90      0x992 ./RTD/src/Clock_Ip_DividerTrigger.o
+ .debug_line    0x00015422      0xb83 ./RTD/src/Clock_Ip_ExtOsc.o
+ .debug_line    0x00015fa5      0x896 ./RTD/src/Clock_Ip_FracDiv.o
+ .debug_line    0x0001683b      0x890 ./RTD/src/Clock_Ip_Frequency.o
+ .debug_line    0x000170cb      0xa5b ./RTD/src/Clock_Ip_Gate.o
+ .debug_line    0x00017b26      0x9f3 ./RTD/src/Clock_Ip_IntOsc.o
+ .debug_line    0x00018519      0x883 ./RTD/src/Clock_Ip_Irq.o
+ .debug_line    0x00018d9c      0xbf0 ./RTD/src/Clock_Ip_Monitor.o
+ .debug_line    0x0001998c      0xaea ./RTD/src/Clock_Ip_Pll.o
+ .debug_line    0x0001a476      0xa6c ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+ .debug_line    0x0001aee2      0xe43 ./RTD/src/Clock_Ip_Selector.o
+ .debug_line    0x0001bd25      0xd5f ./RTD/src/Clock_Ip_Specific.o
+ .debug_line    0x0001ca84      0xd1e ./RTD/src/Det.o
+ .debug_line    0x0001d7a2      0x8e8 ./RTD/src/Det_stub.o
+ .debug_line    0x0001e08a     0x3e1a ./RTD/src/FlexCAN_Ip.o
+ .debug_line    0x00021ea4     0x27b3 ./RTD/src/FlexCAN_Ip_HwAccess.o
+ .debug_line    0x00024657      0xcb9 ./RTD/src/FlexCAN_Ip_Irq.o
+ .debug_line    0x00025310      0xb00 ./RTD/src/IntCtrl_Ip.o
+ .debug_line    0x00025e10      0x811 ./RTD/src/OsIf_Interrupts.o
+ .debug_line    0x00026621      0x4f1 ./RTD/src/OsIf_Software_Semaphore.o
+ .debug_line    0x00026b12      0x77d ./RTD/src/OsIf_Timer.o
+ .debug_line    0x0002728f      0x72b ./RTD/src/OsIf_Timer_System.o
+ .debug_line    0x000279ba      0x665 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_line    0x0002801f      0x85b ./RTD/src/SchM_BaseNXP.o
+ .debug_line    0x0002887a     0x15d1 ./RTD/src/SchM_Can_43_FLEXCAN.o
+ .debug_line    0x00029e4b      0x853 ./RTD/src/SchM_Dio.o
+ .debug_line    0x0002a69e      0x8ef ./RTD/src/SchM_Mcu.o
+ .debug_line    0x0002af8d     0x182d ./RTD/src/SchM_Port.o
+ .debug_line    0x0002c7ba      0xa5f ./RTD/src/Siul2_Dio_Ip.o
+ .debug_line    0x0002d219      0xe9f ./RTD/src/Siul2_Port_Ip.o
+ .debug_line    0x0002e0b8      0xa72 ./RTD/src/Tspc_Port_Ip.o
+ .debug_line    0x0002eb2a      0x4d4 ./board/Siul2_Port_Ip_Cfg.o
+ .debug_line    0x0002effe      0x436 ./board/Tspc_Port_Ip_Cfg.o
+ .debug_line    0x0002f434      0x873 ./generate/src/Clock_Ip_Cfg.o
+ .debug_line    0x0002fca7      0x442 ./generate/src/FlexCAN_Ip_Sa_PBcfg.o
+ .debug_line    0x000300e9      0x4e6 ./generate/src/IntCtrl_Ip_Cfg.o
+ .debug_line    0x000305cf      0x6f3 ./generate/src/OsIf_Cfg.o
+ .debug_line    0x00030cc2     0x10c8 ./src/main.o
+ .debug_line    0x00031d8a       0x68 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x00031df2      0x59c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_line    0x0003238e       0x68 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
 
-.debug_str      0x00000000   0x16c5c8
+.debug_str      0x00000000   0x16c5d4
  .debug_str     0x00000000     0x5d05 ./APP/Light/Light.o
                                0x5efa (size before relaxing)
  .debug_str     0x00005d05     0xb63d ./FreeRTOS/Source/croutine.o
@@ -9817,7 +9946,7 @@ LOAD linker stubs
  .debug_str     0x0001a0ac   0x1363c6 ./HAL/CanIf/src/CanIf.o
                              0x149b4a (size before relaxing)
  .debug_str     0x00150472       0x1d ./HAL/CanIf/src/CanIf_Cfg.o
-                             0x149aca (size before relaxing)
+                             0x149ade (size before relaxing)
  .debug_str     0x0015048f      0x539 ./HAL/Com/src/Com.o
                              0x149fc4 (size before relaxing)
  .debug_str     0x001509c8       0x2f ./HAL/Com/src/Com_Cfg.o
@@ -9918,13 +10047,13 @@ LOAD linker stubs
                               0x1eb3e (size before relaxing)
  .debug_str     0x0016ba1b      0x102 ./generate/src/OsIf_Cfg.o
                               0x22024 (size before relaxing)
- .debug_str     0x0016bb1d      0x82c ./src/main.o
-                              0x97777 (size before relaxing)
- .debug_str     0x0016c349       0x96 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_str     0x0016bb1d      0x838 ./src/main.o
+                             0x151499 (size before relaxing)
+ .debug_str     0x0016c355       0x96 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
                                  0xa2 (size before relaxing)
- .debug_str     0x0016c3df      0x1b1 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_str     0x0016c3eb      0x1b1 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
                                 0x2c3 (size before relaxing)
- .debug_str     0x0016c590       0x38 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+ .debug_str     0x0016c59c       0x38 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
                                  0xa6 (size before relaxing)
 
 .comment        0x00000000       0x88
@@ -10187,7 +10316,7 @@ LOAD linker stubs
  .ARM.attributes
                 0x00001137       0x34 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
 
-.debug_frame    0x00000000     0x4568
+.debug_frame    0x00000000     0x4578
  .debug_frame   0x00000000       0x20 ./APP/Light/Light.o
  .debug_frame   0x00000020      0x140 ./FreeRTOS/Source/event_groups.o
  .debug_frame   0x00000160       0x6c ./FreeRTOS/Source/list.o
@@ -10236,11 +10365,11 @@ LOAD linker stubs
  .debug_frame   0x00004184      0x15c ./RTD/src/Siul2_Dio_Ip.o
  .debug_frame   0x000042e0      0x144 ./RTD/src/Siul2_Port_Ip.o
  .debug_frame   0x00004424       0x84 ./RTD/src/Tspc_Port_Ip.o
- .debug_frame   0x000044a8       0x60 ./src/main.o
- .debug_frame   0x00004508       0x2c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
- .debug_frame   0x00004534       0x34 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x000044a8       0x70 ./src/main.o
+ .debug_frame   0x00004518       0x2c c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x00004544       0x34 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
 
-.debug_loc      0x00000000    0x19357
+.debug_loc      0x00000000    0x192bb
  .debug_loc     0x00000000      0xb2d ./FreeRTOS/Source/event_groups.o
  .debug_loc     0x00000b2d       0xaf ./FreeRTOS/Source/list.o
  .debug_loc     0x00000bdc     0x18c9 ./FreeRTOS/Source/queue.o
@@ -10284,8 +10413,8 @@ LOAD linker stubs
  .debug_loc     0x00016dc3      0x70f ./RTD/src/Siul2_Dio_Ip.o
  .debug_loc     0x000174d2      0xa6b ./RTD/src/Siul2_Port_Ip.o
  .debug_loc     0x00017f3d      0x293 ./RTD/src/Tspc_Port_Ip.o
- .debug_loc     0x000181d0      0x114 ./src/main.o
- .debug_loc     0x000182e4     0x1073 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_loc     0x000181d0       0x78 ./src/main.o
+ .debug_loc     0x00018248     0x1073 c:/users/luo.can4/appdata/local/s32ds.3.6/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
 
 .debug_ranges   0x00000000     0x2030
  .debug_ranges  0x00000000       0x50 ./FreeRTOS/Source/event_groups.o

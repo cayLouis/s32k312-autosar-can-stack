@@ -9,23 +9,43 @@
 #define COM_INCLUDE_COM_SIGNALID_H_
 
 typedef enum {
-	Frequency_Point_1_S = 0u, // 频点信号一
-	Frequency_Point_2_S, // 频点信号二
-	Frequency_Point_3_S, // 频点信号三
-	Frequency_Point_4_S, // 频点信号四
-	Frequency_Point_5_S, // 频点信号五
-	Frequency_Point_6_S, // 频点信号六
-	Frequency_Point_7_S, // 频点信号七
-	Frequency_Point_8_S, // 频点信号八
-	Frequency_Point_9_S, // 频点信号九
-	Frequency_Point_10_S, // 频点信号十
-	Frequency_Point_11_S, // 频点信号十一
-	Frequency_Point_12_S, // 频点信号十二
-	Frequency_Point_13_S, // 频点信号十三
-	Frequency_Point_14_S, // 频点信号十四
-	Frequency_Point_15_S, // 频点信号十五
-	Frequency_Point_16_S, // 频点信号十六
-	SIGNAL_MAX_COUNT // 信号总数量
-} Com_SignalIdType;
+	SIG_TX_Frequency_Point_1 = 0u, // 频点信号一
+	SIG_TX_Frequency_Point_2, // 频点信号二
+	SIG_TX_Frequency_Point_3, // 频点信号三
+	SIG_TX_Frequency_Point_4, // 频点信号四
+	SIG_TX_Frequency_Point_5, // 频点信号五
+	SIG_TX_Frequency_Point_6, // 频点信号六
+	SIG_TX_Frequency_Point_7, // 频点信号七
+	SIG_TX_Frequency_Point_8, // 频点信号八
+	SIG_TX_Frequency_Point_9, // 频点信号九
+	SIG_TX_Frequency_Point_10, // 频点信号十
+	SIG_TX_Frequency_Point_11, // 频点信号十一
+	SIG_TX_Frequency_Point_12, // 频点信号十二
+	SIG_TX_Frequency_Point_13, // 频点信号十三
+	SIG_TX_Frequency_Point_14, // 频点信号十四
+	SIG_TX_Frequency_Point_15, // 频点信号十五
+	SIG_TX_Frequency_Point_16, // 频点信号十六
+	COM_TX_SIGNAL_COUNT // 信号总数量
+} Com_TxSignalIdType;
+
+typedef enum {
+	SIG_RX_Frequency_Point_1 = 0u, // 频点信号一
+	SIG_RX_Frequency_Point_2, // 频点信号二
+	SIG_RX_Frequency_Point_3, // 频点信号三
+	SIG_RX_Frequency_Point_4, // 频点信号四
+	SIG_RX_Frequency_Point_5, // 频点信号五
+	SIG_RX_Frequency_Point_6, // 频点信号六
+	SIG_RX_Frequency_Point_7, // 频点信号七
+	SIG_RX_Frequency_Point_8, // 频点信号八
+	SIG_RX_Frequency_Point_9, // 频点信号九
+	SIG_RX_Frequency_Point_10, // 频点信号十
+	SIG_RX_Frequency_Point_11, // 频点信号十一
+	SIG_RX_Frequency_Point_12, // 频点信号十二
+	SIG_RX_Frequency_Point_13, // 频点信号十三
+	SIG_RX_Frequency_Point_14, // 频点信号十四
+	SIG_RX_Frequency_Point_15, // 频点信号十五
+	SIG_RX_Frequency_Point_16, // 频点信号十六
+	COM_RX_SIGNAL_COUNT // 信号总数量
+} Com_RxSignalIdType;
 
 #endif /* COM_INCLUDE_COM_SIGNALID_H_ */
