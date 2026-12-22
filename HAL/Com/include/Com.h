@@ -29,6 +29,6 @@ Std_ReturnType Com_TriggerTransmit(uint16_t PduId);
 
 Std_ReturnType Com_SendSignal(Com_TxSignalIdType SignalId, const uint32_t* DataPtr, boolean TxFlag);
 
-Std_ReturnType Com_ReceiveSignal(Com_SignalIdType SignalId, void *SignalDataPtr);
+Std_ReturnType Com_ReceiveSignal(Com_RxSignalIdType SignalId, void *SignalDataPtr);
 
 #endif /* COM_INCLUDE_COM_H_ */

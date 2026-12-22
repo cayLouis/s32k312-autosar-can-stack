@@ -18,6 +18,7 @@
 
 static Can_RingBuffer_t s_RxRingBuf; // 接收Buffer，对外不可见
 static Can_RingBuffer_t s_TxRingBuf; // 发送Buffer，对外不可见
+
 #define CAN_ENTER_CRITICAL()    OsIf_SuspendAllInterrupts()
 #define CAN_EXIT_CRITICAL()     OsIf_ResumeAllInterrupts()
 

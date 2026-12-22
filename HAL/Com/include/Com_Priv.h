@@ -10,6 +10,7 @@
 
 #include "Com.h"
 #include "CanIf.h"
+#include <string.h>
 
 #define COM_PDU_MAX_COUNT    32u
 #define COM_TX_PDU_MAX_LEN   8u    /* = max(Com_TxPduCfg[].Length) */
@@ -84,7 +85,7 @@ typedef struct {
 } Com_TxPduBufType;
 
 // 接收I-PDU缓冲结构体
-type struct {
+typedef struct {
 	uint8_t Sdu[COM_RX_PDU_MAX_LEN];
 	uint8_t Length; // 实际长度
 	uint16_t TimeoutMs; // 剩余超时

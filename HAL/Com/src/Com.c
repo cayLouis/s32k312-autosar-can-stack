@@ -41,21 +41,28 @@ void Com_MainFunction(void) {
 	// 1.遍历发送PDU配置表，并判断发送是否超时
 	for (uint8_t i = 0; i < Com_TxPduCount; i++) {
 		Com_TxPduBufType* pduBuf = &s_TxPduBuf[i];
-		Com_TxPduCfgType* pduCfg =  &Com_TxPduCfg[i];
-		if (pduCfg->TxMode == COM_TX_PERIODIC) {
-			if (pduBuf->TxTimerMs == pduBuf->PeriodMs) { // 周期报文处理
+		const Com_TxPduCfgType* pduCfg =  &Com_TxPduCfg[i];
+		boolean needTx = FALSE;
+		if (pduCfg->TxMode == COM_TX_PERIODIC && pduBuf->PeriodMs > 0) { // 周期报文处理
+			if (pduBuf->TxTimerMs >= pduBuf->PeriodMs) { // 周期报文处理
 			// 如果已到PDU发送时间，更新计数
 				pduBuf->TxTimerMs = 0;
-				Com_UpdatePduBuf(pduCfg, pduBuf);
-				// 调用CanIfTransmit发送报文
-				CanIf_Transmit(pduCfg->PduId, pduBuf->Sdu, pduBuf->Length);
+				needTx = TRUE;
 			}
 			pduBuf->TxTimerMs++;
 		} else if (pduCfg->TxMode == COM_TX_EVENT) { // 事件报文处理
 			if (pduBuf->TxPending) {
 				pduBuf->TxPending = FALSE;
-				Com_UpdatePduBuf(pduCfg, pduBuf);
-				CanIf_Transmit(pduCfg->PduId, pduBuf->Sdu, pduBuf->Length);
+				needTx = TRUE;
+			}
+		}
+
+		if (needTx) // 如果需要发送
+		{
+			Com_UpdatePduBuf(pduCfg, pduBuf);
+			if (CanIf_Transmit(pduCfg->PduId, pduBuf->Sdu, pduBuf->Length) != E_OK)
+			{
+				if (pduCfg->TxMode == COM_TX_EVENT) { pduBuf->TxPending = TRUE; } // TODO 发送失败处理
 			}
 		}
 	}
@@ -112,7 +119,7 @@ void Com_RxIndication(uint16_t PduId, const PduInfoType* pduInfo) {
 
 static void Com_UpdatePduBuf(Com_TxPduCfgType* pduCfg, Com_TxPduBufType* pduBuf)
 {
-	memset(pduBuf->Sdu, 0, pduCfg->Length)
+	memset(pduBuf->Sdu, 0, pduCfg->Length);
 	for (uint8_t j = pduCfg.SigStart; j < pduCfg->SigStart + pduCfg-> SigCount; j++)
 	{
 		// 获取信号配置
@@ -335,13 +342,13 @@ Std_ReturnType Com_SendSignal(Com_TxSignalIdType SignalId, const uint32_t* DataP
 		return E_NOT_OK;
 	}
 
-	Com_SignalConfigType* sigCfg = &Com_TxSigCfg[SignalId];
+	const Com_SignalConfigType* sigCfg = &Com_TxSigCfg[SignalId];
 
 	COM_ENTER_CRITICAL();
 	if (s_TxSigRaw[SignalId] != *DataPtr)
 	{
 		s_TxSigRaw[SignalId] = *DataPtr;
-		if (Com_TxPduCfg[sigCfg->PduId].TxMode != COM_TX_PERIODIC && TxFlag) // 如果是非周期报文
+		if (Com_TxPduCfg[sigCfg->PduId].TxMode == COM_TX_EVENT && TxFlag) // 如果是非周期报文
 		{
 			s_TxPduBuf[sigCfg->PduId].TxPending = TRUE;
 		}
@@ -351,7 +358,7 @@ Std_ReturnType Com_SendSignal(Com_TxSignalIdType SignalId, const uint32_t* DataP
 	return E_OK;
 }
 
-Std_ReturnType Com_ReceiveSignal(Com_SignalIdType SignalId, void *SignalDataPtr)
+Std_ReturnType Com_ReceiveSignal(Com_RxSignalIdType SignalId, void *SignalDataPtr)
 {
 	if (SignalId >= COM_RX_SIGNAL_COUNT || SignalDataPtr == nullptr)
 	{
