@@ -14,6 +14,10 @@
 #define COM_PDU_MAX_COUNT    32u
 #define COM_TX_PDU_MAX_LEN   8u    /* = max(Com_TxPduCfg[].Length) */
 #define COM_RX_PDU_MAX_LEN   8u    /* = max(Com_RxPduCfg[].Length) */
+#define Com_TxPduCount 1u
+#define Com_RxPduCount 1u
+
+typedef void (*Com_RxNotification)(uint16_t PduId);
 
 // 信号类型枚举定义
 typedef enum {
@@ -67,10 +71,11 @@ typedef struct {
 	uint16_t TimeoutMs; // 超时
 	uint8_t SigStart;
 	uint8_t SigCount;
+	Com_RxNotification Notification; // 通知回调
 } Com_RxPduCfgType;
 
 // 发送I-PDU缓冲结构体
-type struct {
+typedef struct {
 	uint8_t Sdu[COM_TX_PDU_MAX_LEN];
 	uint8_t Length; // 实际长度
 	uint16_t PeriodMs; 
@@ -84,17 +89,15 @@ type struct {
 	uint8_t Length; // 实际长度
 	uint16_t TimeoutMs; // 剩余超时
 	uint32_t RxTimerMs;
-	boolean TxPending;
+	boolean RxPending;
 } Com_RxPduBufType;
 
 
 extern const Com_SignalConfigType Com_TxSigCfg[]; // 发送信号定义
 extern const Com_TxPduCfgType Com_TxPduCfg[]; // 发送PDU定义
-extern const uint8_t Com_TxPduCount; // 发送PDU的数量
 
 extern const Com_SignalConfigType Com_RxSigCfg[];
 extern const Com_RxPduCfgType Com_RxPduCfg[];
-extern const uint8_t Com_RxPduCount; // 接收PDU的数量
 
 
 uint32_t Com_ExtractRawValue(const uint8_t* DataPtr, const Com_SignalConfigType* SigCfg);

@@ -16,6 +16,7 @@ static Com_RxPduBufType s_RxPduBuf[Com_RxPduCount];
 
 // static void Com_UpdateSignalCache(uint16_t signalId, Com_SignalType signalType, float phy);
 static void Com_PackRawValue(uint8_t* DataPtr, const Com_SignalConfigType* sigCfg, uint32_t rawValue);
+static void Com_UpdatePduBuf(Com_TxPduCfgType* pduCfg, Com_TxPduBufType* pduBuf);
 // static uint32_t Com_GetRawValueFromCache(const Com_SignalConfigType* sigCfg); // 从缓冲区获取信号值
 
 void Com_Init(void){
@@ -24,12 +25,13 @@ void Com_Init(void){
 	{
 		s_TxPduBuf[i].PeriodMs = Com_TxPduCfg[i].PeriodMs;
 		s_TxPduBuf[i].TxTimerMs = 0;
+		s_TxPduBuf[i].Length = Com_TxPduCfg[i].Length;
 	}
 
 	for (uint8_t i = 0; i < Com_RxPduCount; i++)
 	{
 		s_RxPduBuf[i].TimeoutMs = Com_RxPduCfg[i].TimeoutMs;
-		s_RxPduBuf[i].TxTimerMs = 0;
+		s_RxPduBuf[i].RxTimerMs = 0;
 	}
 }
 
@@ -38,22 +40,34 @@ void Com_MainFunction(void) {
 	const Com_SignalConfigType* signalList;
 	// 1.遍历发送PDU配置表，并判断发送是否超时
 	for (uint8_t i = 0; i < Com_TxPduCount; i++) {
-		Com_TxPduBufType pduBuf = s_TxPduBuf[i];
-		Com_TxPduCfgType pduCfg =  Com_TxPduCfg[i];
-		if (pduBuf.TxTimerMs == pduBuf.PeriodMs) {
+		Com_TxPduBufType* pduBuf = &s_TxPduBuf[i];
+		Com_TxPduCfgType* pduCfg =  &Com_TxPduCfg[i];
+		if (pduCfg->TxMode == COM_TX_PERIODIC) {
+			if (pduBuf->TxTimerMs == pduBuf->PeriodMs) { // 周期报文处理
 			// 如果已到PDU发送时间，更新计数
-			pduBuf.TxTimerMs = 0;
-			for (uint8_t j = pduCfg.SigStart; j < pduMap->SigCount; j++)
-			{
-				// 获取信号配置
-				Com_SignalConfigType sigCfg = Com_TxSigCfg[j];
-				// 把信号打包到PDU缓冲区
-				Com_PackRawValue(pduBuf.Sdu, &sigCfg, s_TxSigRaw[j]);
+				pduBuf->TxTimerMs = 0;
+				Com_UpdatePduBuf(pduCfg, pduBuf);
+				// 调用CanIfTransmit发送报文
+				CanIf_Transmit(pduCfg->PduId, pduBuf->Sdu, pduBuf->Length);
 			}
-			// 调用CanIfTransmit发送报文
-			CanIf_Transmit(pduCfg.PduId, pduBuf.Sdu, pduBuf.Length);
+			pduBuf->TxTimerMs++;
+		} else if (pduCfg->TxMode == COM_TX_EVENT) { // 事件报文处理
+			if (pduBuf->TxPending) {
+				pduBuf->TxPending = FALSE;
+				Com_UpdatePduBuf(pduCfg, pduBuf);
+				CanIf_Transmit(pduCfg->PduId, pduBuf->Sdu, pduBuf->Length);
+			}
 		}
-		pduBuf.TxTimerMs++;
+	}
+
+	// 2.遍历接收PDU配置表
+	for (uint8_t i = 0; i < Com_RxPduCount; i++)
+	{
+		Com_RxPduBufType* pduBuf = &s_RxPduBuf[i];
+		if (!pduBuf->RxPending) continue;
+		pduBuf->RxPending = FALSE; // 清除挂起标志
+		if (Com_TxPduCfg[i].Notification == NULL) continue;
+		Com_TxPduCfg[i].Notification(Com_TxPduCfg[i].PduId);
 	}
 }
 
@@ -61,31 +75,50 @@ void Com_MainFunction(void) {
 Std_ReturnType Com_TriggerTransmit(uint16_t PduId) {
 	(void)PduId;
 	// TODO
-
 	return E_OK;
 }
 
 void Com_RxIndication(uint16_t PduId, const PduInfoType* pduInfo) {
 	const Com_RxPduCfgType* pduCfg = NULL;
+	uint8_t pduIndex = 0U;
+
 	// 根据PDU ID查询信号列表
 	for (uint8_t i = 0U; i < Com_RxPduCount; i++)
 	{
 		// 判断ID以及PDU方向是否满足条件
 		if ( Com_RxPduCfg[i].PduId == PduId) {
 			pduCfg = &Com_RxPduCfg[i];
+			pduIndex = i;
 			break;
 		}
 	}
 
 	if (pduCfg == NULL) return;
 	// 遍历信号列表，获取原始信号
-	for (uint8_t i = pduCfg->SigStart; i < pduMap->SigCount; i++)
+	for (uint8_t i = pduCfg->SigStart; i < pduCfg->SigStart + pduCfg-> SigCount; i++)
 	{
 		const Com_SignalConfigType* signalCfg = &Com_RxSigCfg[i];
 		s_RxSigRaw[i] = Com_ExtractRawValue(pduInfo->DataPtr, signalCfg); // 获取原始信号并放入缓冲区
-		// float phy = rawValue * signalCfg->Factor + signalCfg->Offset;
-		// Com_UpdateSignalCache(signalCfg->SignalId, signalCfg->signalType, phy); // 更新缓存
 		// TODO 事件型报文需要通知
+	}
+	// 判断是否为事件型报文，如果是，挂起通知标志
+	// todo: 通知分为及时通知 和 延后通知
+	if (pduCfg->Notification != NULL)
+	{
+		s_RxPduBuf[pduIndex].RxPending = TRUE;
+	}
+	
+}
+
+static void Com_UpdatePduBuf(Com_TxPduCfgType* pduCfg, Com_TxPduBufType* pduBuf)
+{
+	memset(pduBuf->Sdu, 0, pduCfg->Length)
+	for (uint8_t j = pduCfg.SigStart; j < pduCfg->SigStart + pduCfg-> SigCount; j++)
+	{
+		// 获取信号配置
+		Com_SignalConfigType sigCfg = Com_TxSigCfg[j];
+		// 把信号打包到PDU缓冲区
+		Com_PackRawValue(pduBuf->Sdu, &sigCfg, s_TxSigRaw[j]);
 	}
 }
 
@@ -289,7 +322,7 @@ static void Com_PackRawValue(uint8_t* DataPtr, const Com_SignalConfigType* sigCf
 // 	return E_OK;
 // }
 
-Std_ReturnType Com_SendSignal(Com_TxSignalIdType SignalId, const uint32_t* DataPtr) 
+Std_ReturnType Com_SendSignal(Com_TxSignalIdType SignalId, const uint32_t* DataPtr, boolean TxFlag) 
 {
 	// 参数校验
 	if (SignalId >= COM_TX_SIGNAL_COUNT)
@@ -308,7 +341,7 @@ Std_ReturnType Com_SendSignal(Com_TxSignalIdType SignalId, const uint32_t* DataP
 	if (s_TxSigRaw[SignalId] != *DataPtr)
 	{
 		s_TxSigRaw[SignalId] = *DataPtr;
-		if (Com_TxPduCfg[sigCfg->PduId].TxMode != COM_TX_PERIODIC)
+		if (Com_TxPduCfg[sigCfg->PduId].TxMode != COM_TX_PERIODIC && TxFlag) // 如果是非周期报文
 		{
 			s_TxPduBuf[sigCfg->PduId].TxPending = TRUE;
 		}

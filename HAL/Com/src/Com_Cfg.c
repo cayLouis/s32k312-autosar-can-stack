@@ -16,7 +16,7 @@ const Com_SignalConfigType Com_TxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 0u
+		.PduId = 0u // Com层PDU索引
 
 	},
 	{
@@ -181,7 +181,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_2,
@@ -191,7 +191,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_3,
@@ -201,7 +201,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_4,
@@ -211,7 +211,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_5,
@@ -221,7 +221,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_6,
@@ -231,7 +231,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_7,
@@ -241,7 +241,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_8,
@@ -251,7 +251,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_9,
@@ -261,7 +261,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_10,
@@ -271,7 +271,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_11,
@@ -281,6 +281,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_12,
@@ -290,7 +291,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_13,
@@ -300,7 +301,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_14,
@@ -310,7 +311,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_15,
@@ -320,7 +321,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 	{
 		.SignalId = SIG_RX_Frequency_Point_16,
@@ -330,7 +331,7 @@ const Com_SignalConfigType Com_RxSigCfg[] = {
 		.signalType = COM_SIG_TYPE_UINT8,
 		.Factor = 1.0f,
 		.Offset = 0.0f,
-		.PduId = 1u
+		.PduId = 0u
 	},
 };
 
@@ -353,9 +354,8 @@ const Com_RxPduCfgType Com_RxPduCfg[] = {
 		.TimeoutMs = 200u,
 		.SigStart = 0U,
 		.SigCount = 16U,
+		.Notification = NULL, // 通知回调设置为Null
 	}
 };
 
-const uint8_t Com_RxPduCount = sizeof(Com_RxPduCfg) / sizeof(Com_RxPduCfgType);
-const uint8_t Com_TxPduCount = sizeof(Com_TxPduCfg) / sizeof(Com_TxPduCfgType);
 
