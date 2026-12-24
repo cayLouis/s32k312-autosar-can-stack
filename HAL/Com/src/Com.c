@@ -358,7 +358,7 @@ Std_ReturnType Com_SendSignal(Com_TxSignalIdType SignalId, const uint32_t* DataP
 	return E_OK;
 }
 
-Std_ReturnType Com_ReceiveSignal(Com_RxSignalIdType SignalId, void *SignalDataPtr)
+Std_ReturnType Com_ReceiveSignal(Com_RxSignalIdType SignalId, uint32_t *SignalDataPtr)
 {
 	if (SignalId >= COM_RX_SIGNAL_COUNT || SignalDataPtr == nullptr)
 	{

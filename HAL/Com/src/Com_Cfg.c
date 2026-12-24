@@ -343,7 +343,7 @@ const Com_TxPduCfgType Com_TxPduCfg[] = {
 		.PeriodMs = 200u,
 		.SigStart = 0U,
 		.SigCount = 16U,
-		.TxMode = COM_TX_PERIODIC
+		.TxMode = COM_TX_EVENT
 	},
 };
 

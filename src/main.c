@@ -24,6 +24,7 @@
 #include "IntCtrl_Ip.h"
 #include "Can.h"
 #include "Com.h"
+#include "Light.h"
 
 #define main_TASK_PRIORITY                ( tskIDLE_PRIORITY + 2 )
 
@@ -33,6 +34,11 @@ volatile BaseType_t testResult = 0x33U;
 
 void OsTask_5ms(void *pvParameter)
 {
+    (void) pvParameter;
+    TickType_t xLastWakeTime;
+    const TickType_t xFrequency = pdMS_TO_TICKS(5); // 周期5ms
+    xLastWakeTime = xTaskGetTickCount();
+
 	for (;;)
 	{
 		// 1、先处理接收
@@ -40,48 +46,31 @@ void OsTask_5ms(void *pvParameter)
 
 		// 2、再处理发送
 		Can_MainFunction_Write();
+
+        // 3、COM层处理
+        Com_MainFunction(void);
+
+        // 延时
+        vTaskDelayUntil(&xLastWakeTime, xFrequency);
 	}
 }
 
-/**
-* @brief        SendTask is used to give the semaphore
-* @details      SendTask give the semaphore every 1 second
-*/
-void SendTask( void *pvParameters )
-{
-    (void)pvParameters;
-    BaseType_t operation_status;
 
-    for( ;; )
-    {
-        configASSERT(operation_status == pdPASS);
-        /* Not very exciting - just delay... */
-        vTaskDelay(pdMS_TO_TICKS(1000));
-    }
+void AppTask_100ms(void *pvParameter)
+{
+    (void) pvParameter;
+    TickType_t xLastWakeTime;
+    const TickType_t xFrequency = pdMS_TO_TICKS(100); // 周期5ms
+    xLastWakeTime = xTaskGetTickCount();
+
+	for (;;)
+	{
+		LightMusicRhythm();
+        // 延时
+        vTaskDelayUntil(&xLastWakeTime, xFrequency);
+	}
 }
 
-/**
-* @brief        ReceiveTask get the semaphore and toggle pins
-* @details      ReceiveTask try to get the semaphore with portMAX_DELAY timeout,
-*               After receiving the semaphore successfully, the led will be toggle
-*               LED_PIN <-> PTA0
-*/
-void ReceiveTask( void *pvParameters )
-{
-    (void)pvParameters;
-    BaseType_t operation_status;
-    BaseType_t count = 0;
-
-    for( ;; )
-    {
-        configASSERT(operation_status == pdPASS);
-        Siul2_Dio_Ip_TogglePins(LED_PORT, (1 << LED_PIN));
-        if(count++ > 10)
-        {
-            testResult = 0x5AU;
-        }
-    }
-}
 
 /**
 * @brief        Main function of the example
@@ -110,15 +99,15 @@ int main(void)
 
     // 初始化工作
     Can_Init();
+    CanIf_Init();
     Com_Init();
 
 //    vSemaphoreCreateBinary(sem_handle);
-    xTaskCreate( SendTask   , ( const char * const ) "SendTask", configMINIMAL_STACK_SIZE, (void*)0, main_TASK_PRIORITY, NULL );
-    xTaskCreate( ReceiveTask, ( const char * const ) "RecTask" , configMINIMAL_STACK_SIZE, (void*)0, main_TASK_PRIORITY + 1, NULL );
+    xTaskCreate( OsTask_5ms   , ( const char * const ) "OsTask_5ms", configMINIMAL_STACK_SIZE, (void*)0, main_TASK_PRIORITY+1, NULL );
+    xTaskCreate( AppTask_100ms, ( const char * const ) "AppTask_100ms" , configMINIMAL_STACK_SIZE, (void*)0, main_TASK_PRIORITY, NULL );
     vTaskStartScheduler();
 
-    for( ;; );
-
+    for( ;; ); // IdleTask
     return 0;
 }
 
